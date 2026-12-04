@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Website Design Pricing – $800 One-Time | VERO Digital</title>
-<meta name="description" content="One custom website for $800, paid once. Includes mobile design, click-to-call, quote forms and basic SEO. Optional $50/month maintenance. No hidden fees.">
+<title>Website Design Pricing – $500 &amp; $800 Packages | VERO Digital</title>
+<meta name="description" content="Two one-time website packages: Website Essentials for $500 and Website + Business Dashboard for $800. Optional maintenance from $50/month. No hidden fees.">
 <link rel="icon" type="image/png" href="images/vero-mark.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -844,15 +844,113 @@ section#industries,section#work,section#services,section#why,section#process,sec
 .vind-all ~ .vind-more-wrap .vind-more svg,.vind-more[aria-expanded="true"] svg{transform:rotate(180deg)}
 .vind-more svg{transition:transform .25s ease}
 @media (max-width:640px){.vind-more-wrap{margin-top:16px}.vind-more{width:100%;justify-content:center}}
+
+/* ===== VERO pricing packages ===== */
+.vpk-head{text-align:center;max-width:720px;margin:0 auto}
+.vpk-eyebrow{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-text)}
+.vpk-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(36px,4.6vw,60px);line-height:1.04;letter-spacing:-.03em;margin:16px 0 0;color:#0A0A0C}
+.vpk-lead{font-size:18px;line-height:1.6;color:#5B5B66;margin:20px auto 0;max-width:600px}
+.vpk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1080px;margin:64px auto 0;align-items:stretch}
+.vpk-card{position:relative;display:flex;flex-direction:column;border-radius:28px;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease,border-color .45s ease}
+.vpk-a{background:#FFFFFF;border:1px solid #E4E4E7;box-shadow:0 1px 2px rgba(10,10,12,.04),0 24px 48px -36px rgba(10,10,12,.28)}
+.vpk-a:hover{transform:translateY(-6px);border-color:#C9CBD1;box-shadow:0 1px 2px rgba(10,10,12,.04),0 40px 70px -40px rgba(10,10,12,.4)}
+.vpk-b{background:#0A0A0C;color:#FFFFFF;border:1px solid #2A2A30;box-shadow:0 0 0 1px rgba(255,255,255,.04) inset,0 50px 90px -40px rgba(10,10,12,.75);transform:translateY(-14px)}
+.vpk-b::before{content:"";position:absolute;inset:0;border-radius:28px;padding:1px;background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,.06) 35%,rgba(255,255,255,0) 60%,rgba(255,255,255,.22));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.vpk-b:hover{transform:translateY(-20px);box-shadow:0 0 0 1px rgba(255,255,255,.06) inset,0 60px 110px -40px rgba(10,10,12,.85)}
+.vpk-shine{position:absolute;width:520px;height:520px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.13),rgba(255,255,255,0) 65%);pointer-events:none;transition:transform .8s ease}
+.vpk-b:hover .vpk-shine{transform:translate(-40px,30px)}
+.vpk-top{position:relative;padding:40px 40px 32px}
+.vpk-label{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc-text)}
+.vpk-ic{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:linear-gradient(180deg,#F4F4F5,#E1E2E6);color:#0A0A0C;box-shadow:inset 0 1px 0 #FFFFFF,0 1px 2px rgba(10,10,12,.1)}
+.vpk-b .vpk-ic{background:linear-gradient(180deg,#FFFFFF,#C9CCD3)}
+.vpk-ic-sm{width:30px;height:30px;border-radius:9px}.vpk-ic-sm svg{width:16px;height:16px}
+.vpk-pop{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;letter-spacing:.1em;color:#0A0A0C;background:linear-gradient(180deg,#FFFFFF,#D7D9DE);padding:6px 11px;border-radius:999px;box-shadow:0 6px 18px -8px rgba(255,255,255,.45)}
+.vpk-pop::before{content:"";width:6px;height:6px;border-radius:50%;background:#0A0A0C}
+.vpk-name{font-family:'Space Grotesk',sans-serif;font-size:clamp(24px,2.3vw,30px);line-height:1.15;letter-spacing:-.015em;margin:22px 0 0}
+.vpk-a .vpk-name{color:#0A0A0C}
+.vpk-desc{font-size:16px;line-height:1.6;margin:12px 0 0;color:#5B5B66;min-height:4.8em}
+.vpk-b .vpk-desc{color:#A1A1AA}
+.vpk-price{display:flex;align-items:flex-end;gap:14px;margin-top:26px}
+.vpk-amt{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(64px,6.4vw,84px);line-height:.85;letter-spacing:-.045em}
+.vpk-a .vpk-amt{color:#0A0A0C}
+.vpk-b .vpk-amt{background:linear-gradient(180deg,#FFFFFF 0%,#E2E4E8 45%,#9A9DA5 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.vpk-once{font-size:13px;font-weight:600;line-height:1.3;letter-spacing:.02em;padding:7px 12px;border-radius:10px;margin-bottom:4px;background:#F1F1F3;color:#3F3F46}
+.vpk-b .vpk-once{background:rgba(255,255,255,.08);color:#D4D4D8;border:1px solid rgba(255,255,255,.12)}
+.vpk-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;margin-top:28px;padding:17px 28px;border-radius:999px;font-weight:600;font-size:16.5px;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease}
+.vpk-btn svg{transition:transform .25s ease}
+.vpk-btn:hover svg{transform:translateX(4px)}
+.vpk-a .vpk-btn{background:#0A0A0C;color:#FFFFFF;border:1.5px solid #0A0A0C}
+.vpk-a .vpk-btn:hover{background:#27272A;border-color:#27272A;box-shadow:0 14px 30px -14px rgba(10,10,12,.6)}
+.vpk-b .vpk-btn{background:#FFFFFF;color:#0A0A0C;border:1.5px solid #FFFFFF;box-shadow:0 14px 34px -16px rgba(255,255,255,.55)}
+.vpk-b .vpk-btn:hover{background:#E4E4E7;border-color:#E4E4E7;box-shadow:0 18px 40px -16px rgba(255,255,255,.7)}
+.vpk-btn:focus-visible,.vpk-more:focus-visible,.vpk-m-link:focus-visible{outline:3px solid #A1A1AA;outline-offset:3px}
+.vpk-body{position:relative;flex:1;padding:30px 40px 38px;border-top:1px solid #EDEDF0}
+.vpk-b .vpk-body{border-top-color:rgba(255,255,255,.09);background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0))}
+.vpk-inc{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#71717A;margin-bottom:18px}
+.vpk-list{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.vpk-list li{display:flex;align-items:flex-start;gap:12px;font-size:15.5px;line-height:1.45;color:#27272A}
+.vpk-b .vpk-list li{color:#E4E4E7}
+.vpk-ck{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;margin-top:-1px;background:#0A0A0C;color:#FFFFFF}
+.vpk-ck svg{width:12px;height:12px}
+.vpk-b .vpk-ck{background:linear-gradient(180deg,#FFFFFF,#C9CCD3);color:#0A0A0C}
+.vpk-b .vpk-first{font-weight:600;color:#FFFFFF;padding-bottom:13px;border-bottom:1px dashed rgba(255,255,255,.16)}
+.vpk-more{display:none}
+.vpk-maint{display:flex;flex-wrap:wrap;gap:36px;align-items:center;max-width:1080px;margin:40px auto 0;padding:36px 40px;border-radius:24px;background:#FFFFFF;border:1px dashed #C9CBD1}
+.vpk-m-txt{flex:1 1 380px;min-width:0}
+.vpk-m-kicker{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52525B}
+.vpk-m-title{font-family:'Space Grotesk',sans-serif;font-size:26px;letter-spacing:-.01em;margin:14px 0 0;color:#0A0A0C}
+.vpk-m-txt p{font-size:15.5px;line-height:1.6;color:#5B5B66;margin:10px 0 0;max-width:470px}
+.vpk-m-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:600;font-size:15px;color:#0A0A0C;text-decoration:none;border-bottom:1.5px solid #0A0A0C;padding-bottom:2px}
+.vpk-m-link svg{width:16px;height:16px;transition:transform .25s ease}.vpk-m-link:hover svg{transform:translateX(4px)}
+.vpk-m-plans{flex:1 1 380px;min-width:0;display:grid;gap:12px}
+.vpk-m-plan{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-radius:16px;background:#F7F7F8;border:1px solid #EDEDF0;transition:border-color .3s ease,background .3s ease,transform .3s ease}
+.vpk-m-plan:hover{background:#FFFFFF;border-color:#0A0A0C;transform:translateX(4px)}
+.vpk-m-name{font-weight:600;font-size:16px;color:#0A0A0C}
+.vpk-m-for{font-size:13.5px;color:#71717A;margin-top:3px}
+.vpk-m-price{display:flex;align-items:baseline;gap:3px;white-space:nowrap}
+.vpk-m-price b{font-family:'Space Grotesk',sans-serif;font-size:32px;letter-spacing:-.02em;color:#0A0A0C}
+.vpk-m-price span{font-size:14px;font-weight:600;color:#71717A}
+.vpk-foot{text-align:center;font-size:14px;color:#71717A;margin:28px 0 0}
+@media (max-width:960px){.vpk-grid{grid-template-columns:1fr;max-width:560px}.vpk-b,.vpk-b:hover{transform:none}.vpk-desc{min-height:0}}
+@media (max-width:640px){
+.vpk-title{font-size:34px}.vpk-lead{font-size:16px}
+.vpk-grid{margin-top:36px;gap:16px}
+.vpk-card{border-radius:22px}.vpk-b::before{border-radius:22px}
+.vpk-a:hover{transform:none}
+.vpk-top{padding:26px 22px 22px}
+.vpk-ic{width:32px;height:32px;border-radius:9px}.vpk-ic svg{width:17px;height:17px}
+.vpk-name{font-size:23px;margin-top:16px}
+.vpk-desc{font-size:15px}
+.vpk-price{margin-top:18px}.vpk-amt{font-size:62px}
+.vpk-btn{margin-top:20px;padding:15px 22px;font-size:16px}
+.vpk-body{padding:20px 22px 22px}
+.vpk-inc{margin-bottom:14px}
+.vpk-list{gap:11px}.vpk-list li{font-size:15px}
+.vpk-list:not(.is-open) li:nth-child(n+5){display:none}
+.vpk-more{display:inline-flex;align-items:center;gap:6px;margin-top:10px;min-height:44px;padding:0 2px;background:none;border:0;font:inherit;font-weight:600;font-size:14.5px;color:#0A0A0C;cursor:pointer}
+.vpk-b .vpk-more{color:#FFFFFF}
+.vpk-more svg{transition:transform .25s ease}.vpk-more[aria-expanded="true"] svg{transform:rotate(180deg)}
+.vpk-maint{padding:24px 22px;gap:22px;margin-top:20px;border-radius:20px}
+.vpk-m-title{font-size:22px}
+.vpk-m-plan{padding:15px 16px}.vpk-m-plan:hover{transform:none}
+.vpk-m-name{font-size:15px}.vpk-m-for{font-size:12.5px}
+.vpk-m-price b{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){.vpk-card,.vpk-btn,.vpk-btn svg,.vpk-shine,.vpk-m-plan{transition:none}}
+
+.vbk-form select{font:inherit;font-weight:500;font-size:15px;padding:12px 40px 12px 14px;border-radius:12px;border:1px solid #D4D4DC;background:#FFFFFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230A0A0C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 14px center/16px no-repeat;color:#0E0E12;outline:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.vbk-form select:focus{border-color:var(--acc-text);box-shadow:0 0 0 4px var(--acc-soft)}
+.vbk-form .vbk-check{flex-direction:row;align-items:center;gap:10px;font-weight:500;cursor:pointer}
+.vbk-form .vbk-check input{width:18px;height:18px;margin:0;padding:0;accent-color:#0A0A0C;flex-shrink:0;cursor:pointer}
 </style>
 <style>.vnavlink[href="pricing.html#services"]{color:#FFFFFF !important;position:relative}.vnavlink[href="pricing.html#services"]::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;border-radius:2px;background:#FFFFFF}</style>
-<meta name="keywords" content="small business website design, local business website, custom website design, contractor website design, restaurant website, salon website, dental website, real estate website, affordable website design, $800 website">
+<meta name="keywords" content="small business website design, local business website, custom website design, contractor website design, restaurant website, salon website, dental website, real estate website, affordable website design, $500 website">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://veroagency.co/pricing.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="VERO Digital">
-<meta property="og:title" content="Website Design Pricing – $800 One-Time | VERO Digital"><meta property="og:description" content="One custom website for $800, paid once. Includes mobile design, click-to-call, quote forms and basic SEO. Optional $50/month maintenance. No hidden fees.">
+<meta property="og:title" content="Website Design Pricing – $500 &amp; $800 Packages | VERO Digital"><meta property="og:description" content="Two one-time website packages: Website Essentials for $500 and Website + Business Dashboard for $800. Optional maintenance from $50/month. No hidden fees.">
 <meta property="og:url" content="https://veroagency.co/pricing.html"><meta property="og:image" content="https://veroagency.co/images/vero-logo-full.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Website Design Pricing – $800 One-Time | VERO Digital"><meta name="twitter:description" content="One custom website for $800, paid once. Includes mobile design, click-to-call, quote forms and basic SEO. Optional $50/month maintenance. No hidden fees."><meta name="twitter:image" content="https://veroagency.co/images/vero-logo-full.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Website Design Pricing – $500 &amp; $800 Packages | VERO Digital"><meta name="twitter:description" content="Two one-time website packages: Website Essentials for $500 and Website + Business Dashboard for $800. Optional maintenance from $50/month. No hidden fees."><meta name="twitter:image" content="https://veroagency.co/images/vero-logo-full.png">
 <meta name="theme-color" content="#0A0A0C">
 </head>
 <body>
@@ -863,7 +961,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 
 
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(10, 10, 12, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(212,214,220, 0.14)">
-<div class="vsale-bar" style="background: var(--acc); color: var(--on-acc); font-size: 14px; line-height: 1.4; text-align: center; padding: 9px 16px"><a href="book.html#book" style="text-decoration: none; display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px"><span class="vpulse vlt" style="width: 7px; height: 7px; border-radius: 50%; background: #FFFFFF; flex-shrink: 0"></span><strong>Holiday Sale:</strong><span class="vsale-long">Custom websites</span><span><s style="opacity: 0.7">$1,500</s> <strong>$800</strong></span><span class="vsale-long">·</span><span>Only 3 December spots left</span><span class="vsale-long">· Ends in 35 days</span><span class="vsale-long" style="text-decoration: underline; text-underline-offset: 3px; font-weight: 600">Claim your spot →</span></a></div>
+<div class="vsale-bar" style="background: var(--acc); color: var(--on-acc); font-size: 14px; line-height: 1.4; text-align: center; padding: 9px 16px"><a href="book.html#book" style="text-decoration: none; display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px"><span class="vpulse vlt" style="width: 7px; height: 7px; border-radius: 50%; background: #FFFFFF; flex-shrink: 0"></span><strong>Now booking:</strong><span class="vsale-long">Custom websites from</span><span><strong>$500</strong> one-time</span><span class="vsale-long">·</span><span>Only 3 December spots left</span><span class="vsale-long" style="text-decoration: underline; text-underline-offset: 3px; font-weight: 600">Book a free call →</span></a></div>
 
 <nav aria-label="Main" style="max-width: 1240px; margin: 0 auto; padding: 0 24px; height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="index.html" aria-label="VERO home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF">
@@ -888,51 +986,58 @@ section#industries,section#work,section#services,section#why,section#process,sec
 
 
 <span id="services" class="vp-anchor" aria-hidden="true"></span>
-<section class="vp-sec vp-hero-price">
-<div aria-hidden="true" class="vp-glow" style="right: -260px; top: -320px; opacity: 0.55"></div>
-<div class="vp-wrap vp-split">
-<div class="vp-split-txt">
-<div class="vp-eyebrow">Pricing</div>
-<h1 class="vp-h1" style="color: #0E0E12">One price. A complete <span class="vsil" style="color: var(--acc-text)">custom website.</span></h1>
-<p class="vp-lead" style="margin-top: 22px; max-width: 520px">No packages to compare and no surprise upsells. You get a fully custom, mobile-first website for one flat price, and you only pay after we have talked and agreed it is the right fit.</p>
-<div class="vp-avail">
-<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span style="color: #5B5B66">Holiday pricing ends in <strong style="color: #0E0E12">35 days</strong></span><strong>3 of 5 December spots left</strong></div>
-<div style="height: 8px; border-radius: 999px; background: #E2E2E8; margin-top: 12px; overflow: hidden"><div style="height: 100%; border-radius: 999px; background: var(--acc); width: 40%;"></div></div>
-</div>
-<div class="vp-trust-row"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Secure Stripe checkout</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>No payment on the call</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"></path><circle cx="7" cy="7" r="1.5"></circle></svg>No hidden fees</span></div>
-</div>
-<div class="vp-ticket">
-<div aria-hidden="true" class="vp-ticket-glow"></div>
-<div style="position: relative">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><span class="vp-pill-sale">Holiday sale · Save $700</span><span style="font-size: 13px; color: #A1A1AA">Custom website</span></div>
-<div style="display: flex; align-items: flex-end; gap: 14px; margin-top: 22px"><span class="vp-price">$800</span><s style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #71717A; padding-bottom: 8px">$1,500</s></div>
-<div style="font-size: 15px; color: #C9C9D1; margin-top: 8px"><strong style="color: #FFFFFF">One-time payment.</strong> No monthly fees required.</div>
-<div class="vp-ticket-cut" aria-hidden="true"></div>
-<ul class="vp-checks vp-checks-dark"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Custom design, never a template</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Mobile-first build</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Click-to-call and quote forms</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Basic on-page SEO</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Tested before launch</span></li></ul>
-<a class="vbtn vbtn-primary vp-btn" href="book.html#book" style="background: var(--acc); color: var(--on-acc); border: 1px solid var(--acc-text); width: 100%; justify-content: center; margin-top: 26px; box-sizing: border-box">Start With a Free Consultation<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<div style="font-size: 13px; color: #A1A1AA; margin-top: 12px; text-align: center">No payment until after your consultation.</div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="vp-sec vlt" style="background: #FFFFFF">
+<section class="vp-sec vlt vpk-page" style="background: #F4F4F6">
 <div class="vp-wrap">
-<div class="vp-sec-head vp-center">
-<div><div class="vp-eyebrow">What's included</div><h2 class="vp-h2">Seventeen things, one price.</h2>
-<p class="vp-lead" style="margin: 14px auto 0; max-width: 560px">Everything a local service business needs to look professional online and turn visitors into calls.</p></div>
+<div class="vpk-head">
+<div class="vpk-eyebrow">Pricing</div>
+<h1 class="vpk-title">Simple pricing. <span class="vsil" style="color: var(--acc-text)">Paid once.</span></h1>
+<p class="vpk-lead">Two ways to get your business online. Pick the website you need, pay one time, and add monthly maintenance only if you want it.</p>
 </div>
-<div class="vp-incs"><div class="vp-inc">
-<div class="vp-inc-ic" style="background: var(--acc-text)1A; color: var(--acc-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg></div>
-<div class="vp-inc-t">Design</div><div class="vp-inc-n">5 included</div>
-<ul class="vp-checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Custom design tailored to your business</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Modern, premium layouts</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Professional typography</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Industry-specific imagery</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Professional navigation &amp; footer</span></li></ul></div><div class="vp-inc">
-<div class="vp-inc-ic" style="background: #4F7BFF1A; color: #4F7BFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"></path></svg></div>
-<div class="vp-inc-t">Build</div><div class="vp-inc-n">6 included</div>
-<ul class="vp-checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Professional website development</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Mobile-responsive design</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Desktop, tablet &amp; mobile optimization</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Homepage &amp; business info sections</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Services section</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Click-to-call phone functionality</span></li></ul></div><div class="vp-inc">
-<div class="vp-inc-ic" style="background: var(--acc-text)1A; color: var(--acc-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"></path></svg></div>
-<div class="vp-inc-t">Convert &amp; launch</div><div class="vp-inc-n">6 included</div>
-<ul class="vp-checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Contact or quote request forms</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Clear call-to-action buttons</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Basic on-page SEO setup</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Optimized images</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Social media links</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Website testing before launch</span></li></ul></div></div>
-<div class="vp-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><span><strong>Not included unless agreed in advance:</strong> hosting and domain registration. We will talk through simple options on your call.</span></div>
+
+<div class="vpk-grid">
+<article class="vpk-card vpk-a vlt" aria-labelledby="vpk-a-name">
+<div class="vpk-top">
+<div class="vpk-label"><span class="vpk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></span>Package 01</div>
+<h3 class="vpk-name" id="vpk-a-name">Website Essentials</h3>
+<p class="vpk-desc">A professionally designed website that helps local businesses establish an online presence, attract customers, and generate leads.</p>
+<div class="vpk-price"><span class="vpk-amt">$500</span><span class="vpk-once">One-time<br>payment</span></div>
+<a class="vbtn vpk-btn" href="book.html?pkg=essentials#book" data-pkg="essentials">Get Started <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="vpk-body">
+<div class="vpk-inc">What's included</div>
+<ul class="vpk-list" id="vpk-list-a"><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Custom website design</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Mobile-responsive design</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Homepage and essential pages</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Services section</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Contact form</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Click-to-call functionality</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Google Maps integration</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Basic SEO setup</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Website launch</span></li></ul><button type="button" class="vpk-more" aria-expanded="false" aria-controls="vpk-list-a">See all 9 features <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+</article>
+
+<article class="vpk-card vpk-b vdk" aria-labelledby="vpk-b-name">
+<div class="vpk-shine" aria-hidden="true"></div>
+<div class="vpk-top">
+<div class="vpk-label"><span class="vpk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg></span>Package 02<span class="vpk-pop">Most popular</span></div>
+<h3 class="vpk-name" id="vpk-b-name">Website + Business Dashboard</h3>
+<p class="vpk-desc">Everything included in Website Essentials, plus a custom business dashboard that allows business owners to manage incoming leads and customer inquiries.</p>
+<div class="vpk-price"><span class="vpk-amt">$800</span><span class="vpk-once">One-time<br>payment</span></div>
+<a class="vbtn vpk-btn" href="book.html?pkg=dashboard#book" data-pkg="dashboard">Get Started <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="vpk-body">
+<div class="vpk-inc">What's included</div>
+<ul class="vpk-list" id="vpk-list-b"><li class="vpk-first"><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Everything in Website Essentials</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Custom business dashboard</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Secure dashboard login</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>View incoming leads</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Manage customer inquiries</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Track lead statuses</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Customer contact information</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Appointment request management</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Basic website analytics</span></li></ul><button type="button" class="vpk-more" aria-expanded="false" aria-controls="vpk-list-b">See all 9 features <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+</article>
+</div>
+
+<div class="vpk-maint vlt" aria-labelledby="vpk-m-title">
+<div class="vpk-m-txt">
+<div class="vpk-m-kicker"><span class="vpk-ic vpk-ic-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path><path d="m7 22-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path></svg></span>Optional · Billed monthly</div>
+<h3 class="vpk-m-title" id="vpk-m-title">Monthly maintenance</h3>
+<p>Maintenance helps keep your website and dashboard updated, monitored, and functioning properly after launch. It is completely optional and billed separately from your one-time package.</p>
+<a class="vpk-m-link" href="book.html?maint=1#book">Ask about maintenance <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="vpk-m-plans">
+<div class="vpk-m-plan"><div><div class="vpk-m-name">Website Maintenance</div><div class="vpk-m-for">For any VERO website</div></div><div class="vpk-m-price"><b>$50</b><span>/month</span></div></div>
+<div class="vpk-m-plan"><div><div class="vpk-m-name">Dashboard Maintenance</div><div class="vpk-m-for">For websites with a business dashboard</div></div><div class="vpk-m-price"><b>$75</b><span>/month</span></div></div>
+</div>
+</div>
+<p class="vpk-foot">Book a free consultation first. You only pay once we agree it is the right fit.</p>
 </div>
 </section>
 
@@ -959,10 +1064,10 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <p style="font-size: 13px; color: #71717A; margin: 22px 0 0">Example only. Results depend on your market and how you use your site.</p>
 </div>
 <div class="vp-calc-card">
-<div class="vp-mini" style="color: var(--acc-text)">Jobs needed to cover $800</div>
-<div class="vp-calc-n">2</div>
-<div class="vp-calc-bar"><span></span><span></span></div>
-<p style="font-size: 17px; line-height: 1.6; color: #C9C9D1; margin: 18px 0 0">If your average job is worth <strong style="color: #FFFFFF">$500</strong>, about <strong style="color: #FFFFFF">2 new customers</strong> from your website covers the full price. Everything after that is extra business.</p>
+<div class="vp-mini" style="color: var(--acc-text)">Jobs needed to cover a $500 website</div>
+<div class="vp-calc-n">1</div>
+<div class="vp-calc-bar"><span></span></div>
+<p style="font-size: 17px; line-height: 1.6; color: #C9C9D1; margin: 18px 0 0">If your average job is worth <strong style="color: #FFFFFF">$500</strong>, about <strong style="color: #FFFFFF">1 new customer</strong> from your website covers the full price. Everything after that is extra business.</p>
 </div>
 </div>
 </section>
@@ -972,36 +1077,15 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div class="vp-sec-head vp-center"><div><div class="vp-eyebrow">How VERO compares</div><h2 class="vp-h2">Designer quality without the agency price tag.</h2></div></div>
 <div class="vp-swipe">Swipe to compare →</div><div class="vp-table-wrap"><div class="vp-table">
 <div class="vp-tr vp-th"><div class="vp-td vp-td-l"></div><div class="vp-td vp-td-hl"><img src="images/vero-mark.png" alt="" style="height: 18px; width: auto">VERO</div><div class="vp-td">DIY website builder</div><div class="vp-td">Traditional agency</div></div>
-<div class="vp-tr"><div class="vp-td vp-td-l">Upfront cost</div><div class="vp-td vp-td-hl">$800 one-time <s style="color: #8A8A96">$1,500</s></div><div class="vp-td">Low, but it costs you your time</div><div class="vp-td">Often several thousand dollars</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Monthly fees</div><div class="vp-td vp-td-hl">Optional $50/month</div><div class="vp-td">Ongoing subscription</div><div class="vp-td">Often a monthly retainer</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Who designs it</div><div class="vp-td vp-td-hl">A designer, around your business</div><div class="vp-td">You, from a template</div><div class="vp-td">A design team</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Custom design</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Template-based</div><div class="vp-td"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div></div><div class="vp-tr"><div class="vp-td vp-td-l">Your time required</div><div class="vp-td vp-td-hl">One call plus feedback</div><div class="vp-td">Evenings and weekends</div><div class="vp-td">Several meetings</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Mobile-first build</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Depends on the template</div><div class="vp-td">Usually</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Talk directly to your designer</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Help-center articles</div><div class="vp-td">Through an account manager</div></div>
+<div class="vp-tr"><div class="vp-td vp-td-l">Upfront cost</div><div class="vp-td vp-td-hl">$500 or $800 one-time</div><div class="vp-td">Low, but it costs you your time</div><div class="vp-td">Often several thousand dollars</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Monthly fees</div><div class="vp-td vp-td-hl">Optional, from $50/month</div><div class="vp-td">Ongoing subscription</div><div class="vp-td">Often a monthly retainer</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Who designs it</div><div class="vp-td vp-td-hl">A designer, around your business</div><div class="vp-td">You, from a template</div><div class="vp-td">A design team</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Custom design</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Template-based</div><div class="vp-td"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div></div><div class="vp-tr"><div class="vp-td vp-td-l">Your time required</div><div class="vp-td vp-td-hl">One call plus feedback</div><div class="vp-td">Evenings and weekends</div><div class="vp-td">Several meetings</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Mobile-first build</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Depends on the template</div><div class="vp-td">Usually</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Talk directly to your designer</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Help-center articles</div><div class="vp-td">Through an account manager</div></div>
 </div></div>
-</div>
-</section>
-
-<section class="vp-sec vlt" style="background: #FFFFFF">
-<div class="vp-wrap vp-split" style="align-items: stretch">
-<div class="vp-maint">
-<span class="vp-pill-soft">Optional add-on</span>
-<h2 class="vp-h2" style="font-size: clamp(28px, 3vw, 40px); margin-top: 18px">Website Maintenance</h2>
-<div style="display: flex; align-items: baseline; gap: 8px; margin-top: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 60px; letter-spacing: -0.03em; line-height: 1">$50</span><span style="font-size: 17px; color: #5B5B66; font-weight: 600">/ month</span></div>
-<div style="font-size: 14px; color: #5B5B66; margin-top: 8px">Never required · cancel anytime</div>
-<ul class="vp-checks vp-checks-2">
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Routine website updates</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Basic text &amp; content changes</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Image replacements</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Software &amp; security updates where applicable</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Website functionality checks</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Basic troubleshooting</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>General website support</span></li>
-</ul>
-<a class="vbtn vp-btn" href="book.html#book" style="background: transparent; color: #0E0E12; border: 1px solid #D4D4DC">Ask About Maintenance<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-<div class="vp-split-txt">
-<div class="vp-eyebrow">Why clients add it</div>
-<h2 class="vp-h2">Launch is the start, not the finish.</h2>
-<p class="vp-lead" style="margin-top: 16px">Your business changes. Maintenance keeps your website keeping up, without adding another job to your list.</p>
-<div class="vp-iboxes"><div class="vp-ibox"><div class="vp-ibox-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></div><div><div class="vp-li-t">Your site never goes stale</div><div class="vp-li-d">New hours, prices or services, updated without you touching a thing.</div></div></div><div class="vp-ibox"><div class="vp-ibox-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg></div><div><div class="vp-li-t">Kept secure and working</div><div class="vp-li-d">Software and security updates where applicable, plus regular checks.</div></div></div><div class="vp-ibox"><div class="vp-ibox-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><div><div class="vp-li-t">One person to message</div><div class="vp-li-d">Need a change? Send it over and it gets handled.</div></div></div></div>
-</div>
 </div>
 </section>
 
 <section class="vp-sec vlt" style="background: #F4F4F6">
 <div class="vp-wrap">
 <div class="vp-sec-head vp-center"><div><div class="vp-eyebrow">How buying works</div><h2 class="vp-h2">You pay once, and only when you are sure.</h2></div></div>
-<div class="vp-flow"><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Book a free call</div><div class="vp-li-d">Pick a time. We learn about your business.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Agree on the plan</div><div class="vp-li-d">We confirm pages, content and timing.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><div class="vp-flow-amt">$800</div><div class="vp-li-t">Pay securely</div><div class="vp-li-d">A Stripe link for the one-time $800.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Design, build, launch</div><div class="vp-li-d">You review the design, then we go live.</div></div></div>
+<div class="vp-flow"><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Book a free call</div><div class="vp-li-d">Pick a time. We learn about your business.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Agree on the plan</div><div class="vp-li-d">We confirm pages, content and timing.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><div class="vp-flow-amt">$500 / $800</div><div class="vp-li-t">Pay securely</div><div class="vp-li-d">A secure Stripe link for your one-time package price.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Design, build, launch</div><div class="vp-li-d">You review the design, then we go live.</div></div></div>
 </div>
 </section>
 
@@ -1021,13 +1105,13 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform .25s ease, background-color .25s ease; transform: rotate(45deg); background: var(--acc); color: var(--on-acc);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
 
-<p class="vp-faq-a" style="color: #5B5B66">A custom website from VERO is normally $1,500. Through our holiday sale it is $800, paid once. If you want ongoing help after launch, optional maintenance is $50 per month.</p>
+<p class="vp-faq-a" style="color: #5B5B66">VERO has two packages, both paid once: Website Essentials is $500 and Website + Business Dashboard is $800. Optional monthly maintenance is $50/month for a website or $75/month for a dashboard.</p>
 
 </div>
 
 <div style="border-bottom: 1px solid #E2E2E8">
 <button class="vfaq-q vp-faq-q" type="button" aria-expanded="false" style="color: #0E0E12">
-<span>Is the $800 payment one-time?</span>
+<span>Are the packages one-time payments?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform .25s ease, background-color .25s ease; background: var(--acc-soft); color: var(--acc-text);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
 
@@ -1035,7 +1119,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 
 <div style="border-bottom: 1px solid #E2E2E8">
 <button class="vfaq-q vp-faq-q" type="button" aria-expanded="false" style="color: #0E0E12">
-<span>Is the $50 monthly maintenance plan required?</span>
+<span>Is monthly maintenance required?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform .25s ease, background-color .25s ease; background: var(--acc-soft); color: var(--acc-text);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
 
@@ -1067,13 +1151,13 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div aria-hidden="true" class="vp-cta-glow"></div>
 <img src="images/vero-mark-lg.png" alt="" aria-hidden="true" class="vp-cta-mark">
 <div style="position: relative; max-width: 640px">
-<div class="vp-eyebrow" style="color: var(--acc-soft)">Holiday sale · 3 December spots left</div>
-<h2 class="vp-h2" style="color: #FFFFFF; margin-top: 14px">Lock in the holiday price.</h2>
-<p class="vp-lead" style="color: var(--acc-soft); margin-top: 14px">Book a free consultation while December spots are still open. You only pay once we both agree it is the right fit.</p>
+<div class="vp-eyebrow" style="color: var(--acc-soft)">Now booking · 3 December spots left</div>
+<h2 class="vp-h2" style="color: #FFFFFF; margin-top: 14px">Ready to get started?</h2>
+<p class="vp-lead" style="color: var(--acc-soft); margin-top: 14px">Book a free consultation and we will help you pick the right package. You only pay once we both agree it is the right fit.</p>
 </div>
 <div style="position: relative; display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
 <a class="vbtn vp-btn" href="book.html#book" style="background: #FFFFFF; color: #0A0A0C; border: 1px solid #FFFFFF">Book a Free Consultation<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></a>
-<span style="font-size: 13px; color: var(--acc-soft)">$800 <s style="opacity: 0.7">$1,500</s> · No payment until after the call</span>
+<span style="font-size: 13px; color: var(--acc-soft)">Websites from $500 · No payment until after the call</span>
 </div>
 </div>
 </div>
@@ -1097,7 +1181,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div style="display: flex; align-items: center; gap: 10px; color: #FFFFFF">
 <img src="images/vero-logo-full.png" alt="VERO Digital" style="display: block; width: 96px; height: auto">
 </div>
-<p style="line-height: 1.65; margin: 18px 0 0; font-size: 15px">Custom websites for local service businesses. Professional websites, one simple price: $800 one-time, with optional $50/month maintenance.</p>
+<p style="line-height: 1.65; margin: 18px 0 0; font-size: 15px">Custom websites for local service businesses. Professional websites from $500, paid once, with optional monthly maintenance.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 56px">
 <div>
@@ -1109,7 +1193,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div>
 <div style="color: #FFFFFF; font-weight: 600; font-size: 15px">Services</div>
 <ul style="list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
-<li><a href="pricing.html#services">Custom Website — $800</a></li><li><a href="pricing.html#services">Maintenance — $50/mo</a></li><li><a href="book.html#book">Free Consultation</a></li><li><a href="work.html#work">Portfolio</a></li><li><a href="review.html">Leave a Review</a></li>
+<li><a href="pricing.html#services">Website Essentials — $500</a></li><li><a href="pricing.html#services">Website + Dashboard — $800</a></li><li><a href="pricing.html#services">Maintenance — from $50/mo</a></li><li><a href="book.html#book">Free Consultation</a></li><li><a href="work.html#work">Portfolio</a></li><li><a href="review.html">Leave a Review</a></li>
 </ul>
 </div>
 <div>
@@ -1142,7 +1226,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 
 <!-- 1. NAVIGATION -->
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(10, 10, 12, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(212,214,220, 0.14)">
-<div class="vsale-bar" style="background: var(--acc); color: var(--on-acc); font-size: 14px; line-height: 1.4; text-align: center; padding: 9px 16px"><a href="book.html#book" style="text-decoration: none; display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px"><span class="vpulse vlt" style="width: 7px; height: 7px; border-radius: 50%; background: #FFFFFF; flex-shrink: 0"></span><strong>Holiday Sale:</strong><span class="vsale-long">Custom websites</span><span><s style="opacity: 0.7">$1,500</s> <strong>$800</strong></span><span class="vsale-long">·</span><span>Only {{spots.left}} {{spots.month}} spots left</span><span class="vsale-long">· Ends in {{sale.daysLeft}} days</span><span class="vsale-long" style="text-decoration: underline; text-underline-offset: 3px; font-weight: 600">Claim your spot →</span></a></div>
+<div class="vsale-bar" style="background: var(--acc); color: var(--on-acc); font-size: 14px; line-height: 1.4; text-align: center; padding: 9px 16px"><a href="book.html#book" style="text-decoration: none; display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px"><span class="vpulse vlt" style="width: 7px; height: 7px; border-radius: 50%; background: #FFFFFF; flex-shrink: 0"></span><strong>Now booking:</strong><span class="vsale-long">Custom websites from</span><span><strong>$500</strong> one-time</span><span class="vsale-long">·</span><span>Only {{spots.left}} {{spots.month}} spots left</span><span class="vsale-long" style="text-decoration: underline; text-underline-offset: 3px; font-weight: 600">Book a free call →</span></a></div>
 
 <nav aria-label="Main" style="max-width: 1240px; margin: 0 auto; padding: 0 24px; height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="index.html" aria-label="VERO home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF">
@@ -1178,51 +1262,58 @@ section#industries,section#work,section#services,section#why,section#process,sec
 
 <!-- PRICING PAGE -->
 <span id="services" class="vp-anchor" aria-hidden="true"></span>
-<section class="vp-sec vp-hero-price">
-<div aria-hidden="true" class="vp-glow" style="right: -260px; top: -320px; opacity: 0.55"></div>
-<div class="vp-wrap vp-split">
-<div class="vp-split-txt">
-<div class="vp-eyebrow">Pricing</div>
-<h1 class="vp-h1" style="color: #0E0E12">One price. A complete <span class="vsil" style="color: var(--acc-text)">custom website.</span></h1>
-<p class="vp-lead" style="margin-top: 22px; max-width: 520px">No packages to compare and no surprise upsells. You get a fully custom, mobile-first website for one flat price, and you only pay after we have talked and agreed it is the right fit.</p>
-<div class="vp-avail">
-<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span style="color: #5B5B66">Holiday pricing ends in <strong style="color: #0E0E12">{{sale.daysLeft}} days</strong></span><strong>{{spots.left}} of {{spots.total}} {{spots.month}} spots left</strong></div>
-<div style="height: 8px; border-radius: 999px; background: #E2E2E8; margin-top: 12px; overflow: hidden"><div style="{{spots.barStyle}}"></div></div>
-</div>
-<div class="vp-trust-row"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Secure Stripe checkout</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>No payment on the call</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"></path><circle cx="7" cy="7" r="1.5"></circle></svg>No hidden fees</span></div>
-</div>
-<div class="vp-ticket">
-<div aria-hidden="true" class="vp-ticket-glow"></div>
-<div style="position: relative">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><span class="vp-pill-sale">Holiday sale · Save $700</span><span style="font-size: 13px; color: #A1A1AA">Custom website</span></div>
-<div style="display: flex; align-items: flex-end; gap: 14px; margin-top: 22px"><span class="vp-price">$800</span><s style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #71717A; padding-bottom: 8px">$1,500</s></div>
-<div style="font-size: 15px; color: #C9C9D1; margin-top: 8px"><strong style="color: #FFFFFF">One-time payment.</strong> No monthly fees required.</div>
-<div class="vp-ticket-cut" aria-hidden="true"></div>
-<ul class="vp-checks vp-checks-dark"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Custom design, never a template</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Mobile-first build</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Click-to-call and quote forms</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Basic on-page SEO</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Tested before launch</span></li></ul>
-<a class="vbtn vbtn-primary vp-btn" href="book.html#book" style="background: var(--acc); color: var(--on-acc); border: 1px solid var(--acc-text); width: 100%; justify-content: center; margin-top: 26px; box-sizing: border-box">Start With a Free Consultation<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<div style="font-size: 13px; color: #A1A1AA; margin-top: 12px; text-align: center">No payment until after your consultation.</div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="vp-sec vlt" style="background: #FFFFFF">
+<section class="vp-sec vlt vpk-page" style="background: #F4F4F6">
 <div class="vp-wrap">
-<div class="vp-sec-head vp-center">
-<div><div class="vp-eyebrow">What's included</div><h2 class="vp-h2">Seventeen things, one price.</h2>
-<p class="vp-lead" style="margin: 14px auto 0; max-width: 560px">Everything a local service business needs to look professional online and turn visitors into calls.</p></div>
+<div class="vpk-head">
+<div class="vpk-eyebrow">Pricing</div>
+<h1 class="vpk-title">Simple pricing. <span class="vsil" style="color: var(--acc-text)">Paid once.</span></h1>
+<p class="vpk-lead">Two ways to get your business online. Pick the website you need, pay one time, and add monthly maintenance only if you want it.</p>
 </div>
-<div class="vp-incs"><div class="vp-inc">
-<div class="vp-inc-ic" style="background: var(--acc-text)1A; color: var(--acc-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg></div>
-<div class="vp-inc-t">Design</div><div class="vp-inc-n">5 included</div>
-<ul class="vp-checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Custom design tailored to your business</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Modern, premium layouts</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Professional typography</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Industry-specific imagery</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Professional navigation &amp; footer</span></li></ul></div><div class="vp-inc">
-<div class="vp-inc-ic" style="background: #4F7BFF1A; color: #4F7BFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"></path></svg></div>
-<div class="vp-inc-t">Build</div><div class="vp-inc-n">6 included</div>
-<ul class="vp-checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Professional website development</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Mobile-responsive design</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Desktop, tablet &amp; mobile optimization</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Homepage &amp; business info sections</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Services section</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4F7BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Click-to-call phone functionality</span></li></ul></div><div class="vp-inc">
-<div class="vp-inc-ic" style="background: var(--acc-text)1A; color: var(--acc-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"></path></svg></div>
-<div class="vp-inc-t">Convert &amp; launch</div><div class="vp-inc-n">6 included</div>
-<ul class="vp-checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Contact or quote request forms</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Clear call-to-action buttons</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Basic on-page SEO setup</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Optimized images</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Social media links</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Website testing before launch</span></li></ul></div></div>
-<div class="vp-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><span><strong>Not included unless agreed in advance:</strong> hosting and domain registration. We will talk through simple options on your call.</span></div>
+
+<div class="vpk-grid">
+<article class="vpk-card vpk-a vlt" aria-labelledby="vpk-a-name">
+<div class="vpk-top">
+<div class="vpk-label"><span class="vpk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></span>Package 01</div>
+<h3 class="vpk-name" id="vpk-a-name">Website Essentials</h3>
+<p class="vpk-desc">A professionally designed website that helps local businesses establish an online presence, attract customers, and generate leads.</p>
+<div class="vpk-price"><span class="vpk-amt">$500</span><span class="vpk-once">One-time<br>payment</span></div>
+<a class="vbtn vpk-btn" href="book.html?pkg=essentials#book" onClick="{{pk.chooseA}}" data-pkg="essentials">Get Started <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="vpk-body">
+<div class="vpk-inc">What's included</div>
+<ul class="{{pk.a.cls}}" id="vpk-list-a"><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Custom website design</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Mobile-responsive design</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Homepage and essential pages</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Services section</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Contact form</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Click-to-call functionality</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Google Maps integration</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Basic SEO setup</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Website launch</span></li></ul><button type="button" class="vpk-more" onClick="{{pk.a.toggle}}" aria-expanded="{{pk.a.exp}}" aria-controls="vpk-list-a">{{pk.a.btn}} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+</article>
+
+<article class="vpk-card vpk-b vdk" aria-labelledby="vpk-b-name">
+<div class="vpk-shine" aria-hidden="true"></div>
+<div class="vpk-top">
+<div class="vpk-label"><span class="vpk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg></span>Package 02<span class="vpk-pop">Most popular</span></div>
+<h3 class="vpk-name" id="vpk-b-name">Website + Business Dashboard</h3>
+<p class="vpk-desc">Everything included in Website Essentials, plus a custom business dashboard that allows business owners to manage incoming leads and customer inquiries.</p>
+<div class="vpk-price"><span class="vpk-amt">$800</span><span class="vpk-once">One-time<br>payment</span></div>
+<a class="vbtn vpk-btn" href="book.html?pkg=dashboard#book" onClick="{{pk.chooseB}}" data-pkg="dashboard">Get Started <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="vpk-body">
+<div class="vpk-inc">What's included</div>
+<ul class="{{pk.b.cls}}" id="vpk-list-b"><li class="vpk-first"><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Everything in Website Essentials</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Custom business dashboard</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Secure dashboard login</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>View incoming leads</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Manage customer inquiries</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Track lead statuses</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Customer contact information</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Appointment request management</span></li><li><span class="vpk-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Basic website analytics</span></li></ul><button type="button" class="vpk-more" onClick="{{pk.b.toggle}}" aria-expanded="{{pk.b.exp}}" aria-controls="vpk-list-b">{{pk.b.btn}} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+</article>
+</div>
+
+<div class="vpk-maint vlt" aria-labelledby="vpk-m-title">
+<div class="vpk-m-txt">
+<div class="vpk-m-kicker"><span class="vpk-ic vpk-ic-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path><path d="m7 22-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path></svg></span>Optional · Billed monthly</div>
+<h3 class="vpk-m-title" id="vpk-m-title">Monthly maintenance</h3>
+<p>Maintenance helps keep your website and dashboard updated, monitored, and functioning properly after launch. It is completely optional and billed separately from your one-time package.</p>
+<a class="vpk-m-link" href="book.html?maint=1#book" onClick="{{pk.askMaint}}">Ask about maintenance <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="vpk-m-plans">
+<div class="vpk-m-plan"><div><div class="vpk-m-name">Website Maintenance</div><div class="vpk-m-for">For any VERO website</div></div><div class="vpk-m-price"><b>$50</b><span>/month</span></div></div>
+<div class="vpk-m-plan"><div><div class="vpk-m-name">Dashboard Maintenance</div><div class="vpk-m-for">For websites with a business dashboard</div></div><div class="vpk-m-price"><b>$75</b><span>/month</span></div></div>
+</div>
+</div>
+<p class="vpk-foot">Book a free consultation first. You only pay once we agree it is the right fit.</p>
 </div>
 </section>
 
@@ -1241,7 +1332,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <p style="font-size: 13px; color: #71717A; margin: 22px 0 0">Example only. Results depend on your market and how you use your site.</p>
 </div>
 <div class="vp-calc-card">
-<div class="vp-mini" style="color: var(--acc-text)">Jobs needed to cover $800</div>
+<div class="vp-mini" style="color: var(--acc-text)">Jobs needed to cover a $500 website</div>
 <div class="vp-calc-n">{{calc.jobs}}</div>
 <div class="vp-calc-bar"><sc-for list="{{calc.blocks}}" as="b" hint-placeholder-count="2"><span></span></sc-for></div>
 <p style="font-size: 17px; line-height: 1.6; color: #C9C9D1; margin: 18px 0 0">If your average job is worth <strong style="color: #FFFFFF">{{calc.val}}</strong>, about <strong style="color: #FFFFFF">{{calc.jobs}} new customer{{calc.s}}</strong> from your website covers the full price. Everything after that is extra business.</p>
@@ -1254,36 +1345,15 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div class="vp-sec-head vp-center"><div><div class="vp-eyebrow">How VERO compares</div><h2 class="vp-h2">Designer quality without the agency price tag.</h2></div></div>
 <div class="vp-swipe">Swipe to compare →</div><div class="vp-table-wrap"><div class="vp-table">
 <div class="vp-tr vp-th"><div class="vp-td vp-td-l"></div><div class="vp-td vp-td-hl"><img src="images/vero-mark.png" alt="" style="height: 18px; width: auto">VERO</div><div class="vp-td">DIY website builder</div><div class="vp-td">Traditional agency</div></div>
-<div class="vp-tr"><div class="vp-td vp-td-l">Upfront cost</div><div class="vp-td vp-td-hl">$800 one-time <s style="color: #8A8A96">$1,500</s></div><div class="vp-td">Low, but it costs you your time</div><div class="vp-td">Often several thousand dollars</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Monthly fees</div><div class="vp-td vp-td-hl">Optional $50/month</div><div class="vp-td">Ongoing subscription</div><div class="vp-td">Often a monthly retainer</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Who designs it</div><div class="vp-td vp-td-hl">A designer, around your business</div><div class="vp-td">You, from a template</div><div class="vp-td">A design team</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Custom design</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Template-based</div><div class="vp-td"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div></div><div class="vp-tr"><div class="vp-td vp-td-l">Your time required</div><div class="vp-td vp-td-hl">One call plus feedback</div><div class="vp-td">Evenings and weekends</div><div class="vp-td">Several meetings</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Mobile-first build</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Depends on the template</div><div class="vp-td">Usually</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Talk directly to your designer</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Help-center articles</div><div class="vp-td">Through an account manager</div></div>
+<div class="vp-tr"><div class="vp-td vp-td-l">Upfront cost</div><div class="vp-td vp-td-hl">$500 or $800 one-time</div><div class="vp-td">Low, but it costs you your time</div><div class="vp-td">Often several thousand dollars</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Monthly fees</div><div class="vp-td vp-td-hl">Optional, from $50/month</div><div class="vp-td">Ongoing subscription</div><div class="vp-td">Often a monthly retainer</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Who designs it</div><div class="vp-td vp-td-hl">A designer, around your business</div><div class="vp-td">You, from a template</div><div class="vp-td">A design team</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Custom design</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Template-based</div><div class="vp-td"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div></div><div class="vp-tr"><div class="vp-td vp-td-l">Your time required</div><div class="vp-td vp-td-hl">One call plus feedback</div><div class="vp-td">Evenings and weekends</div><div class="vp-td">Several meetings</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Mobile-first build</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Depends on the template</div><div class="vp-td">Usually</div></div><div class="vp-tr"><div class="vp-td vp-td-l">Talk directly to your designer</div><div class="vp-td vp-td-hl"><span class="vp-yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span></div><div class="vp-td">Help-center articles</div><div class="vp-td">Through an account manager</div></div>
 </div></div>
-</div>
-</section>
-
-<section class="vp-sec vlt" style="background: #FFFFFF">
-<div class="vp-wrap vp-split" style="align-items: stretch">
-<div class="vp-maint">
-<span class="vp-pill-soft">Optional add-on</span>
-<h2 class="vp-h2" style="font-size: clamp(28px, 3vw, 40px); margin-top: 18px">Website Maintenance</h2>
-<div style="display: flex; align-items: baseline; gap: 8px; margin-top: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 60px; letter-spacing: -0.03em; line-height: 1">$50</span><span style="font-size: 17px; color: #5B5B66; font-weight: 600">/ month</span></div>
-<div style="font-size: 14px; color: #5B5B66; margin-top: 8px">Never required · cancel anytime</div>
-<ul class="vp-checks vp-checks-2">
-<sc-for list="{{maint}}" as="m" hint-placeholder-count="7"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>{{m}}</span></li></sc-for>
-</ul>
-<a class="vbtn vp-btn" href="book.html#book"  style="background: transparent; color: #0E0E12; border: 1px solid #D4D4DC">Ask About Maintenance<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-<div class="vp-split-txt">
-<div class="vp-eyebrow">Why clients add it</div>
-<h2 class="vp-h2">Launch is the start, not the finish.</h2>
-<p class="vp-lead" style="margin-top: 16px">Your business changes. Maintenance keeps your website keeping up, without adding another job to your list.</p>
-<div class="vp-iboxes"><div class="vp-ibox"><div class="vp-ibox-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></div><div><div class="vp-li-t">Your site never goes stale</div><div class="vp-li-d">New hours, prices or services, updated without you touching a thing.</div></div></div><div class="vp-ibox"><div class="vp-ibox-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg></div><div><div class="vp-li-t">Kept secure and working</div><div class="vp-li-d">Software and security updates where applicable, plus regular checks.</div></div></div><div class="vp-ibox"><div class="vp-ibox-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><div><div class="vp-li-t">One person to message</div><div class="vp-li-d">Need a change? Send it over and it gets handled.</div></div></div></div>
-</div>
 </div>
 </section>
 
 <section class="vp-sec vlt" style="background: #F4F4F6">
 <div class="vp-wrap">
 <div class="vp-sec-head vp-center"><div><div class="vp-eyebrow">How buying works</div><h2 class="vp-h2">You pay once, and only when you are sure.</h2></div></div>
-<div class="vp-flow"><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Book a free call</div><div class="vp-li-d">Pick a time. We learn about your business.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Agree on the plan</div><div class="vp-li-d">We confirm pages, content and timing.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><div class="vp-flow-amt">$800</div><div class="vp-li-t">Pay securely</div><div class="vp-li-d">A Stripe link for the one-time $800.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Design, build, launch</div><div class="vp-li-d">You review the design, then we go live.</div></div></div>
+<div class="vp-flow"><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Book a free call</div><div class="vp-li-d">Pick a time. We learn about your business.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Agree on the plan</div><div class="vp-li-d">We confirm pages, content and timing.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><div class="vp-flow-amt">$500 / $800</div><div class="vp-li-t">Pay securely</div><div class="vp-li-d">A secure Stripe link for your one-time package price.</div></div><div class="vp-flow-step"><div class="vp-flow-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"></path></svg></div><div class="vp-flow-amt">$0</div><div class="vp-li-t">Design, build, launch</div><div class="vp-li-d">You review the design, then we go live.</div></div></div>
 </div>
 </section>
 
@@ -1317,13 +1387,13 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div aria-hidden="true" class="vp-cta-glow"></div>
 <img src="images/vero-mark-lg.png" alt="" aria-hidden="true" class="vp-cta-mark">
 <div style="position: relative; max-width: 640px">
-<div class="vp-eyebrow" style="color: var(--acc-soft)">Holiday sale · {{spots.left}} {{spots.month}} spots left</div>
-<h2 class="vp-h2" style="color: #FFFFFF; margin-top: 14px">Lock in the holiday price.</h2>
-<p class="vp-lead" style="color: var(--acc-soft); margin-top: 14px">Book a free consultation while December spots are still open. You only pay once we both agree it is the right fit.</p>
+<div class="vp-eyebrow" style="color: var(--acc-soft)">Now booking · {{spots.left}} {{spots.month}} spots left</div>
+<h2 class="vp-h2" style="color: #FFFFFF; margin-top: 14px">Ready to get started?</h2>
+<p class="vp-lead" style="color: var(--acc-soft); margin-top: 14px">Book a free consultation and we will help you pick the right package. You only pay once we both agree it is the right fit.</p>
 </div>
 <div style="position: relative; display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
 <a class="vbtn vp-btn" href="book.html#book"  style="background: #FFFFFF; color: #0A0A0C; border: 1px solid #FFFFFF">Book a Free Consultation<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></a>
-<span style="font-size: 13px; color: var(--acc-soft)">$800 <s style="opacity: 0.7">$1,500</s> · No payment until after the call</span>
+<span style="font-size: 13px; color: var(--acc-soft)">Websites from $500 · No payment until after the call</span>
 </div>
 </div>
 </div>
@@ -1347,7 +1417,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div style="display: flex; align-items: center; gap: 10px; color: #FFFFFF">
 <img src="images/vero-logo-full.png" alt="VERO Digital" style="display: block; width: 96px; height: auto">
 </div>
-<p style="line-height: 1.65; margin: 18px 0 0; font-size: 15px">Custom websites for local service businesses. Professional websites, one simple price: $800 one-time, with optional $50/month maintenance.</p>
+<p style="line-height: 1.65; margin: 18px 0 0; font-size: 15px">Custom websites for local service businesses. Professional websites from $500, paid once, with optional monthly maintenance.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 56px">
 <div>
@@ -1359,7 +1429,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div>
 <div style="color: #FFFFFF; font-weight: 600; font-size: 15px">Services</div>
 <ul style="list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
-<li><a href="pricing.html#services">Custom Website — $800</a></li><li><a href="pricing.html#services">Maintenance — $50/mo</a></li><li><a href="book.html#book">Free Consultation</a></li><li><a href="work.html#work">Portfolio</a></li><li><a href="review.html">Leave a Review</a></li>
+<li><a href="pricing.html#services">Website Essentials — $500</a></li><li><a href="pricing.html#services">Website + Dashboard — $800</a></li><li><a href="pricing.html#services">Maintenance — from $50/mo</a></li><li><a href="book.html#book">Free Consultation</a></li><li><a href="work.html#work">Portfolio</a></li><li><a href="review.html">Leave a Review</a></li>
 </ul>
 </div>
 <div>
@@ -1391,7 +1461,9 @@ class Component extends DCLogic {
   constructor(props) {
     super(props);
     var pm = (typeof location !== 'undefined') ? /[?&]p=(\d)/.exec(location.search || '') : null;
-    this.state = { selected: null, openFaq: 0, sent: false, slide: pm ? Math.min(5, +pm[1]) : 0, menuOpen: false, wantMaint: false, fab: false, allInd: false };
+    var qpk = ''; var qmt = false; try { var qq = new URLSearchParams(location.search); qpk = qq.get('pkg') || ''; qmt = qq.get('maint') === '1'; } catch (x) {}
+    if (qpk !== 'essentials' && qpk !== 'dashboard') qpk = '';
+    this.state = { pkg: qpk, pkgMaint: qmt, pkOpenA: false, pkOpenB: false, selected: null, openFaq: 0, sent: false, slide: pm ? Math.min(5, +pm[1]) : 0, menuOpen: false, wantMaint: false, fab: false, allInd: false };
   }
   bkLoad() {
     var self = this, m = (BK_LINK.match(/cal\.com\/([^\/?#]+)\/([^\/?#]+)/) || []);
@@ -1413,6 +1485,8 @@ class Component extends DCLogic {
     var f = e && e.target, g = function (n) { var el = f && f.elements[n]; return el ? String(el.value || '').trim() : ''; };
     if (g('website_url')) { self.setState({ bkStep: 4, bkStatus: 'pending' }); return; }
     var name = g('bk_name'), email = g('bk_email'), phone = g('bk_phone'), biz = g('bk_biz'), notes = g('bk_notes');
+    var pkgSel = g('bk_pkg'); var mEl = f && f.elements['bk_maint']; var wantM = !!(mEl && mEl.checked);
+    notes = (pkgSel ? 'Package: ' + pkgSel + '. ' : '') + (wantM ? 'Interested in monthly maintenance. ' : '') + notes;
     if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || phone.replace(/\D/g, '').length < 7) { self.setState({ bkErr: 'Please enter your name, a valid email and a phone number.' }); return; }
     self.setState({ bkBusy: true, bkErr: '' });
     var start = new Date(self.state.bkTime).toISOString();
@@ -1548,18 +1622,18 @@ class Component extends DCLogic {
     for (var i = 0; i < concepts.length; i++) { if (concepts[i].id === this.state.selected) sel = concepts[i]; }
 
     var faqData = [
-      ['How much does a website cost?', 'A custom website from VERO is normally $1,500. Through our holiday sale it is $800, paid once. If you want ongoing help after launch, optional maintenance is $50 per month.'],
-      ['What is included in the $800 website package?', 'A custom design tailored to your business, professional development, mobile-responsive layouts for desktop, tablet and phone, professional typography, industry-specific imagery, homepage, business information and services sections, click-to-call, contact or quote request forms, clear call-to-action buttons, basic on-page SEO, optimized images, social media links, professional navigation and footer, and testing before launch.'],
-      ['Is the $800 payment one-time?', 'Yes. The $800 website fee is a one-time payment, not a subscription.'],
-      ['Is the $50 monthly maintenance plan required?', 'No. Maintenance is completely optional. It is a separate $50 monthly payment for clients who want VERO to help look after their site after launch.'],
-      ['What does website maintenance include?', 'Routine website updates, basic text and content changes, image replacements, software and security updates where applicable, website functionality checks, basic troubleshooting and general website support.'],
+      ['How much does a website cost?', 'VERO has two packages, both paid once: Website Essentials is $500 and Website + Business Dashboard is $800. Optional monthly maintenance is $50/month for a website or $75/month for a dashboard.'],
+      ['What is the difference between the two packages?', 'Website Essentials ($500) includes custom website design, mobile-responsive design, a homepage and essential pages, a services section, a contact form, click-to-call, Google Maps integration, basic SEO setup and website launch. Website + Business Dashboard ($800) includes everything in Essentials plus a custom business dashboard with secure login, where you can view incoming leads, manage customer inquiries, track lead statuses, see customer contact information, manage appointment requests and view basic website analytics.'],
+      ['Are the packages one-time payments?', 'Yes. Both packages, $500 and $800, are one-time payments, not subscriptions. Maintenance is the only monthly option, and it is optional.'],
+      ['Is monthly maintenance required?', 'No. Maintenance is completely optional and billed separately from your one-time package: $50/month for Website Maintenance, or $75/month for Dashboard Maintenance.'],
+      ['What does maintenance include?', 'Maintenance helps keep your website and dashboard updated, monitored and functioning properly after launch, including routine updates, basic content changes, functionality checks and general support.'],
       ['How long does it take to build a website?', 'Most projects take 1–3 days from discovery to launch. Timing depends on your project and how quickly content and feedback come in.'],
       ['Will my website work on mobile?', 'Yes. Every VERO website is built mobile-first and tested on phones, tablets and desktop computers before launch.'],
       ['Can you redesign my existing website?', 'Yes. We can replace your current site with a brand-new custom design. Tell us about your existing website when you request a quote.'],
-      ['Do you provide hosting?', 'Hosting is not included in the $800 package unless agreed upon in advance. We can talk through hosting options with you during the project.'],
+      ['Do you provide hosting?', 'Hosting is not included in either package unless agreed upon in advance. We can talk through hosting options with you during the project.'],
       ['Is domain registration included?', 'Domain registration is not included unless agreed upon in advance. If you already own a domain, let us know when you request your quote.'],
       ['How do I get started?', 'Book a free consultation using the calendar on this page. We will talk through your business and what your website needs. There is no payment until after the call.'],
-      ['When and how do I pay?', 'Only after your consultation, once we both agree the project is the right fit. We then send you a secure Stripe payment link for the one-time $800, plus the optional $50/month maintenance if you want it.']
+      ['When and how do I pay?', 'Only after your consultation, once we both agree the project is the right fit. We then send you a secure Stripe payment link for your one-time package ($500 or $800), plus optional monthly maintenance if you want it.']
     ];
     var faqs = faqData.map(function (f, idx) {
       var open = self.state.openFaq === idx;
@@ -1580,7 +1654,7 @@ class Component extends DCLogic {
     var wm = this.state.wantMaint;
     var inc = !!this.state.incOpen, ml = !!this.state.mlOpen;
     var pick = function (a) { return a.map(function (i) { return faqs[i]; }); };
-    var jv = this.state.jobVal || 500, jobs = Math.max(1, Math.ceil(800 / jv));
+    var jv = this.state.jobVal || 500, jobs = Math.max(1, Math.ceil(500 / jv));
     var go = function (k) { return function () { self.setState({ slide: k, menuOpen: false }); }; };
     return {
       booking: { hasCal: !!CAL_LINK, noCal: !CAL_LINK, src: CAL_LINK ? CAL_LINK + (CAL_LINK.indexOf('?') >= 0 ? '&' : '?') + 'embed=true&theme=light' : '' },
@@ -1670,6 +1744,17 @@ class Component extends DCLogic {
       menuIcon: this.state.menuOpen ? 'M6 6l12 12M18 6 6 18' : 'M4 8h16M4 16h16',
       toggleMenu: function () { self.setState({ menuOpen: !self.state.menuOpen }); },
       closeMenu: function () { self.setState({ menuOpen: false }); },
+      pk: (function () {
+        var st = self.state;
+        var mk = function (open, key) { return { cls: 'vpk-list' + (open ? ' is-open' : ''), exp: open ? 'true' : 'false', btn: open ? 'Show less' : 'See all 9 features',
+          toggle: function () { var o = {}; o[key] = !self.state[key]; self.setState(o); } }; };
+        return { a: mk(st.pkOpenA, 'pkOpenA'), b: mk(st.pkOpenB, 'pkOpenB'),
+          chooseA: function () { self.setState({ pkg: 'essentials' }); },
+          chooseB: function () { self.setState({ pkg: 'dashboard' }); },
+          askMaint: function () { self.setState({ pkgMaint: true }); } };
+      })(),
+      bkPkg: { e: self.state.pkg === 'essentials' ? 'selected' : null, d: self.state.pkg === 'dashboard' ? 'selected' : null, n: !self.state.pkg ? 'selected' : null,
+        maint: self.state.pkgMaint ? 'checked' : null },
       chooseWebsite: function () { self.setState({ wantMaint: false }); },
       addMaint: function () { self.setState({ wantMaint: true }); },
       toggleMaint: function () { self.setState({ wantMaint: !self.state.wantMaint }); },
@@ -1710,7 +1795,7 @@ class Component extends DCLogic {
         { n: '04', t: 'Fast-loading websites', d: 'Optimized images and lean builds so visitors don’t wait.' },
         { n: '05', t: 'Conversion-focused layouts', d: 'Calls, quote requests and contact options placed where people look for them.' },
         { n: '06', t: 'Professional communication', d: 'Clear updates and straight answers from first call to launch.' },
-        { n: '07', t: 'Affordable, transparent pricing', d: '$800 one-time. Optional $50/month maintenance. Nothing hidden.' },
+        { n: '07', t: 'Affordable, transparent pricing', d: 'Two packages, $500 or $800, paid once. Optional maintenance. Nothing hidden.' },
         { n: '08', t: 'Industry-specific designs', d: 'Layouts, imagery and messaging that fit how your business wins customers.' }
       ],
       steps: [
@@ -1735,7 +1820,7 @@ class Component extends DCLogic {
         if (e && e.preventDefault) e.preventDefault();
         var f = e && e.target && e.target.elements ? e.target.elements : null;
         var v = function (n) { return f && f[n] ? (f[n].value || '') : ''; };
-        var body = 'Name: ' + v('name') + '\nBusiness: ' + v('business') + '\nEmail: ' + v('email') + '\nPhone: ' + v('phone') + '\nIndustry: ' + v('industry') + '\nPlan: Custom website ($800 one-time)' + (self.state.wantMaint ? ' + maintenance ($50/month)' : '') + '\n\n' + v('message');
+        var body = 'Name: ' + v('name') + '\nBusiness: ' + v('business') + '\nEmail: ' + v('email') + '\nPhone: ' + v('phone') + '\nIndustry: ' + v('industry') + '\nPackage: ' + (self.state.pkg === 'dashboard' ? 'Website + Business Dashboard ($800 one-time)' : self.state.pkg === 'essentials' ? 'Website Essentials ($500 one-time)' : 'Not sure yet') + ((self.state.wantMaint || self.state.pkgMaint) ? ' + interested in monthly maintenance' : '') + '\n\n' + v('message');
         var url = 'mailto:clients.verodigitalweb@gmail.com?subject=' + encodeURIComponent('New website request: ' + (v('business') || v('name'))) + '&body=' + encodeURIComponent(body);
         try { var a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); } catch (err) {}
         self.setState({ sent: true });
