@@ -106,8 +106,25 @@ const LB = (() => {
     renderBagCount();
   }
   function renderBagCount() {
-    const b = document.querySelector('.bag-count'); if (!b) return;
-    const c = cart.count(); b.textContent = c; b.hidden = c === 0;
+    const c = cart.count();
+    const b = document.querySelector('.bag-count');
+    if (b) { b.textContent = c; b.hidden = c === 0; }
+    // round "your bag" button, bottom-left (not on the bag/checkout pages themselves)
+    if (['order.html', 'order-success.html', 'admin.html'].includes(here)) return;
+    let fab = document.querySelector('.bag-fab');
+    if (!fab) {
+      fab = document.createElement('a');
+      fab.className = 'bag-fab'; fab.href = 'order.html';
+      fab.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bag-fab-n"></span>';
+      document.body.appendChild(fab);
+    }
+    const prev = Number(fab.dataset.n || 0);
+    fab.dataset.n = c;
+    fab.querySelector('.bag-fab-n').textContent = c > 99 ? '99+' : c;
+    fab.setAttribute('aria-label', `View your bag, ${c} item${c === 1 ? '' : 's'}`);
+    fab.hidden = c === 0;
+    document.body.classList.toggle('has-bag-fab', c > 0);
+    if (c > prev) { fab.classList.remove('bump'); void fab.offsetWidth; fab.classList.add('bump'); }
   }
   function renderFooter() {
     const el = document.getElementById('site-footer');
@@ -122,7 +139,7 @@ const LB = (() => {
           </div>
           <div><h4>Order</h4><a href="menu.html">Full Menu</a><a href="order.html">Your Bag</a><a href="catering.html">Catering</a><a href="gift-cards.html">Gift Cards</a></div>
           <div><h4>La Brasa</h4><a href="about.html">Our Story</a><a href="visit.html">Location &amp; Hours</a><a href="rewards.html">Rewards</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
-          <div><h4>Hours</h4>${BRAND.hours.map(([d, h]) => `<a href="visit.html">${d}: ${h}</a>`).join('')}</div>
+          <div class="foot-hours"><h4>Hours</h4>${BRAND.hours.map(([d, h]) => `<a href="visit.html"><span>${d}</span><span>${h}</span></a>`).join('')}</div>
         </div>
         <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${BRAND.full}. All rights reserved.</span><span>VERO concept project · fictional business</span></div>
       </div></footer>`;
@@ -184,6 +201,6 @@ const LB = (() => {
     document.querySelectorAll('.fade-up').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
   }
 
-  document.addEventListener('DOMContentLoaded', () => { renderHeader(); renderFooter(); reveal(); });
+  document.addEventListener('DOMContentLoaded', () => { renderHeader(); renderFooter(); renderBagCount(); reveal(); });
   return { BRAND, photo, money, esc, qs, api, getMenu, cart, toast, itemCard, wireForm, reveal, store };
 })();

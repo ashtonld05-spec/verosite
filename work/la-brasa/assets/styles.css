@@ -160,6 +160,18 @@ textarea { min-height: 120px; resize: vertical; }
 .demo-note { background: var(--agave-light); color: var(--agave); border-radius: 12px; padding: 12px 16px; font-size: 14px; font-weight: 600; }
 
 
+/* round bag button */
+.bag-fab { position: fixed; left: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 60; width: 60px; height: 60px; border-radius: 50%; background: var(--ember); color: #fff; display: grid; place-items: center; text-decoration: none; box-shadow: 0 10px 28px rgba(232,85,45,.45), 0 2px 6px rgba(0,0,0,.15); transition: transform .2s ease, background .2s ease; }
+.bag-fab:hover { background: var(--ember-dark); transform: scale(1.05); }
+.bag-fab-n { position: absolute; top: -4px; right: -4px; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 99px; background: var(--gold); color: var(--ink); font: 800 12px/24px var(--body); text-align: center; box-shadow: 0 0 0 3px var(--paper); }
+.bag-fab.bump { animation: bagbump .45s cubic-bezier(.3,1.6,.5,1); }
+@keyframes bagbump { 40% { transform: scale(1.18); } }
+body.has-bag-fab .site-footer { padding-bottom: 100px; }
+
+/* footer */
+.site-footer .logo { display: flex; color: var(--cream); margin-bottom: 16px; }
+.foot-hours a { display: flex; justify-content: space-between; gap: 16px; max-width: 260px; }
+
 /* ---------- phone layout ---------- */
 .ann-short { display: none; }
 @media (max-width: 640px) {
@@ -185,8 +197,11 @@ textarea { min-height: 120px; resize: vertical; }
   .grid { gap: 14px; }
   .site-footer { padding: 48px 0 24px; }
   .footer-grid { gap: 28px 20px; }
-  .footer-grid > div:first-child { grid-column: 1 / -1; }
-  .footer-bottom { margin-top: 32px; flex-direction: column; }
+  .footer-grid > div:first-child, .footer-grid > .foot-hours { grid-column: 1 / -1; }
+  .foot-hours a { max-width: none; }
+  .site-footer a { padding: 3px 0; }
+  .footer-bottom { margin-top: 32px; flex-direction: column; gap: 6px; padding-bottom: env(safe-area-inset-bottom); }
+  .bag-fab { width: 56px; height: 56px; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); }
 
   /* menu cards become compact rows: photo left, details right */
   .card { flex-direction: row; border-radius: 16px; }
@@ -206,7 +221,7 @@ textarea { min-height: 120px; resize: vertical; }
   .card-actions .btn-ghost { display: none; }
 
   .pill-tabs a { padding: 8px 14px; font-size: 14px; }
-  .toast { left: 16px; right: 16px; transform: translateY(140px); justify-content: space-between; border-radius: 16px; font-size: 14px; }
+  .toast { left: 16px; right: 16px; bottom: calc(86px + env(safe-area-inset-bottom)); transform: translateY(200px); justify-content: space-between; border-radius: 16px; font-size: 14px; }
   .toast.show { transform: translateY(0); }
 }
 
