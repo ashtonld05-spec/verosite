@@ -150,7 +150,7 @@ const LB = (() => {
     let t = document.querySelector('.toast');
     if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
     t.innerHTML = html; t.classList.add('show');
-    clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 3600);
+    clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1800);
   }
   function itemCard(it) {
     const veg = it.tags.includes('Vegetarian');
@@ -175,7 +175,7 @@ const LB = (() => {
     const b = e.target.closest('[data-add]'); if (!b) return;
     const menu = await getMenu(); const it = menu.items.find((i) => i.id === b.dataset.add);
     cart.add(b.dataset.add, 1);
-    toast(`Added ${esc(it?.name || 'item')} <a href="order.html">View bag →</a>`);
+    toast(`<span>+1</span> ${esc(it?.name || 'Item')} added`);
   });
 
   // generic form wiring → POST /api/forms/:type → thanks page

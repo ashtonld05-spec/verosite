@@ -24,13 +24,17 @@
   .float-bag { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: none; }
   .float-bag.show { display: inline-flex; }
   @media (max-width: 640px) {
-    .menu-hero { padding: 36px 0 24px; }
-    .menu-hero h1 { font-size: 44px; }
-    .pickup-card { padding: 14px 16px; gap: 12px; font-size: 14px; width: 100%; }
-    .pickup-card span:first-child { font-size: 22px; }
+    .menu-hero { padding: 22px 0 16px; }
+    .menu-hero .wrap { gap: 0; }
+    .menu-hero .crumbs { display: none; }
+    .menu-hero h1 { font-size: 36px; margin-bottom: 10px; }
+    .filters { margin-top: 0; gap: 8px; }
+    .filters label { font-size: 13px; padding: 7px 12px; }
+    .pickup-card { display: none; }
     .tabbar { top: 64px; padding: 10px 0; }
-    .cat-section { padding: 36px 0 4px; scroll-margin-top: 130px; }
-    .cat-head { margin-bottom: 16px; gap: 6px; } .cat-head p { font-size: 15px; }
+    .cat-section { padding: 20px 0 4px; scroll-margin-top: 130px; }
+    .cat-head { margin-bottom: 12px; gap: 2px; } .cat-head h2 { font-size: 26px; } .cat-head p { font-size: 14px; line-height: 1.45; }
+    #menu-root { padding-bottom: 40px !important; }
   }
 </style>
 <style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-r{background:#FFFFFF;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
@@ -63,26 +67,40 @@
     const menu = await LB.getMenu();
     const root = document.getElementById('menu-root');
     const tabs = document.getElementById('tabs');
-    tabs.innerHTML = menu.categories.map((c) => `<a href="#${c.id}">${LB.esc(c.name)}</a>`).join('');
+    const phone = matchMedia('(max-width: 640px)');
+    const ids = menu.categories.map((c) => c.id);
+    let current = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : ids[0];
+    tabs.innerHTML = menu.categories.map((c) => `<a href="#${c.id}" data-cat="${c.id}">${LB.esc(c.name)}</a>`).join('');
+    const links = [...tabs.querySelectorAll('a')];
+    const mark = (id) => links.forEach((a) => { const on = a.dataset.cat === id; a.classList.toggle('active', on); if (on && phone.matches) a.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); });
     function render() {
       const veg = document.getElementById('f-veg').checked, mild = document.getElementById('f-mild').checked;
-      root.innerHTML = menu.categories.map((c) => {
+      const cats = phone.matches ? menu.categories.filter((c) => c.id === current) : menu.categories;
+      root.innerHTML = cats.map((c) => {
         const items = menu.items.filter((i) => i.category === c.id && (!veg || i.tags.includes('Vegetarian')) && (!mild || !i.spicy));
-        if (!items.length) return '';
+        if (!items.length) return phone.matches ? `<section class="cat-section"><p class="muted">Nothing in ${LB.esc(c.name)} matches those filters.</p></section>` : '';
         return `<section class="cat-section" id="${c.id}">
           <div class="cat-head"><h2>${LB.esc(c.name)}</h2><p>${LB.esc(c.blurb)}</p></div>
           <div class="grid g4">${items.map(LB.itemCard).join('')}</div></section>`;
       }).join('') || '<p style="padding:60px 0">Nothing matches those filters.</p>';
+      if (phone.matches) mark(current);
     }
+    tabs.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-cat]'); if (!a || !phone.matches) return;
+      e.preventDefault(); current = a.dataset.cat; history.replaceState(null, '', '#' + current); render();
+      const top = document.querySelector('.tabbar').getBoundingClientRect().top + scrollY - 64;
+      if (scrollY > top) scrollTo({ top, behavior: 'smooth' });
+    });
     document.querySelectorAll('.filters input').forEach((i) => i.addEventListener('change', render));
+    phone.addEventListener('change', render);
     render();
-    if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
-    // highlight active tab on scroll
-    const links = [...tabs.querySelectorAll('a')];
+    if (!phone.matches && location.hash) document.querySelector(location.hash)?.scrollIntoView();
+    // desktop: highlight the tab for the section in view
     addEventListener('scroll', () => {
-      let cur = links[0];
-      for (const a of links) { const s = document.querySelector(a.getAttribute('href')); if (s && s.getBoundingClientRect().top < 200) cur = a; }
-      links.forEach((a) => a.classList.toggle('active', a === cur));
+      if (phone.matches) return;
+      let cur = ids[0];
+      for (const id of ids) { const sec = document.getElementById(id); if (sec && sec.getBoundingClientRect().top < 200) cur = id; }
+      links.forEach((a) => a.classList.toggle('active', a.dataset.cat === cur));
     }, { passive: true });
   })();
 </script>
