@@ -8,7 +8,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <style>
-  .menu-hero { background: var(--cream); padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
+  .menu-hero { background: var(--ink); color: var(--cream); padding: 64px 0 44px; position: relative; overflow: hidden; }
+  .menu-hero::after { content: ''; position: absolute; right: -15%; top: -60%; width: 55%; aspect-ratio: 1; background: radial-gradient(circle, rgba(232,85,45,.35), transparent 65%); pointer-events: none; }
+  .menu-hero .wrap { position: relative; z-index: 1; }
+  .menu-hero .crumbs { color: var(--muted-on-dark); }
+  .menu-hero .eyebrow { color: var(--gold); margin-bottom: 8px; }
+  .menu-hero .sub { color: var(--muted-on-dark); margin: 6px 0 0; }
   .menu-hero .wrap { display: flex; justify-content: space-between; align-items: end; gap: 32px; flex-wrap: wrap; }
   .menu-hero h1 { font-size: clamp(48px, 7vw, 96px); margin: 0; }
   .pickup-card { background: var(--ink); color: var(--cream); border-radius: 18px; padding: 18px 22px; display: flex; gap: 16px; align-items: center; }
@@ -19,12 +24,18 @@
   .cat-head h2 { margin: 0; font-size: clamp(32px, 4vw, 44px); }
   .cat-head p { margin: 0; color: var(--muted); }
   .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
-  .filters label { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; background: #fff; border: 1.5px solid var(--line); padding: 9px 14px; border-radius: 99px; cursor: pointer; }
-  .filters input { width: auto; }
+  .filters label { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; background: rgba(255,255,255,.07); color: var(--cream); border: 1.5px solid rgba(255,255,255,.14); padding: 9px 14px; border-radius: 99px; cursor: pointer; }
+  .filters label:has(input:checked) { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .filters input { width: auto; accent-color: var(--ember); }
+  .pickup-card { background: var(--ink-2) !important; border: 1px solid rgba(255,255,255,.1); }
+  .pill-tabs a .ti { margin-right: 6px; }
+  .pill-tabs a.active { background: var(--ember) !important; border-color: var(--ember) !important; color: #fff !important; }
+  .cat-head h2 .count { font: 600 14px var(--body); color: var(--muted); letter-spacing: 0; margin-left: 10px; vertical-align: middle; }
   .float-bag { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: none; }
   .float-bag.show { display: inline-flex; }
   @media (max-width: 640px) {
-    .menu-hero { padding: 22px 0 16px; }
+    .menu-hero { padding: 26px 0 22px; }
+    .menu-hero::after { width: 90%; right: -40%; top: -50%; }
     .menu-hero .wrap { gap: 0; }
     .menu-hero .crumbs { display: none; }
     .menu-hero h1 { font-size: 36px; margin-bottom: 10px; }
@@ -33,11 +44,12 @@
     .pickup-card { display: none; }
     .tabbar { top: 64px; padding: 10px 0; }
     .cat-section { padding: 20px 0 4px; scroll-margin-top: 130px; }
-    .cat-head { margin-bottom: 12px; gap: 2px; } .cat-head h2 { font-size: 26px; } .cat-head p { font-size: 14px; line-height: 1.45; }
+    .cat-head { margin-bottom: 14px; gap: 2px; } .cat-head h2 { font-size: 26px; } .cat-head p { font-size: 14px; line-height: 1.45; }
+    .cat-section .grid { gap: 10px; }
     #menu-root { padding-bottom: 40px !important; }
   }
 </style>
-<style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-r{background:#FFFFFF;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
+<style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-bar .vback-r{background:#FFFFFF;color:#0A0A0C;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
 <meta name="robots" content="noindex, follow">
 <link rel="icon" type="image/png" href="../../images/vero-mark.png">
 </head>
@@ -48,6 +60,7 @@
     <div class="wrap">
       <div>
         <div class="crumbs"><a href="index.html">Home</a> / Menu</div>
+        <span class="eyebrow">Made fresh daily</span>
         <h1>The Menu</h1>
         <div class="filters">
           <label><input type="checkbox" id="f-veg"> Vegetarian only</label>
@@ -70,7 +83,8 @@
     const phone = matchMedia('(max-width: 640px)');
     const ids = menu.categories.map((c) => c.id);
     let current = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : ids[0];
-    tabs.innerHTML = menu.categories.map((c) => `<a href="#${c.id}" data-cat="${c.id}">${LB.esc(c.name)}</a>`).join('');
+    const ICON = { tacos: '🌮', burritos: '🌯', quesadillas: '🧀', sides: '🥑', drinks: '🥤', desserts: '🍮' };
+    tabs.innerHTML = menu.categories.map((c) => `<a href="#${c.id}" data-cat="${c.id}"><span class="ti" aria-hidden="true">${ICON[c.id] || '🍽'}</span>${LB.esc(c.name)}</a>`).join('');
     const links = [...tabs.querySelectorAll('a')];
     const mark = (id) => links.forEach((a) => { const on = a.dataset.cat === id; a.classList.toggle('active', on); if (on && phone.matches) a.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); });
     function render() {
@@ -80,7 +94,7 @@
         const items = menu.items.filter((i) => i.category === c.id && (!veg || i.tags.includes('Vegetarian')) && (!mild || !i.spicy));
         if (!items.length) return phone.matches ? `<section class="cat-section"><p class="muted">Nothing in ${LB.esc(c.name)} matches those filters.</p></section>` : '';
         return `<section class="cat-section" id="${c.id}">
-          <div class="cat-head"><h2>${LB.esc(c.name)}</h2><p>${LB.esc(c.blurb)}</p></div>
+          <div class="cat-head"><h2>${ICON[c.id] || ''} ${LB.esc(c.name)}<span class="count">${items.length} item${items.length === 1 ? '' : 's'}</span></h2><p>${LB.esc(c.blurb)}</p></div>
           <div class="grid g4">${items.map(LB.itemCard).join('')}</div></section>`;
       }).join('') || '<p style="padding:60px 0">Nothing matches those filters.</p>';
       if (phone.matches) mark(current);

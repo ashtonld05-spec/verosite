@@ -10,8 +10,8 @@ const LB = (() => {
     hours: [['Mon – Thu', '10am – 10pm'], ['Fri – Sat', '10am – 1am'], ['Sunday', '10am – 9pm']],
   };
   const NAV = [
-    ['menu.html', 'Menu'], ['catering.html', 'Catering'], ['about.html', 'Our Story'],
-    ['visit.html', 'Visit'], ['rewards.html', 'Rewards'], ['gift-cards.html', 'Gift Cards'],
+    ['index.html', 'Home', '🏠'], ['menu.html', 'Menu', '🌮'], ['catering.html', 'Catering', '🎉'], ['about.html', 'Our Story', '📖'],
+    ['visit.html', 'Visit', '📍'], ['rewards.html', 'Rewards', '⭐'], ['gift-cards.html', 'Gift Cards', '🎁'],
   ];
   const here = location.pathname.split('/').pop() || 'index.html';
 
@@ -95,14 +95,17 @@ const LB = (() => {
       <div class="announce">🔥 <span class="ann-long">Order online for pickup in 15 minutes — </span><span class="ann-short">Pickup in 15 min — </span><a href="menu.html"><span class="ann-long">start an order</span><span class="ann-short">order now</span></a></div>
       <header class="site-header"><div class="wrap">
         <a class="logo" href="index.html" aria-label="${BRAND.full} home"><span class="logo-mark">🔥</span>${BRAND.name}</a>
-        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+        <div class="head-actions">
+          <a class="home-btn" href="index.html" aria-label="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg></a>
+          <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+        </div>
         <nav class="nav" aria-label="Main">
-          ${NAV.map(([h, l]) => `<a href="${h}" class="${here === h ? 'active' : ''}">${l}</a>`).join('')}
+          ${NAV.map(([h, l, i]) => `<a href="${h}" class="${here === h ? 'active' : ''}"${here === h ? ' aria-current="page"' : ''}><span class="ni" aria-hidden="true">${i}</span>${l}</a>`).join('')}
           <a class="btn btn-ember btn-sm bag-btn" href="order.html" style="opacity:1;color:#fff">Your Bag <span class="bag-count" hidden>0</span></a>
         </nav>
       </div></header>`;
     const t = document.querySelector('.menu-toggle'), n = document.querySelector('.nav');
-    t.addEventListener('click', () => { n.classList.toggle('open'); t.setAttribute('aria-expanded', n.classList.contains('open')); });
+    t.addEventListener('click', () => { const open = n.classList.toggle('open'); t.setAttribute('aria-expanded', open); t.textContent = open ? '✕' : '☰'; t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); });
     renderBagCount();
   }
   function renderBagCount() {
@@ -161,7 +164,7 @@ const LB = (() => {
         ${it.soldOut ? '<span class="sold-out">Sold out today</span>' : ''}
       </a>
       <div class="card-body">
-        <div class="card-top"><h3><a href="item.html?id=${it.id}" style="text-decoration:none">${esc(it.name)}</a></h3><span class="price">${money(it.price)}</span></div>
+        <div class="card-top"><h3><a href="item.html?id=${it.id}" style="text-decoration:none">${esc(it.name)}</a></h3><span class="price">${money(it.price)}</span>${it.tags[0] ? `<span class="mini-tag ${veg ? 'veg' : ''}">${veg ? '🌱 ' : '★ '}${esc(it.tags[0])}</span>` : ''}</div>
         ${it.spicy ? `<span class="heat" aria-label="Spice level ${it.spicy} of 3">${'🌶'.repeat(it.spicy)}</span>` : ''}
         <p class="card-desc">${esc(it.desc)}</p>
         <div class="card-actions">
