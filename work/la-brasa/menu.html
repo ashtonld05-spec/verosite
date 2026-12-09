@@ -30,6 +30,27 @@
   .pickup-card { background: var(--ink-2) !important; border: 1px solid rgba(255,255,255,.1); }
   .pill-tabs a .ti { margin-right: 6px; }
   .pill-tabs a.active { background: var(--ember) !important; border-color: var(--ember) !important; color: #fff !important; }
+  .pop-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+  .pop-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s ease, box-shadow .2s ease; }
+  .pop-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+  .pop-media { position: relative; display: block; aspect-ratio: 1; background: var(--cream); overflow: hidden; }
+  .pop-media img { width: 100%; height: 100%; object-fit: cover; }
+  .pop-rank { position: absolute; top: 10px; left: 10px; background: var(--ember); color: #fff; font: 800 13px var(--body); padding: 4px 9px; border-radius: 99px; }
+  .pop-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .pop-body h3 { font-size: 16px; margin: 0; line-height: 1.25; } .pop-body h3 a { text-decoration: none; }
+  .pop-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+  .pop-foot .price { font-size: 16px; }
+  .pop-add { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--ember); color: #fff; font: 600 24px/1 var(--body); cursor: pointer; display: grid; place-items: center; padding-bottom: 2px; }
+  .pop-add:active { transform: scale(.92); } .pop-add[disabled] { background: #c9bfb3; }
+  .pop-section { padding-bottom: 8px; }
+  @media (max-width: 1100px) { .pop-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .pop-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 -16px; padding: 2px 16px 10px; scrollbar-width: none; }
+    .pop-row::-webkit-scrollbar { display: none; }
+    .pop-card { flex: 0 0 158px; scroll-snap-align: start; border-radius: 16px; }
+    .pop-card:hover { transform: none; box-shadow: none; }
+    .pop-body { padding: 10px 12px 12px; } .pop-body h3 { font-size: 15px; }
+  }
   .cat-head h2 .count { font: 600 14px var(--body); color: var(--muted); letter-spacing: 0; margin-left: 10px; vertical-align: middle; }
   .float-bag { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: none; }
   .float-bag.show { display: inline-flex; }
@@ -80,42 +101,60 @@
     const menu = await LB.getMenu();
     const root = document.getElementById('menu-root');
     const tabs = document.getElementById('tabs');
-    const phone = matchMedia('(max-width: 640px)');
-    const ids = menu.categories.map((c) => c.id);
-    let current = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : ids[0];
-    const ICON = { tacos: '🌮', burritos: '🌯', quesadillas: '🧀', sides: '🥑', drinks: '🥤', desserts: '🍮' };
-    tabs.innerHTML = menu.categories.map((c) => `<a href="#${c.id}" data-cat="${c.id}"><span class="ti" aria-hidden="true">${ICON[c.id] || '🍽'}</span>${LB.esc(c.name)}</a>`).join('');
+    const ICON = { popular: '🔥', tacos: '🌮', burritos: '🌯', quesadillas: '🧀', sides: '🥑', drinks: '🥤', desserts: '🍮' };
+    const popular = menu.items.filter((i) => i.popular).sort((a, b) => a.popular - b.popular);
+    const sections = [{ id: 'popular', name: 'Most Popular', blurb: 'What everyone orders first — start here.' }, ...menu.categories];
+    tabs.innerHTML = sections.map((c) => `<a href="#${c.id}" data-cat="${c.id}"><span class="ti" aria-hidden="true">${ICON[c.id] || '🍽'}</span>${c.id === 'popular' ? 'Popular' : LB.esc(c.name)}</a>`).join('');
     const links = [...tabs.querySelectorAll('a')];
-    const mark = (id) => links.forEach((a) => { const on = a.dataset.cat === id; a.classList.toggle('active', on); if (on && phone.matches) a.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); });
+    const popCard = (it) => `<article class="pop-card">
+        <a class="pop-media" href="item.html?id=${it.id}"><img src="${LB.photo(it.photo, 600)}" alt="${LB.esc(it.name)}" loading="lazy"><span class="pop-rank">#${it.popular}</span>${it.soldOut ? '<span class="sold-out">Sold out today</span>' : ''}</a>
+        <div class="pop-body">
+          <h3><a href="item.html?id=${it.id}">${LB.esc(it.name)}</a></h3>
+          <div class="pop-foot"><span class="price">${LB.money(it.price)}</span><button class="pop-add" data-add="${it.id}" aria-label="Add ${LB.esc(it.name)} to bag" ${it.soldOut ? 'disabled' : ''}>+</button></div>
+        </div></article>`;
     function render() {
       const veg = document.getElementById('f-veg').checked, mild = document.getElementById('f-mild').checked;
-      const cats = phone.matches ? menu.categories.filter((c) => c.id === current) : menu.categories;
-      root.innerHTML = cats.map((c) => {
-        const items = menu.items.filter((i) => i.category === c.id && (!veg || i.tags.includes('Vegetarian')) && (!mild || !i.spicy));
-        if (!items.length) return phone.matches ? `<section class="cat-section"><p class="muted">Nothing in ${LB.esc(c.name)} matches those filters.</p></section>` : '';
+      const ok = (i) => (!veg || i.tags.includes('Vegetarian')) && (!mild || !i.spicy);
+      const pop = popular.filter(ok);
+      let html = pop.length ? `<section class="cat-section pop-section" id="popular">
+          <div class="cat-head"><h2>🔥 Most Popular<span class="count">Top ${pop.length}</span></h2><p>What everyone orders first — start here.</p></div>
+          <div class="pop-row">${pop.map(popCard).join('')}</div></section>` : '';
+      html += menu.categories.map((c) => {
+        const items = menu.items.filter((i) => i.category === c.id && ok(i));
+        if (!items.length) return '';
         return `<section class="cat-section" id="${c.id}">
           <div class="cat-head"><h2>${ICON[c.id] || ''} ${LB.esc(c.name)}<span class="count">${items.length} item${items.length === 1 ? '' : 's'}</span></h2><p>${LB.esc(c.blurb)}</p></div>
           <div class="grid g4">${items.map(LB.itemCard).join('')}</div></section>`;
-      }).join('') || '<p style="padding:60px 0">Nothing matches those filters.</p>';
-      if (phone.matches) mark(current);
+      }).join('');
+      root.innerHTML = html || '<p style="padding:60px 0">Nothing matches those filters.</p>';
+      links.forEach((a) => { a.hidden = !document.getElementById(a.dataset.cat); });
+      spy();
     }
+    // tabs jump to a section
     tabs.addEventListener('click', (e) => {
-      const a = e.target.closest('a[data-cat]'); if (!a || !phone.matches) return;
-      e.preventDefault(); current = a.dataset.cat; history.replaceState(null, '', '#' + current); render();
-      const top = document.querySelector('.tabbar').getBoundingClientRect().top + scrollY - 64;
-      if (scrollY > top) scrollTo({ top, behavior: 'smooth' });
+      const a = e.target.closest('a[data-cat]'); if (!a) return;
+      const sec = document.getElementById(a.dataset.cat); if (!sec) return;
+      e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.cat);
+      const offset = document.querySelector('.site-header').offsetHeight + document.querySelector('.tabbar').offsetHeight + 8;
+      scrollTo({ top: sec.getBoundingClientRect().top + scrollY - offset, behavior: 'smooth' });
     });
-    document.querySelectorAll('.filters input').forEach((i) => i.addEventListener('change', render));
-    phone.addEventListener('change', render);
+    // highlight the tab for the section on screen, and keep it visible in the tab bar
+    let last = '';
+    function spy() {
+      const line = document.querySelector('.site-header').offsetHeight + document.querySelector('.tabbar').offsetHeight + 40;
+      let cur = '';
+      for (const a of links) { const sec = document.getElementById(a.dataset.cat); if (sec && sec.getBoundingClientRect().top <= line) cur = a.dataset.cat; }
+      cur = cur || links.find((a) => !a.hidden)?.dataset.cat;
+      if (cur === last) return; last = cur;
+      links.forEach((a) => {
+        const on = a.dataset.cat === cur; a.classList.toggle('active', on);
+        if (on) tabs.scrollTo({ left: a.offsetLeft - (tabs.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+      });
+    }
+    addEventListener('scroll', spy, { passive: true });
+    document.querySelectorAll('.filters input').forEach((i) => i.addEventListener('change', () => { last = ''; render(); }));
     render();
-    if (!phone.matches && location.hash) document.querySelector(location.hash)?.scrollIntoView();
-    // desktop: highlight the tab for the section in view
-    addEventListener('scroll', () => {
-      if (phone.matches) return;
-      let cur = ids[0];
-      for (const id of ids) { const sec = document.getElementById(id); if (sec && sec.getBoundingClientRect().top < 200) cur = id; }
-      links.forEach((a) => a.classList.toggle('active', a.dataset.cat === cur));
-    }, { passive: true });
+    if (location.hash && document.querySelector(location.hash)) setTimeout(() => tabs.querySelector(`[data-cat="${location.hash.slice(1)}"]`)?.click(), 50);
   })();
 </script>
 </body>
