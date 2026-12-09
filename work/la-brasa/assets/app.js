@@ -60,7 +60,7 @@ const LB = (() => {
     }
   }
   async function demoApi(path, method, body) {
-    if (path === '/api/menu') return (await fetch('assets/menu.json')).json();
+    if (path === '/api/menu') return (await fetch('assets/menu.json?v=20261208c', { cache: 'no-cache' })).json();
     if (path === '/api/checkout' || path === '/api/gift-cards') {
       const menu = await getMenu();
       const byId = Object.fromEntries(menu.items.map((i) => [i.id, i]));
@@ -132,19 +132,38 @@ const LB = (() => {
   function renderFooter() {
     const el = document.getElementById('site-footer');
     if (!el) return;
+    const lvDay = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })).getDay();
+    const todayRow = lvDay === 0 ? 2 : lvDay >= 5 ? 1 : 0; // Sun / Fri–Sat / Mon–Thu
+    const ICONS = {
+      home: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
+      phone: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
+      pin: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+    };
     el.outerHTML = `
       <footer class="site-footer"><div class="wrap">
-        <div class="footer-grid">
-          <div>
-            <a class="logo" href="index.html" style="margin-bottom:16px"><span class="logo-mark">🔥</span>${BRAND.name}</a>
-            <p class="muted" style="color:var(--muted-on-dark);max-width:32ch">Wood-fired tacos, burritos and aguas frescas. A concept website designed by VERO Digital.</p>
-            <a href="${BRAND.phoneHref}">${BRAND.phone}</a><a href="contact.html">${BRAND.email}</a>
+        <div class="foot-top">
+          <div class="foot-brand">
+            <a class="logo" href="index.html"><span class="logo-mark">🔥</span>${BRAND.name}</a>
+            <p>Wood-fired tacos, burritos and aguas frescas. A concept website designed by VERO Digital.</p>
           </div>
-          <div><h4>Order</h4><a href="menu.html">Full Menu</a><a href="order.html">Your Bag</a><a href="catering.html">Catering</a><a href="gift-cards.html">Gift Cards</a></div>
-          <div><h4>La Brasa</h4><a href="about.html">Our Story</a><a href="visit.html">Location &amp; Hours</a><a href="rewards.html">Rewards</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
-          <div class="foot-hours"><h4>Hours</h4>${BRAND.hours.map(([d, h]) => `<a href="visit.html"><span>${d}</span><span>${h}</span></a>`).join('')}</div>
+          <div class="foot-actions">
+            <a class="foot-btn" href="index.html">${ICONS.home}<span>Home</span></a>
+            <a class="foot-btn" href="${BRAND.phoneHref}">${ICONS.phone}<span>Call</span></a>
+            <a class="foot-btn" href="visit.html">${ICONS.pin}<span>Directions</span></a>
+          </div>
         </div>
-        <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${BRAND.full}. All rights reserved.</span><span>VERO concept project · fictional business</span></div>
+        <div class="foot-grid">
+          <div class="foot-hours">
+            <h4>Hours</h4>
+            ${BRAND.hours.map(([d, h], i) => `<div class="hrow${i === todayRow ? ' today' : ''}"><span>${d}${i === todayRow ? ' <em>Today</em>' : ''}</span><span>${h}</span></div>`).join('')}
+            <div class="hrow addr"><span>${BRAND.address}</span></div>
+          </div>
+          <nav class="foot-links" aria-label="Footer">
+            <div><h4>Order</h4><a href="menu.html">Full Menu</a><a href="order.html">Your Bag</a><a href="catering.html">Catering</a><a href="gift-cards.html">Gift Cards</a></div>
+            <div><h4>La Brasa</h4><a href="index.html">Home</a><a href="about.html">Our Story</a><a href="visit.html">Location &amp; Hours</a><a href="rewards.html">Rewards</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
+          </nav>
+        </div>
+        <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${BRAND.full}</span><span>VERO concept project · fictional business</span></div>
       </div></footer>`;
   }
 
