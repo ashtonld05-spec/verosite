@@ -92,7 +92,7 @@ const LB = (() => {
     const el = document.getElementById('site-header');
     if (!el) return;
     el.outerHTML = `
-      <div class="announce">🔥 Order online for pickup in 15 minutes — <a href="menu.html">start an order</a></div>
+      <div class="announce">🔥 <span class="ann-long">Order online for pickup in 15 minutes — </span><span class="ann-short">Pickup in 15 min — </span><a href="menu.html"><span class="ann-long">start an order</span><span class="ann-short">order now</span></a></div>
       <header class="site-header"><div class="wrap">
         <a class="logo" href="index.html" aria-label="${BRAND.full} home"><span class="logo-mark">🔥</span>${BRAND.name}</a>
         <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
