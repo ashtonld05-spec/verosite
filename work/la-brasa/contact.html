@@ -4,14 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — La Brasa Taquería — VERO Digital concept website</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261208c">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208h">
 <style>
   .ct { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(32px, 6vw, 72px); padding: 56px 0 100px; }
   @media (max-width: 900px) { .ct { grid-template-columns: 1fr; } }
   .info-card { display: flex; gap: 16px; padding: 22px; border-radius: 18px; background: var(--cream); text-decoration: none; margin-bottom: 14px; transition: background .15s; }
   a.info-card:hover { background: #efe4d3; }
-  .info-card span { font-size: 28px; }
+  .info-card .ic { flex: none; width: 64px; font: 700 13px var(--body); color: var(--ember); padding-top: 2px; }
   .info-card b { display: block; }
   @media (max-width: 640px) { .ct { padding: 32px 0 56px; gap: 24px; } .info-card { padding: 16px; } }
 </style>
@@ -26,9 +26,9 @@
     <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
     <h1 style="font-size:clamp(44px,6vw,76px)">Say hola.</h1>
     <p class="lead">Questions, feedback, allergy info or press — we read every message and reply within a day.</p>
-    <a class="info-card" href="tel:+17025550148"><span>📞</span><div><b>(702) 555-0148</b><span class="muted" style="font-size:15px">Fastest for same-day questions</span></div></a>
-    <a class="info-card" href="visit.html"><span>📍</span><div><b>742 Sunset Plaza Dr</b><span class="muted" style="font-size:15px">Hours, parking & directions</span></div></a>
-    <a class="info-card" href="catering.html"><span>🎉</span><div><b>Planning an event?</b><span class="muted" style="font-size:15px">Use the catering quote form</span></div></a>
+    <a class="info-card" href="tel:+17025550148"><span class="ic">Call</span><div><b>(702) 555-0148</b><span class="muted" style="font-size:15px">Fastest for same-day questions</span></div></a>
+    <a class="info-card" href="visit.html"><span class="ic">Visit</span><div><b>742 Sunset Plaza Dr</b><span class="muted" style="font-size:15px">Hours, parking & directions</span></div></a>
+    <a class="info-card" href="catering.html"><span class="ic">Events</span><div><b>Planning an event?</b><span class="muted" style="font-size:15px">Use the catering quote form</span></div></a>
   </div>
   <form class="panel form" id="ct-form" novalidate>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -41,7 +41,7 @@
   </form>
 </main>
 <div id="site-footer"></div>
-<script src="assets/app.js?v=20261208c"></script>
+<script src="assets/app.js?v=20261208h"></script>
 <script>LB.wireForm(document.getElementById('ct-form'), 'contact', 'thanks.html?type=contact');</script>
 </body>
 </html>

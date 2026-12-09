@@ -10,8 +10,8 @@ const LB = (() => {
     hours: [['Mon – Thu', '10am – 10pm'], ['Fri – Sat', '10am – 1am'], ['Sunday', '10am – 9pm']],
   };
   const NAV = [
-    ['index.html', 'Home', '🏠'], ['menu.html', 'Menu', '🌮'], ['catering.html', 'Catering', '🎉'], ['about.html', 'Our Story', '📖'],
-    ['visit.html', 'Visit', '📍'], ['rewards.html', 'Rewards', '⭐'], ['gift-cards.html', 'Gift Cards', '🎁'],
+    ['index.html', 'Home'], ['menu.html', 'Menu'], ['catering.html', 'Catering'], ['about.html', 'Our Story'],
+    ['visit.html', 'Visit'], ['rewards.html', 'Rewards'], ['gift-cards.html', 'Gift Cards'],
   ];
   const here = location.pathname.split('/').pop() || 'index.html';
 
@@ -92,20 +92,20 @@ const LB = (() => {
     const el = document.getElementById('site-header');
     if (!el) return;
     el.outerHTML = `
-      <div class="announce">🔥 <span class="ann-long">Order online for pickup in 15 minutes — </span><span class="ann-short">Pickup in 15 min — </span><a href="menu.html"><span class="ann-long">start an order</span><span class="ann-short">order now</span></a></div>
+      <div class="announce"><span class="ann-long">Order ahead and grab it at the side window. Most orders are ready in about 15 minutes. </span><span class="ann-short">Order ahead for pickup. </span><a href="menu.html">Order now</a></div>
       <header class="site-header"><div class="wrap">
-        <a class="logo" href="index.html" aria-label="${BRAND.full} home"><span class="logo-mark">🔥</span>${BRAND.name}</a>
+        <a class="logo" href="index.html" aria-label="${BRAND.full} home"><span class="logo-word">La Brasa</span><span class="logo-sub">TAQUERÍA · LAS VEGAS</span></a>
         <div class="head-actions">
           <a class="home-btn" href="index.html" aria-label="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg></a>
-          <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+          <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
         </div>
         <nav class="nav" aria-label="Main">
-          ${NAV.map(([h, l, i]) => `<a href="${h}" class="${here === h ? 'active' : ''}"${here === h ? ' aria-current="page"' : ''}><span class="ni" aria-hidden="true">${i}</span>${l}</a>`).join('')}
+          ${NAV.map(([h, l]) => `<a href="${h}" class="${here === h ? 'active' : ''}"${here === h ? ' aria-current="page"' : ''}>${l}</a>`).join('')}
           <a class="btn btn-ember btn-sm bag-btn" href="order.html" style="opacity:1;color:#fff">Your Bag <span class="bag-count" hidden>0</span></a>
         </nav>
       </div></header>`;
     const t = document.querySelector('.menu-toggle'), n = document.querySelector('.nav');
-    t.addEventListener('click', () => { const open = n.classList.toggle('open'); t.setAttribute('aria-expanded', open); t.textContent = open ? '✕' : '☰'; t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); });
+    t.addEventListener('click', () => { const open = n.classList.toggle('open'); t.setAttribute('aria-expanded', open); t.innerHTML = open ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>' : '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'; t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); });
     renderBagCount();
   }
   function renderBagCount() {
@@ -143,8 +143,8 @@ const LB = (() => {
       <footer class="site-footer"><div class="wrap">
         <div class="foot-top">
           <div class="foot-brand">
-            <a class="logo" href="index.html"><span class="logo-mark">🔥</span>${BRAND.name}</a>
-            <p>Wood-fired tacos, burritos and aguas frescas. A concept website designed by VERO Digital.</p>
+            <a class="logo" href="index.html" aria-label="${BRAND.full} home"><span class="logo-word">La Brasa</span><span class="logo-sub">TAQUERÍA · LAS VEGAS</span></a>
+            <p>Tacos, burritos and aguas frescas cooked over mesquite on Sunset Plaza. A concept website designed by VERO Digital.</p>
           </div>
           <div class="foot-actions">
             <a class="foot-btn" href="index.html">${ICONS.home}<span>Home</span></a>
@@ -174,17 +174,19 @@ const LB = (() => {
     t.innerHTML = html; t.classList.add('show');
     clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1800);
   }
+  const HEAT = ['No heat', 'A little heat', 'Medium heat', 'Hot'];
+  const label = (t) => ({ Signature: 'House special', 'Best Seller': 'Best seller' }[t] || t);
   function itemCard(it) {
     const veg = it.tags.includes('Vegetarian');
     return `<article class="card">
       <a class="card-media" href="item.html?id=${it.id}">
         <img src="${photo(it.photo, 700)}" alt="${esc(it.name)}" loading="lazy">
-        ${it.tags[0] ? `<span class="tag ${veg ? 'veg' : ''}">${esc(it.tags[0])}</span>` : ''}
+        ${it.tags[0] ? `<span class="tag ${veg ? 'veg' : ''}">${esc(label(it.tags[0]))}</span>` : ''}
         ${it.soldOut ? '<span class="sold-out">Sold out today</span>' : ''}
       </a>
       <div class="card-body">
-        <div class="card-top"><h3><a href="item.html?id=${it.id}" style="text-decoration:none">${esc(it.name)}</a></h3><span class="price">${money(it.price)}</span>${it.tags[0] ? `<span class="mini-tag ${veg ? 'veg' : ''}">${veg ? '🌱 ' : '★ '}${esc(it.tags[0])}</span>` : ''}</div>
-        ${it.spicy ? `<span class="heat" aria-label="Spice level ${it.spicy} of 3">${'🌶'.repeat(it.spicy)}</span>` : ''}
+        <div class="card-top"><h3><a href="item.html?id=${it.id}" style="text-decoration:none">${esc(it.name)}</a></h3><span class="price">${money(it.price)}</span>${it.tags[0] ? `<span class="mini-tag ${veg ? 'veg' : ''}">${esc(label(it.tags[0]))}</span>` : ''}</div>
+        ${it.spicy ? `<span class="heat">${HEAT[it.spicy]}</span>` : ''}
         <p class="card-desc">${esc(it.desc)}</p>
         <div class="card-actions">
           <button class="btn btn-ink btn-sm" data-add="${it.id}" ${it.soldOut ? 'disabled' : ''}>Add to bag</button>
@@ -197,7 +199,7 @@ const LB = (() => {
     const b = e.target.closest('[data-add]'); if (!b) return;
     const menu = await getMenu(); const it = menu.items.find((i) => i.id === b.dataset.add);
     cart.add(b.dataset.add, 1);
-    toast(`<span>+1</span> ${esc(it?.name || 'Item')} added`);
+    toast(`${esc(it?.name || 'Item')} added to your bag`);
   });
 
   // generic form wiring → POST /api/forms/:type → thanks page
@@ -224,5 +226,5 @@ const LB = (() => {
   }
 
   document.addEventListener('DOMContentLoaded', () => { renderHeader(); renderFooter(); renderBagCount(); reveal(); });
-  return { BRAND, photo, money, esc, qs, api, getMenu, cart, toast, itemCard, wireForm, reveal, store };
+  return { BRAND, photo, money, esc, qs, api, getMenu, cart, toast, itemCard, wireForm, reveal, store, HEAT, label };
 })();

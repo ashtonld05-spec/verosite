@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Menu Item — La Brasa Taquería — VERO Digital concept website</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261208c">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208h">
 <style>
   .pdp { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 5vw, 72px); padding: 48px 0 80px; align-items: start; }
   @media (max-width: 900px) { .pdp { grid-template-columns: 1fr; } }
@@ -40,7 +40,7 @@
   </section>
 </main>
 <div id="site-footer"></div>
-<script src="assets/app.js?v=20261208c"></script>
+<script src="assets/app.js?v=20261208h"></script>
 <script>
   (async () => {
     const menu = await LB.getMenu();
@@ -57,8 +57,8 @@
           <h1>${LB.esc(it.name)}</h1>
           <div class="price">${LB.money(it.price)}</div>
           <div class="meta">
-            ${it.tags.map((t) => `<span class="badge">${LB.esc(t)}</span>`).join('')}
-            <span class="badge">${it.spicy ? '🌶'.repeat(it.spicy) + ' Spice' : 'Mild'}</span>
+            ${it.tags.map((t) => `<span class="badge">${LB.esc(LB.label(t))}</span>`).join('')}
+            <span class="badge">${LB.HEAT[it.spicy || 0]}</span>
           </div>
           <p class="lead" style="max-width:none">${LB.esc(it.desc)}</p>
           <label style="margin-top:20px">Special instructions (optional)

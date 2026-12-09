@@ -2,56 +2,66 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Brasa Taquería — VERO Digital concept website — Wood-Fired Tacos & Burritos in Las Vegas</title>
+<title>La Brasa Taquería — VERO Digital concept website — Mesquite Tacos in Las Vegas</title>
 <meta name="description" content="Wood-fired tacos, burritos and aguas frescas made by hand in Las Vegas. Order online for pickup in 15 minutes.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261208c">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208h">
 <style>
-  .hero { position: relative; overflow: hidden; padding: clamp(56px, 8vw, 104px) 0 clamp(72px, 9vw, 120px); }
-  .hero::after { content: ''; position: absolute; right: -10%; top: -30%; width: 60%; aspect-ratio: 1; background: radial-gradient(circle, rgba(232,85,45,.35), transparent 65%); pointer-events: none; }
-  .hero h1 { color: var(--cream); }
-  .hero h1 em { font-style: normal; color: var(--ember); }
-  .hero-visual { position: relative; }
-  .hero-visual .photo { aspect-ratio: 1.05; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
-  .hero-badge { position: absolute; left: -28px; bottom: 36px; background: var(--paper); color: var(--ink); border-radius: 18px; padding: 16px 20px; display: flex; gap: 14px; align-items: center; box-shadow: var(--shadow); z-index: 2; }
-  .hero-badge b { font: 800 30px var(--display); color: var(--ember); }
-  .hero-badge small { display: block; color: var(--muted); font-size: 13px; line-height: 1.3; }
-  .hero-tag { position: absolute; right: 20px; top: 20px; background: var(--gold); color: var(--ink); font-weight: 800; border-radius: 99px; padding: 10px 16px; font-size: 14px; z-index: 2; }
-  @media (max-width: 900px) { .hero-badge { left: 12px; } }
-  .stats { background: var(--ember); color: #fff; padding: 34px 0; }
-  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-  .stats b { font: 800 clamp(28px, 3.5vw, 40px) var(--display); display: block; line-height: 1.1; }
-  .stats span { color: #ffe0d6; font-weight: 500; }
-  @media (max-width: 700px) { .stats .wrap { grid-template-columns: 1fr 1fr; } }
-  .cat-tile { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 3/4; display: block; color: #fff; text-decoration: none; }
+  .hero { position: relative; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; min-height: 620px; }
+  .hero-copy { padding: clamp(48px, 7vw, 96px) clamp(16px, 5vw, 72px) clamp(48px, 6vw, 80px) max(24px, calc((100vw - 1200px) / 2)); display: flex; flex-direction: column; justify-content: center; }
+  .hero h1 { color: var(--cream); font-size: clamp(56px, 8.4vw, 112px); margin-bottom: 18px; }
+  .hero h1 span { color: var(--gold); }
+  .hero-copy p { color: var(--muted-on-dark); font-size: 20px; max-width: 34ch; }
+  .hero-photo { position: relative; min-height: 420px; }
+  .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-photo .price-tag { position: absolute; left: 24px; bottom: 24px; background: var(--paper); color: var(--ink); padding: 12px 16px; border-radius: 6px; box-shadow: var(--shadow); font-weight: 600; transform: rotate(-2deg); }
+  .hero-photo .price-tag b { font: 800 26px/1 var(--display); color: var(--ember); display: block; text-transform: uppercase; }
+  .infobar { background: var(--ink-2); color: var(--cream); border-top: 1px solid rgba(255,255,255,.06); }
+  .infobar .wrap { display: flex; flex-wrap: wrap; gap: 10px 32px; padding: 16px 0; font-weight: 600; }
+  .infobar a { color: var(--cream); text-decoration: none; }
+  .infobar .open { color: #7fd69a; }
+  .infobar .closed { color: #ff9b85; }
+  .board { background: var(--agave); color: #f6f1e6; border-radius: 10px; padding: clamp(28px, 4vw, 48px); box-shadow: inset 0 0 0 8px #174a31, inset 0 0 0 10px rgba(255,255,255,.15); }
+  .board h2 { color: #fff; margin-bottom: 6px; }
+  .board .sub { color: #cfe0d4; margin-bottom: 24px; }
+  .special { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px dashed rgba(255,255,255,.25); }
+  .special:last-child { border-bottom: 0; }
+  .special .when { font: 700 15px var(--body); color: var(--gold); min-width: 120px; }
+  .special .what { flex: 1; font-size: 18px; }
+  .special .what small { display: block; color: #cfe0d4; font-size: 15px; }
+  .special .cost { font: 800 26px var(--display); color: #fff; }
+  .cat-tile { position: relative; border-radius: 10px; overflow: hidden; aspect-ratio: 3/4; display: block; color: #fff; text-decoration: none; }
   .cat-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-  .cat-tile:hover img { transform: scale(1.06); }
-  .cat-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(22,18,15,.85), transparent 55%); }
-  .cat-tile div { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 1; }
-  .cat-tile h3 { font-size: 30px; margin: 0; }
+  .cat-tile:hover img { transform: scale(1.04); }
+  .cat-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28,23,19,.85), transparent 50%); }
+  .cat-tile div { position: absolute; left: 18px; right: 18px; bottom: 16px; z-index: 1; }
+  .cat-tile h3 { font: 800 34px/1 var(--display); text-transform: uppercase; margin: 0; }
   .cat-tile span { font-weight: 600; color: var(--gold); font-size: 14px; }
-  .review { background: var(--ink-2); border-radius: var(--radius); padding: 30px; border: 1px solid rgba(255,255,255,.06); }
-  .review p { font-size: 18px; color: var(--cream); }
-  .review cite { font-style: normal; color: var(--muted-on-dark); font-size: 14px; font-weight: 600; }
-  .band { background: var(--agave); color: var(--cream); border-radius: 28px; padding: clamp(36px, 5vw, 64px); display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; position: relative; overflow: hidden; }
-  .band h2 { margin: 0 0 8px; } .band p { color: #cfe3d3; margin: 0; }
-  .news { display: flex; gap: 12px; max-width: 520px; }
-  .news input { border-color: transparent; }
+  .band { background: var(--ember); color: #fff; border-radius: 10px; padding: clamp(28px, 4vw, 52px); display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap; }
+  .band h2 { margin: 0 0 6px; color: #fff; } .band p { color: #ffe2d8; margin: 0; max-width: 46ch; }
+  .rewards-line { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding: 24px 0 0; }
+  .rewards-line p { margin: 0; font-size: 18px; }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; min-height: 0; }
+    .hero-copy { padding: 40px 16px 36px; }
+    .hero-photo { min-height: 300px; order: -1; }
+  }
   @media (max-width: 640px) {
-    .hero { padding: 40px 0 56px; }
-    .hero-visual .photo { aspect-ratio: 4/3; }
-    .hero-badge { left: 12px; bottom: 12px; padding: 10px 14px; gap: 10px; }
-    .hero-badge b { font-size: 22px; }
-    .hero-tag { right: 12px; top: 12px; font-size: 12px; padding: 7px 12px; }
-    .stats { padding: 26px 0; } .stats .wrap { gap: 16px 12px; } .stats span { font-size: 14px; line-height: 1.35; display: block; }
-    .cat-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-    .cat-tile { aspect-ratio: 4/5; border-radius: 16px; }
-    .cat-tile div { left: 12px; right: 12px; bottom: 12px; }
-    .cat-tile h3 { font-size: 20px; } .cat-tile span { font-size: 12px; }
-    .review { padding: 22px; } .review p { font-size: 16px; }
-    .band { border-radius: 20px; padding: 28px 22px; } .band .btn { width: 100%; }
-    .panel .btn { width: 100%; }
+    .hero h1 { font-size: 60px; }
+    .hero-copy p { font-size: 17px; }
+    .hero-photo { min-height: 260px; }
+    .hero-photo .price-tag { left: 12px; bottom: 12px; padding: 10px 12px; font-size: 14px; }
+    .hero-photo .price-tag b { font-size: 22px; }
+    .infobar .wrap { gap: 6px 18px; font-size: 14px; padding: 12px 0; }
+    .board { padding: 24px 18px; }
+    .special { flex-wrap: wrap; gap: 2px 10px; }
+    .special .when { min-width: 0; width: 100%; font-size: 13px; }
+    .special .what { font-size: 16px; } .special .cost { font-size: 22px; }
+    .cat-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .cat-tile { aspect-ratio: 4/5; } .cat-tile div { left: 12px; bottom: 12px; } .cat-tile h3 { font-size: 26px; } .cat-tile span { font-size: 12px; }
+    .band { padding: 26px 20px; } .band .btn, .rewards-line .btn { width: 100%; }
   }
 </style>
 <style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-bar .vback-r{background:#FFFFFF;color:#0A0A0C;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
@@ -62,104 +72,106 @@
 <div id="site-header"></div>
 
 <main>
-  <!-- HERO -->
   <section class="hero on-dark">
-    <div class="wrap split">
-      <div class="fade-up">
-        <span class="eyebrow" style="color:var(--gold)">Wood-fired · Las Vegas · Since 2014</span>
-        <h1>Tacos cooked over <em>real fire.</em></h1>
-        <p class="lead">Hand-pressed tortillas, mesquite-grilled meats and salsas made every morning. Order ahead and it's ready in 15 minutes.</p>
-        <div class="btn-row" style="margin-top:32px">
-          <a class="btn btn-ember" href="menu.html">Start Your Order →</a>
-          <a class="btn btn-cream" href="visit.html">Find Us</a>
+    <div class="picado on-ink" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1>Mesquite tacos on <span>Sunset Plaza.</span></h1>
+        <p>Corn tortillas pressed every morning. Al pastor off the trompo until close. Order ahead and pick it up at the side window.</p>
+        <div class="btn-row" style="margin-top:28px">
+          <a class="btn btn-ember" href="menu.html">Order for pickup</a>
+          <a class="btn btn-cream" href="menu.html#popular">See the menu</a>
         </div>
       </div>
-      <div class="hero-visual fade-up">
-        <span class="hero-tag">🌮 Taco Tuesday: 3 for $12</span>
-        <div class="photo"><img src="https://images.unsplash.com/photo-1760322328049-91bb196d41d9?auto=format&fit=crop&w=1200&q=80" alt="Four wood-fired tacos on a wooden board"></div>
-        <div class="hero-badge"><b>15</b><div><strong>minute pickup</strong><small>Order ahead, skip the line</small></div></div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1760322328049-91bb196d41d9?auto=format&fit=crop&w=1400&q=80" alt="Four tacos on a wooden board">
+        <div class="price-tag"><b>Taco Tuesday</b>3 al pastor tacos for $12</div>
       </div>
     </div>
   </section>
-
-  <div class="stats"><div class="wrap">
-    <div><b>15 min</b><span>average pickup time</span></div>
-    <div><b>Daily</b><span>fresh-pressed tortillas</span></div>
-    <div><b>100%</b><span>mesquite charcoal</span></div>
-    <div><b>12</b><span>salsas made from scratch</span></div>
+  <div class="infobar"><div class="wrap">
+    <span id="openline">Open today</span>
+    <a href="visit.html">742 Sunset Plaza Dr</a>
+    <a href="tel:+17025550148">(702) 555-0148</a>
   </div></div>
 
-  <!-- FAVORITES -->
   <section class="section">
     <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px">
-        <div><span class="eyebrow">Fan favorites</span><h2 style="margin:0">What everyone orders first</h2></div>
-        <a class="btn btn-ink" href="menu.html">See the Full Menu</a>
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px">
+        <div><span class="eyebrow">Where most people start</span><h2 style="margin:0">Most ordered</h2></div>
+        <a class="btn btn-ink" href="menu.html">Full menu</a>
       </div>
       <div class="grid g4" id="favorites"></div>
     </div>
   </section>
 
-  <!-- CATEGORIES -->
-  <section class="section on-cream">
+  <section class="section on-cream" style="padding-top:clamp(48px,7vw,88px)">
     <div class="wrap">
-      <div class="center" style="margin-bottom:44px"><span class="eyebrow">The menu</span><h2>Pick your craving</h2></div>
+      <div class="board">
+        <h2>This week</h2>
+        <p class="sub">Specials run all day unless it says otherwise.</p>
+        <div class="special"><span class="when">Tuesday</span><span class="what">Taco Tuesday<small>Three al pastor tacos</small></span><span class="cost">$12</span></div>
+        <div class="special"><span class="when">Sat &amp; Sun</span><span class="what">Birria weekend<small>Quesabirria with a cup of consomé</small></span><span class="cost">$14.50</span></div>
+        <div class="special"><span class="when">Daily, 2–5pm</span><span class="what">Afternoon aguas<small>Any large agua fresca</small></span><span class="cost">$3</span></div>
+        <div class="special"><span class="when">Sunday</span><span class="what">Kids eat free<small>One kid's taco with any adult plate</small></span><span class="cost">Free</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="margin-bottom:28px"><span class="eyebrow">The menu</span><h2 style="margin:0">What are you hungry for?</h2></div>
       <div class="grid g4 cat-grid">
-        <a class="cat-tile fade-up" href="menu.html#tacos"><img src="https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9?auto=format&fit=crop&w=700&q=80" alt="Street tacos with lime"><div><h3>Tacos</h3><span>5 kinds · from $4.50</span></div></a>
-        <a class="cat-tile fade-up" href="menu.html#burritos"><img src="https://images.unsplash.com/photo-1731090389603-d63060ee08a6?auto=format&fit=crop&w=700&q=80" alt="Burrito cut in half"><div><h3>Burritos</h3><span>5 kinds · from $12.50</span></div></a>
-        <a class="cat-tile fade-up" href="menu.html#quesadillas"><img src="https://images.unsplash.com/photo-1719957770167-bb66133ba808?auto=format&fit=crop&w=700&q=80" alt="Quesadilla cut in half"><div><h3>Quesadillas</h3><span>Quesabirria & more</span></div></a>
-        <a class="cat-tile fade-up" href="menu.html#drinks"><img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=700&q=80" alt="Agua de jamaica over ice"><div><h3>Aguas Frescas</h3><span>Made daily</span></div></a>
+        <a class="cat-tile" href="menu.html#tacos"><img src="https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9?auto=format&fit=crop&w=700&q=80" alt="Street tacos with lime" loading="lazy"><div><h3>Tacos</h3><span>From $4.50</span></div></a>
+        <a class="cat-tile" href="menu.html#burritos"><img src="https://images.unsplash.com/photo-1731090389603-d63060ee08a6?auto=format&fit=crop&w=700&q=80" alt="Burrito cut in half" loading="lazy"><div><h3>Burritos</h3><span>From $12.50</span></div></a>
+        <a class="cat-tile" href="menu.html#quesadillas"><img src="https://images.unsplash.com/photo-1719957770167-bb66133ba808?auto=format&fit=crop&w=700&q=80" alt="Quesadilla cut in half" loading="lazy"><div><h3>Quesadillas</h3><span>From $9.50</span></div></a>
+        <a class="cat-tile" href="menu.html#drinks"><img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=700&q=80" alt="Agua de jamaica over ice" loading="lazy"><div><h3>Aguas frescas</h3><span>Made every morning</span></div></a>
       </div>
     </div>
   </section>
 
-  <!-- STORY -->
-  <section class="section">
+  <section class="section on-cream">
     <div class="wrap split">
-      <div class="photo ratio-4-3 fade-up"><img src="https://images.unsplash.com/photo-1669867405064-f31e8707216e?auto=format&fit=crop&w=1100&q=80" alt="Chef chopping ingredients in the La Brasa kitchen" loading="lazy"></div>
-      <div class="fade-up">
-        <span class="eyebrow" style="color:var(--agave)">Our story</span>
-        <h2>Abuela's recipes. A grill master's fire.</h2>
-        <p class="lead">We started as a two-burner cart at a Saturday market. Today we still nixtamalize our own corn, toast our own chiles and cook every taco to order over mesquite.</p>
-        <a class="btn btn-ink" href="about.html" style="margin-top:12px">Read Our Story</a>
+      <div class="photo ratio-4-3" style="border-radius:10px"><img src="https://images.unsplash.com/photo-1669867405064-f31e8707216e?auto=format&fit=crop&w=1100&q=80" alt="Prepping vegetables in the kitchen" loading="lazy"></div>
+      <div>
+        <span class="eyebrow">Since 2014</span>
+        <h2>It started with one grill</h2>
+        <p class="lead">We opened as a weekend stand at the Saturday market with a borrowed grill and a cooler of pastor. Ten years later we still press our own tortillas, make the salsas each morning and cook everything over mesquite.</p>
+        <a class="btn btn-ink" href="about.html" style="margin-top:8px">Read our story</a>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section class="section on-dark">
-    <div class="wrap">
-      <div class="center" style="margin-bottom:44px"><span class="eyebrow" style="color:var(--gold)">Kind words</span><h2>Las Vegas keeps coming back</h2></div>
-      <div class="grid g3">
-        <div class="review fade-up"><div class="stars">★★★★★</div><p>“The al pastor is the real deal — you can see the trompo spinning from the line. Best tacos off the Strip, easy.”</p><cite>Sample review · Local Guide</cite></div>
-        <div class="review fade-up"><div class="stars">★★★★★</div><p>“Ordered online, walked in 12 minutes later and the bag was waiting. The birria burrito with consommé is ridiculous.”</p><cite>Sample review · Regular</cite></div>
-        <div class="review fade-up"><div class="stars">★★★★★</div><p>“They catered our office party for 80 people. On time, hot, and everyone asked where it came from.”</p><cite>Sample review · Catering client</cite></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CATERING + NEWSLETTER -->
   <section class="section">
-    <div class="wrap" style="display:grid;gap:28px">
-      <div class="band fade-up">
-        <div><h2>Taco bars for 20 to 500 guests</h2><p>Weddings, offices, birthdays — we bring the grill and the crew.</p></div>
-        <a class="btn btn-gold" href="catering.html">Plan Your Catering →</a>
+    <div class="wrap">
+      <div class="band">
+        <div><h2>Feeding a crowd?</h2><p>We do taco bars and burrito boxes for 20 to 500 people, from office lunches to weddings.</p></div>
+        <a class="btn btn-gold" href="catering.html">Get a catering quote</a>
       </div>
-      <div class="panel fade-up" style="display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap">
-        <div><h3 style="font-size:28px;margin-bottom:6px">Get a free taco on your birthday</h3><p class="muted" style="margin:0">Join La Brasa Rewards — earn a point for every dollar.</p></div>
-        <a class="btn btn-ember" href="rewards.html">Join Rewards — It's Free</a>
+      <div class="rewards-line">
+        <p><b>La Brasa Rewards:</b> a point for every dollar and a free taco on your birthday.</p>
+        <a class="btn btn-ink" href="rewards.html">Join for free</a>
       </div>
     </div>
   </section>
 </main>
 
 <div id="site-footer"></div>
-<script src="assets/app.js?v=20261208c"></script>
+<script src="assets/app.js?v=20261208h"></script>
 <script>
   (async () => {
     const menu = await LB.getMenu();
-    const picks = ['taco-al-pastor', 'burrito-birria', 'taco-carne-asada', 'side-nachos'];
-    document.getElementById('favorites').innerHTML = picks.map((id) => menu.items.find((i) => i.id === id)).filter(Boolean).map(LB.itemCard).join('');
+    const picks = menu.items.filter((i) => i.popular).sort((a, b) => a.popular - b.popular).slice(0, 4);
+    document.getElementById('favorites').innerHTML = picks.map(LB.itemCard).join('');
+    // open / closed line in Las Vegas time
+    const H = { 0: [10, 21], 1: [10, 22], 2: [10, 22], 3: [10, 22], 4: [10, 22], 5: [10, 25], 6: [10, 25] };
+    const lv = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' }));
+    const d = lv.getDay(), hr = lv.getHours() + lv.getMinutes() / 60, y = H[(d + 6) % 7];
+    const fmt = (h) => { h = h % 24; return h === 0 ? 'midnight' : h < 12 ? `${h}am` : h === 12 ? 'noon' : `${h - 12}pm`; };
+    const open = (hr >= H[d][0] && hr < H[d][1]) || (y[1] > 24 && hr < y[1] - 24);
+    const el = document.getElementById('openline');
+    el.className = open ? 'open' : 'closed';
+    el.textContent = open ? `Open now until ${fmt(hr < 10 ? y[1] : H[d][1])}` : `Closed, opens at ${fmt(H[hr < H[d][0] ? d : (d + 1) % 7][0])}`;
   })();
 </script>
 </body>

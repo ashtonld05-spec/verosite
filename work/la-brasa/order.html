@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Bag & Checkout — La Brasa Taquería — VERO Digital concept website</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261208c">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208h">
 <style>
   body { background: var(--cream); }
   .checkout { display: grid; grid-template-columns: 1.35fr 1fr; gap: 32px; padding: 40px 0 96px; align-items: start; }
@@ -59,7 +59,7 @@
   <div id="root"></div>
 </main>
 <div id="site-footer"></div>
-<script src="assets/app.js?v=20261208c"></script>
+<script src="assets/app.js?v=20261208h"></script>
 <script>
   const root = document.getElementById('root');
   let menu;
@@ -71,7 +71,7 @@
   function render() {
     const lines = LB.cart.items().map((l, idx) => ({ ...l, idx, item: menu.items.find((i) => i.id === l.id) })).filter((l) => l.item);
     if (!lines.length) {
-      root.innerHTML = `<div class="panel empty" style="margin:40px 0 96px"><div>🌮</div><h2>Your bag is empty</h2><p class="muted">Tacos don't order themselves. (Yet.)</p><a class="btn btn-ember" href="menu.html">Browse the Menu</a></div>`;
+      root.innerHTML = `<div class="panel empty" style="margin:40px 0 96px"><h2>Your bag is empty</h2><p class="muted">Add something from the menu and it will show up here.</p><a class="btn btn-ember" href="menu.html">Browse the Menu</a></div>`;
       return;
     }
     const subtotal = lines.reduce((s, l) => s + l.item.price * l.qty, 0);
@@ -112,7 +112,7 @@
         </div>
         <div class="form-error" role="alert"></div>
         <button class="btn btn-ember btn-block" type="submit">Pay securely with Square →</button>
-        <div class="secure">🔒 Card, Apple Pay, Google Pay & Cash App Pay — processed by Square</div>
+        <div class="secure">Card, Apple Pay, Google Pay and Cash App Pay, processed by Square</div>
       </form>
     </div>`;
     root.querySelectorAll('[data-q]').forEach((b) => b.onclick = () => { const l = LB.cart.items()[b.dataset.q]; LB.cart.setQty(+b.dataset.q, l.qty + +b.dataset.d); render(); });

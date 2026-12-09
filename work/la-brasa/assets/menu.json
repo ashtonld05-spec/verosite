@@ -3,12 +3,12 @@
     {
       "id": "tacos",
       "name": "Tacos",
-      "blurb": "Served on hand-pressed corn tortillas made every morning. Order two or three — nobody stops at one."
+      "blurb": "On corn tortillas we press every morning. Most people get two or three."
     },
     {
       "id": "burritos",
       "name": "Burritos",
-      "blurb": "Big flour tortillas, griddled until crisp, packed tight and built to travel."
+      "blurb": "Flour tortillas, griddled so the outside gets crisp."
     },
     {
       "id": "quesadillas",
@@ -17,18 +17,18 @@
     },
     {
       "id": "sides",
-      "name": "Starters & Sides",
-      "blurb": "For the table, or just for you."
+      "name": "Starters & sides",
+      "blurb": "For the table."
     },
     {
       "id": "drinks",
-      "name": "Aguas Frescas",
-      "blurb": "Made in-house daily from real fruit."
+      "name": "Aguas frescas",
+      "blurb": "Made from real fruit every morning."
     },
     {
       "id": "desserts",
-      "name": "Postres",
-      "blurb": "Save room. Seriously."
+      "name": "Desserts",
+      "blurb": "Two things, both worth it."
     }
   ],
   "items": [

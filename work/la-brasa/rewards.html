@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Brasa Rewards — Free Tacos, Basically</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261208c">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208h">
 <style>
   body { background: var(--gold); }
   .rw-hero { padding: 72px 0 96px; }
@@ -17,7 +17,7 @@
   .tier h3 { font-size: 28px; }
   .tier .pts { font-weight: 800; color: var(--ember); }
   .perk-row { display: flex; gap: 14px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--line); }
-  .perk-row span { font-size: 26px; }
+  .perk-row .pn { flex: none; width: 34px; height: 34px; border-radius: 6px; background: var(--ink); color: var(--gold); display: grid; place-items: center; font: 800 20px var(--display); }
   @media (max-width: 640px) {
     .rw-hero { padding: 40px 0 56px; }
     .rw-hero h1 { font-size: 52px; }
@@ -38,12 +38,12 @@
     <div class="wrap split">
       <div>
         <div class="crumbs" style="color:var(--ink)"><a href="index.html">Home</a> / Rewards</div>
-        <h1>Eat tacos.<br>Get tacos.</h1>
+        <h1>Eat tacos.<br>Earn tacos.</h1>
         <p class="lead" style="color:var(--ink)">Earn 1 point per $1. Every 100 points = a free entrée. Plus a free taco on your birthday, just for showing up.</p>
         <a class="btn btn-ink" href="#join" style="margin-top:12px">Join Free in 30 Seconds</a>
       </div>
       <div class="member-card" aria-hidden="true">
-        <div style="display:flex;justify-content:space-between;align-items:center"><strong style="font-family:var(--display);font-size:26px">🔥 La Brasa</strong><span class="badge" style="background:var(--gold);color:var(--ink)">Fuego tier</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center"><strong style="font:800 30px/1 var(--display);text-transform:uppercase">La Brasa</strong><span class="badge" style="background:var(--gold);color:var(--ink)">Fuego tier</span></div>
         <div><div class="pts">240 pts</div><div style="color:var(--muted-on-dark)">2 free entrées ready</div></div>
         <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--muted-on-dark)"><span>MEMBER SINCE 2024</span><span>•••• 0148</span></div>
       </div>
@@ -65,9 +65,9 @@
     <div class="wrap split" style="align-items:start">
       <div>
         <h2>Join La Brasa Rewards</h2>
-        <div class="perk-row"><span>🎂</span><div><strong>Birthday treat</strong><p class="muted" style="margin:0">A free taco (or better) every year.</p></div></div>
-        <div class="perk-row"><span>🌮</span><div><strong>Free entrée every 100 pts</strong><p class="muted" style="margin:0">Points never expire while you're active.</p></div></div>
-        <div class="perk-row"><span>📣</span><div><strong>First dibs</strong><p class="muted" style="margin:0">Secret menu drops and event invites.</p></div></div>
+        <div class="perk-row"><span class="pn">1</span><div><strong>Birthday treat</strong><p class="muted" style="margin:0">A free taco (or better) every year.</p></div></div>
+        <div class="perk-row"><span class="pn">2</span><div><strong>Free entrée every 100 pts</strong><p class="muted" style="margin:0">Points never expire while you're active.</p></div></div>
+        <div class="perk-row"><span class="pn">3</span><div><strong>First dibs</strong><p class="muted" style="margin:0">Secret menu drops and event invites.</p></div></div>
       </div>
       <form class="panel form" id="rw-form" novalidate>
         <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -83,7 +83,7 @@
   </section>
 </main>
 <div id="site-footer"></div>
-<script src="assets/app.js?v=20261208c"></script>
+<script src="assets/app.js?v=20261208h"></script>
 <script>LB.wireForm(document.getElementById('rw-form'), 'rewards', 'thanks.html?type=rewards');</script>
 </body>
 </html>

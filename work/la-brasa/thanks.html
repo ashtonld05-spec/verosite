@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thank You — La Brasa Taquería — VERO Digital concept website</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261208c">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20261208h">
 <style>
   .ty { min-height: calc(100vh - 116px); display: grid; place-items: center; text-align: center; padding: 80px 0; background: radial-gradient(circle at 50% 0%, rgba(232,85,45,.35), transparent 60%), var(--ink); color: var(--cream); }
   .ty .icon { font-size: 88px; line-height: 1; margin-bottom: 18px; animation: pop .6s cubic-bezier(.2,.9,.3,1.4); }
@@ -21,22 +21,22 @@
 <body><div class="vback-bar"><a class="vback-l" href="../../work.html#case-6"><img src="../../images/vero-mark.png" alt="" style="height:16px;width:auto">&larr; Back to Our Work</a><span class="vback-m">Concept website designed by VERO Digital</span><a class="vback-r" href="../../book.html#book">Get a Site Like This</a></div>
 <div id="site-header"></div>
 <main class="ty"><div class="wrap">
-  <div class="icon" id="icon">🎉</div>
+  <div class="icon" id="icon" style="width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
   <h1 id="t">Thank you!</h1>
   <p id="p">We got your message.</p>
   <div class="btn-row" style="justify-content:center" id="cta"></div>
 </div></main>
 <div id="site-footer"></div>
-<script src="assets/app.js?v=20261208c"></script>
+<script src="assets/app.js?v=20261208h"></script>
 <script>
   const C = {
-    catering: ['🎉', 'Quote request received!', 'Our catering lead will email you a custom quote within one business day. Want to start a tasting order meanwhile?', [['menu.html', 'Browse the Menu', 'ember'], ['catering.html', 'Back to Catering', 'ghost']]],
-    rewards: ['🌮', "You're in!", "Welcome to La Brasa Rewards. Check your inbox for your member card — your birthday taco is already waiting.", [['menu.html', 'Order & Earn Points', 'ember'], ['rewards.html', 'See Your Perks', 'ghost']]],
-    careers: ['🔥', 'Application sent!', "Thanks for wanting to work the fire with us. A manager will text you within 48 hours.", [['about.html', 'Meet the Team', 'ember'], ['index.html', 'Back Home', 'ghost']]],
-    contact: ['📬', 'Message sent!', "Thanks for reaching out. We reply to every message within one day — usually much faster.", [['menu.html', 'Order Something', 'ember'], ['index.html', 'Back Home', 'ghost']]],
+    catering: ['', 'We got your request', 'Our catering lead will email you a custom quote within one business day. Want to start a tasting order meanwhile?', [['menu.html', 'Browse the Menu', 'ember'], ['catering.html', 'Back to Catering', 'ghost']]],
+    rewards: ['', "You're in", "Welcome to La Brasa Rewards. Check your inbox for your member card — your birthday taco is already waiting.", [['menu.html', 'Order & Earn Points', 'ember'], ['rewards.html', 'See Your Perks', 'ghost']]],
+    careers: ['', 'Application received', "Thanks for applying. A manager will text you within two days.", [['about.html', 'Meet the Team', 'ember'], ['index.html', 'Back Home', 'ghost']]],
+    contact: ['', 'Message sent', "Thanks for reaching out. We reply to every message within one day — usually much faster.", [['menu.html', 'Order Something', 'ember'], ['index.html', 'Back Home', 'ghost']]],
   };
   const [icon, t, p, ctas] = C[LB.qs('type')] || C.contact;
-  document.getElementById('icon').textContent = icon; document.getElementById('t').textContent = t; document.getElementById('p').textContent = p;
+  document.getElementById('t').textContent = t; document.getElementById('p').textContent = p;
   document.getElementById('cta').innerHTML = ctas.map(([h, l, s]) => `<a class="btn btn-${s}" href="${h}">${l}</a>`).join('');
 </script>
 </body>
