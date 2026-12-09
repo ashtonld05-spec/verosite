@@ -46,6 +46,17 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 </style>
 <style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-bar .vback-r{background:#FFFFFF;color:#0A0A0C;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
 <meta name="robots" content="noindex, follow">
+<style>/* phone fixes */
+@media (max-width: 640px) {
+  .vback-fab { display: none !important; }
+  #app [style*="font-size: 10px"], #app [style*="font-size: 11px"] { font-size: 12.5px !important; }
+  #app footer a { display: inline-block; padding: 5px 0; }
+  #app h1 { overflow-wrap: break-word; }
+  #app [style*="letter-spacing: 0.18em"], #app [style*="letter-spacing: 0.16em"], #app [style*="letter-spacing: 0.2em"] { letter-spacing: 0.08em !important; }
+  #app input, #app select, #app textarea { font-size: 16px !important; }
+  #app section[aria-label="Customer stories"] blockquote { font-size: 21px !important; line-height: 1.25 !important; }
+}
+</style>
 </head>
 <body><div class="vback-bar"><a class="vback-l" href="../work.html#case-1"><img src="../images/vero-mark.png" alt="" style="height:16px;width:auto">&larr; Back to Our Work</a><span class="vback-m">Concept website designed by VERO Digital</span><a class="vback-r" href="../book.html#book">Get a Site Like This</a></div>
 <div id="app">
@@ -82,7 +93,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 </nav>
 <div style="position: relative; max-width: 1440px; width: 100%; margin: 0 auto; padding: 0 clamp(20px, 8.3vw, 120px) clamp(40px, 6.6vw, 96px); box-sizing: border-box">
 <div class="sg-up" style="display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #D9CBB3"><span style="width: 28px; height: 2px; background: #D9CBB3"></span>Residential &amp; Commercial Roofing</div>
-<h1 class="sg-up" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 7.8vw, 112px); line-height: 0.92; text-transform: uppercase; margin: 24px 0 0; max-width: 980px">Built to stand up to every storm.</h1>
+<h1 class="sg-up" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 7.8vw, 112px); line-height: 0.92; text-transform: uppercase; margin: 24px 0 0; max-width: 980px">Roof leaking? We’ll come take a look.</h1>
 <div class="sg-up2" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px; margin-top: 30px">
 <p style="font-size: clamp(17px, 1.4vw, 20px); line-height: 1.55; color: #E9E4DA; max-width: 560px; margin: 0">Roof replacement, repair and inspections for Lakemont County homes and businesses, installed by a crew that takes pride in every line of shingles.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
@@ -175,7 +186,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 <section aria-labelledby="why-h" style="background: #1F2326; color: #FFFFFF">
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #D9CBB3"><span style="width: 28px; height: 2px; background: #D9CBB3"></span>Why Stonegate</div>
-<h2 id="why-h" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 72px); line-height: 1; text-transform: uppercase; margin: 24px 0 0; max-width: 1100px">We don’t cut corners on the one thing that protects everything else.</h2>
+<h2 id="why-h" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 72px); line-height: 1; text-transform: uppercase; margin: 24px 0 0; max-width: 1100px">Why homeowners pick us</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px; margin-top: clamp(40px, 5vw, 72px)">
 
 <div style="border-top: 2px solid rgba(217,203,179,0.5); padding-top: 28px">
@@ -251,7 +262,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 
 <section aria-label="Customer stories" aria-roledescription="carousel" style="background: #F4EFE7">
 <div style="max-width: 1100px; margin: 0 auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; text-align: center">
-<div style="display: inline-flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1E3B30"><span style="width: 28px; height: 2px; background: #1E3B30"></span>Customer stories<span style="width: 28px; height: 2px; background: #1E3B30"></span></div>
+<div style="display: inline-flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1E3B30"><span style="width: 28px; height: 2px; background: #1E3B30"></span>Customer stories (samples for this concept)<span style="width: 28px; height: 2px; background: #1E3B30"></span></div>
 <div role="img" aria-label="5 out of 5 stars" style="display: flex; justify-content: center; gap: 4px; margin-top: 28px"><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg></div>
 <div aria-live="polite" style="display: grid; margin-top: 24px">
 
@@ -322,7 +333,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 96px">
 <div style="flex: 1 1 320px; min-width: 0">
 <div style="display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1E3B30"><span style="width: 28px; height: 2px; background: #1E3B30"></span>FAQ</div>
-<h2 style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(38px, 4.4vw, 64px); line-height: 0.98; text-transform: uppercase; margin: 20px 0 0">Good questions</h2>
+<h2 style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(38px, 4.4vw, 64px); line-height: 0.98; text-transform: uppercase; margin: 20px 0 0">Common questions</h2>
 <p style="font-size: 18px; line-height: 1.6; color: #5B6166; margin: 18px 0 0">Ask us anything about your roof. We’d rather you have the full picture.</p>
 </div>
 <div style="flex: 1.4 1 480px; min-width: 0; border-top: 1px solid rgba(31,35,38,0.15)">
@@ -460,7 +471,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 </nav>
 <div style="position: relative; max-width: 1440px; width: 100%; margin: 0 auto; padding: 0 clamp(20px, 8.3vw, 120px) clamp(40px, 6.6vw, 96px); box-sizing: border-box">
 <div class="sg-up" style="display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #D9CBB3"><span style="width: 28px; height: 2px; background: #D9CBB3"></span>Residential &amp; Commercial Roofing</div>
-<h1 class="sg-up" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 7.8vw, 112px); line-height: 0.92; text-transform: uppercase; margin: 24px 0 0; max-width: 980px">Built to stand up to every storm.</h1>
+<h1 class="sg-up" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 7.8vw, 112px); line-height: 0.92; text-transform: uppercase; margin: 24px 0 0; max-width: 980px">Roof leaking? We’ll come take a look.</h1>
 <div class="sg-up2" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px; margin-top: 30px">
 <p style="font-size: clamp(17px, 1.4vw, 20px); line-height: 1.55; color: #E9E4DA; max-width: 560px; margin: 0">Roof replacement, repair and inspections for Lakemont County homes and businesses, installed by a crew that takes pride in every line of shingles.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
@@ -547,7 +558,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 <section aria-labelledby="why-h" style="background: #1F2326; color: #FFFFFF">
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #D9CBB3"><span style="width: 28px; height: 2px; background: #D9CBB3"></span>Why Stonegate</div>
-<h2 id="why-h" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 72px); line-height: 1; text-transform: uppercase; margin: 24px 0 0; max-width: 1100px">We don’t cut corners on the one thing that protects everything else.</h2>
+<h2 id="why-h" style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 72px); line-height: 1; text-transform: uppercase; margin: 24px 0 0; max-width: 1100px">Why homeowners pick us</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px; margin-top: clamp(40px, 5vw, 72px)">
 <sc-for list="{{reasons}}" as="r" hint-placeholder-count="3">
 <div style="border-top: 2px solid rgba(217,203,179,0.5); padding-top: 28px">
@@ -595,7 +606,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 <!-- TESTIMONIAL CAROUSEL -->
 <section aria-label="Customer stories" aria-roledescription="carousel" style="background: #F4EFE7">
 <div style="max-width: 1100px; margin: 0 auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; text-align: center">
-<div style="display: inline-flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1E3B30"><span style="width: 28px; height: 2px; background: #1E3B30"></span>Customer stories<span style="width: 28px; height: 2px; background: #1E3B30"></span></div>
+<div style="display: inline-flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1E3B30"><span style="width: 28px; height: 2px; background: #1E3B30"></span>Customer stories (samples for this concept)<span style="width: 28px; height: 2px; background: #1E3B30"></span></div>
 <div role="img" aria-label="5 out of 5 stars" style="display: flex; justify-content: center; gap: 4px; margin-top: 28px"><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E3B30" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg></div>
 <div aria-live="polite" style="display: grid; margin-top: 24px">
 <sc-for list="{{reviews}}" as="r" hint-placeholder-count="3">
@@ -638,7 +649,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E3B30;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 96px">
 <div style="flex: 1 1 320px; min-width: 0">
 <div style="display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #1E3B30"><span style="width: 28px; height: 2px; background: #1E3B30"></span>FAQ</div>
-<h2 style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(38px, 4.4vw, 64px); line-height: 0.98; text-transform: uppercase; margin: 20px 0 0">Good questions</h2>
+<h2 style="font-family: 'Archivo Narrow', sans-serif; font-weight: 700; font-size: clamp(38px, 4.4vw, 64px); line-height: 0.98; text-transform: uppercase; margin: 20px 0 0">Common questions</h2>
 <p style="font-size: 18px; line-height: 1.6; color: #5B6166; margin: 18px 0 0">Ask us anything about your roof. We’d rather you have the full picture.</p>
 </div>
 <div style="flex: 1.4 1 480px; min-width: 0; border-top: 1px solid rgba(31,35,38,0.15)">

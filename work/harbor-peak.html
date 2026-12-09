@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="../images/vero-mark.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700;800&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 html{scroll-behavior:smooth}
 body{margin:0;background:#FFFFFF}
@@ -40,12 +40,22 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 </style>
 <style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-bar .vback-r{background:#FFFFFF;color:#0A0A0C;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
 <meta name="robots" content="noindex, follow">
+<style>/* phone fixes */
+@media (max-width: 640px) {
+  .vback-fab { display: none !important; }
+  #app [style*="font-size: 10px"], #app [style*="font-size: 11px"] { font-size: 12.5px !important; }
+  #app footer a { display: inline-block; padding: 5px 0; }
+  #app h1 { overflow-wrap: break-word; }
+  #app [style*="letter-spacing: 0.18em"], #app [style*="letter-spacing: 0.16em"], #app [style*="letter-spacing: 0.2em"] { letter-spacing: 0.08em !important; }
+  #app input, #app select, #app textarea { font-size: 16px !important; }
+}
+</style>
 </head>
 <body><div class="vback-bar"><a class="vback-l" href="../work.html#case-0"><img src="../images/vero-mark.png" alt="" style="height:16px;width:auto">&larr; Back to Our Work</a><span class="vback-m">Concept website designed by VERO Digital</span><a class="vback-r" href="../book.html#book">Get a Site Like This</a></div>
 <div id="app">
 
 
-<div style="font-family: Inter, system-ui, sans-serif; color: #0B1F3A; background: #FFFFFF; width: 100%; overflow-x: hidden">
+<div style="font-family: 'Source Sans 3', system-ui, sans-serif; color: #0B1F3A; background: #FFFFFF; width: 100%; overflow-x: hidden">
 
 
 <div class="hp-util" style="background: #0B1F3A; color: #B9C6DA; font-size: 13px">
@@ -58,7 +68,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <nav class="hp-nav" aria-label="Main" style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 8.3vw, 120px); height: 80px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="#home" aria-label="Harbor Peak Heating and Air home" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
 <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #2F6FED; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"><path d="m3 19 6.5-11 4 6.5 2.5-3.5 5 8z"></path></svg></span>
-<span style="display: flex; flex-direction: column"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: -0.01em; color: #0B1F3A">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #2F6FED">HEATING &amp; AIR</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: -0.01em; color: #0B1F3A">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #2F6FED">HEATING &amp; AIR</span></span>
 </a>
 <div class="hp-links" style="display: flex; gap: 36px; font-size: 15px; font-weight: 500">
 <a href="#services" style="color: #0B1F3A; text-decoration: none">Services</a>
@@ -83,7 +93,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(36px, 6vw, 88px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 4.4vw, 64px)">
 <div class="hp-up" style="flex: 1 1 420px; min-width: 0">
 <div style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #D8E0EA; border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 500"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Heating · Cooling · Indoor Air Quality</div>
-<h1 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.02; letter-spacing: -0.03em; margin: 26px 0 0">Year-round comfort, installed and serviced right.</h1>
+<h1 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.02; letter-spacing: -0.03em; margin: 26px 0 0">Heating and AC repair for homes in Lakemont County.</h1>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 24px 0 0; max-width: 540px">Repairs, replacements and maintenance for homes across Lakemont County, with a clear, written estimate before any work begins.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
 <a class="hp-btn hp-primary" href="#contact" style="background: #2F6FED; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px">Book Service <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
@@ -94,7 +104,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <img src="../images/hvac-01-hero.jpg" alt="Harbor Peak technician servicing an outdoor air conditioning unit beside a home" style="display: block; width: 100%; height: clamp(300px, 39vw, 560px); object-fit: cover; object-position: 30% center; border-radius: 20px">
 <div class="hp-float" style="position: absolute; left: -36px; bottom: 40px; background: #FFFFFF; border-radius: 14px; padding: 16px 20px; display: flex; align-items: center; gap: 14px; box-shadow: 0 24px 50px -16px rgba(11,31,58,0.3)">
 <span style="width: 44px; height: 44px; border-radius: 10px; background: #EEF2F6; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h6"></path></svg></span>
-<span><span style="display: block; font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px">Written estimate</span><span style="display: block; font-size: 13px; color: #4B5B73">Approved by you before work starts</span></span>
+<span><span style="display: block; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 16px">Written estimate</span><span style="display: block; font-size: 13px; color: #4B5B73">Approved by you before work starts</span></span>
 </div>
 </div>
 </div>
@@ -120,7 +130,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div class="hp-img" style="flex: 1 1 380px; min-width: 0; border-radius: 20px"><img src="../images/hvac-02-about.jpg" alt="Two Harbor Peak technicians reviewing a job on a tablet beside their service van" style="display: block; width: 100%; height: clamp(400px, 43vw, 620px); object-fit: cover; object-position: center 25%"></div>
 <div style="flex: 1 1 420px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">About Harbor Peak</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">A local team that treats your home like it’s our own.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">A small local crew, not a call center.</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 20px 0 0">Harbor Peak Heating &amp; Air keeps Lakemont County homes comfortable through every season. We diagnose carefully, explain what we find in plain language and give you options that fit your home and budget.</p>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 16px 0 0">From a quick repair to a full system replacement, the same standard applies: show up on time, protect your home and leave everything working properly.</p>
 <ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-direction: column; gap: 12px">
@@ -137,7 +147,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="max-width: 640px">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7FA6F7">Services</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Everything your system needs, under one roof.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What we do</h2>
 </div>
 <a class="hp-btn" href="#contact" style="border: 1px solid rgba(255,255,255,0.4); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 14px 22px; border-radius: 10px">Book a service visit</a>
 </div>
@@ -145,7 +155,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <article class="hp-card" style="background: #132B4F; border-radius: 18px; overflow: hidden">
 <div style="overflow: hidden"><img src="../images/hvac-03-cooling.jpg" alt="Technician checking refrigerant gauges on an AC unit" style="display: block; width: 100%; height: 240px; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1)"></div>
 <div style="padding: 28px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 22px; margin: 0">Air Conditioning</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 22px; margin: 0">Air Conditioning</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 12px 0 0">Repair, replacement and seasonal tune-ups for central air and heat pumps.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px; margin-top: 16px">Book this service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -153,7 +163,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <article class="hp-card" style="background: #132B4F; border-radius: 18px; overflow: hidden">
 <div style="overflow: hidden"><img src="../images/hvac-04-heating.jpg" alt="Technician testing a residential furnace" style="display: block; width: 100%; height: 240px; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1)"></div>
 <div style="padding: 28px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 22px; margin: 0">Heating</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 22px; margin: 0">Heating</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 12px 0 0">Furnace and heat pump service that keeps your home warm when it matters.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px; margin-top: 16px">Book this service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -161,7 +171,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <article class="hp-card" style="background: #132B4F; border-radius: 18px; overflow: hidden">
 <div style="overflow: hidden"><img src="../images/hvac-05-air-quality.jpg" alt="Living room with a wall-mounted ductless mini-split" style="display: block; width: 100%; height: 240px; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1)"></div>
 <div style="padding: 28px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 22px; margin: 0">Indoor Air Quality</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 22px; margin: 0">Indoor Air Quality</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 12px 0 0">Filtration, humidity control and ductless systems for cleaner, healthier air.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px; margin-top: 16px">Book this service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -186,29 +196,29 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <section aria-labelledby="why-h" style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 88px)">
 <div style="flex: 1 1 360px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">Why Harbor Peak</div>
-<h2 id="why-h" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">Comfort is personal. So is how we work.</h2>
+<h2 id="why-h" style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">How we do things</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 20px 0 0">We built Harbor Peak around the things homeowners tell us matter most: respect for their time, honest pricing and work that lasts.</p>
 <a class="hp-btn hp-primary" href="#contact" style="background: #2F6FED; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px; margin-top: 28px">Book Service <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
 <div style="flex: 1.2 1 440px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); column-gap: 40px">
 
 <div style="border-top: 1px solid #D8E0EA; padding: 28px 0">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 0">Respect for your time</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 0">Respect for your time</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">Scheduled arrival windows and a call when we’re on the way.</p>
 </div>
 
 <div style="border-top: 1px solid #D8E0EA; padding: 28px 0">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 0">Clear, written pricing</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 0">Clear, written pricing</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">You approve the estimate before work starts. No surprises.</p>
 </div>
 
 <div style="border-top: 1px solid #D8E0EA; padding: 28px 0">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 0">Done right, checked twice</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 0">Done right, checked twice</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">Every job ends with a full system test and a walkthrough.</p>
 </div>
 
 <div style="border-top: 1px solid #D8E0EA; padding: 28px 0">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 0">Right-sized recommendations</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 0">Right-sized recommendations</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">We recommend the system your home actually needs, nothing more.</p>
 </div>
 
@@ -220,31 +230,31 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 7.6vw, 110px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="text-align: center; max-width: 720px; margin: 0 auto">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">How it works</div>
-<h2 id="proc-h" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Four simple steps to a comfortable home.</h2>
+<h2 id="proc-h" style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What happens after you call</h2>
 </div>
 <ol style="list-style: none; padding: 0; margin: clamp(36px, 3.9vw, 56px) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 32px">
 
 <li style="border-top: 2px solid #2F6FED; padding-top: 24px">
-<div style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">01</div>
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Request</h3>
+<div style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">01</div>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Request</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">Book online or call. Tell us what’s going on.</p>
 </li>
 
 <li style="border-top: 2px solid #2F6FED; padding-top: 24px">
-<div style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">02</div>
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Diagnose</h3>
+<div style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">02</div>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Diagnose</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">A technician inspects your system and explains your options.</p>
 </li>
 
 <li style="border-top: 2px solid #2F6FED; padding-top: 24px">
-<div style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">03</div>
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Approve</h3>
+<div style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">03</div>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Approve</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">Choose the solution that fits, and get it in writing.</p>
 </li>
 
 <li style="border-top: 2px solid #2F6FED; padding-top: 24px">
-<div style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">04</div>
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Comfort</h3>
+<div style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">04</div>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">Comfort</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">We complete the work, test everything and clean up.</p>
 </li>
 
@@ -255,13 +265,13 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 
 <section id="projects" style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">Recent work</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Clean installs. Tidy finishes.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Recent installs</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: clamp(32px, 3.3vw, 48px)">
 <div class="hp-img" style="flex: 1 1 420px; min-width: 0; border-radius: 18px"><img src="../images/hvac-06-install.jpg" alt="Newly installed AC condenser on a concrete pad beside a landscaped home" style="display: block; width: 100%; height: clamp(260px, 36vw, 520px); object-fit: cover"></div>
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <div class="hp-img" style="border-radius: 18px"><img src="../images/hvac-07-thermostat.jpg" alt="Homeowner adjusting a smart thermostat" style="display: block; width: 100%; height: clamp(220px, 17vw, 248px); object-fit: cover"></div>
 <div style="flex: 1; min-height: 220px; background: #0B1F3A; color: #FFFFFF; border-radius: 18px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 24px; margin: 0">Thinking about a new system?</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 24px; margin: 0">Thinking about a new system?</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 0">Get a written estimate for a replacement sized to your home.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px">Request an estimate <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -273,26 +283,26 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <section aria-labelledby="rev-h" style="background: #EEF2F6">
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 7.6vw, 110px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">Customer reviews</div>
-<h2 id="rev-h" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What homeowners say.</h2>
+<h2 id="rev-h" style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What customers said</h2>
 <div style="font-size: 13px; color: #4B5B73; margin-top: 12px">Sample reviews written for this concept design.</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 36px">
 
 <figure style="margin: 0; background: #FFFFFF; border-radius: 16px; padding: 32px">
 <div role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg></div>
 <blockquote style="margin: 18px 0 0; font-size: 17px; line-height: 1.6">“Our AC quit on the hottest weekend of the summer. They had someone out the next morning, found a failed capacitor, showed me the old part and had us cooling again before lunch. The price matched the estimate exactly.”</blockquote>
-<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: Manrope, sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">JM</span><span><span style="display: block; font-weight: 600; font-size: 15px">Jessica M.</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">Riverside Park · AC repair</span></span></figcaption>
+<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">JM</span><span><span style="display: block; font-weight: 600; font-size: 15px">Jessica M.</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">Riverside Park · AC repair</span></span></figcaption>
 </figure>
 
 <figure style="margin: 0; background: #FFFFFF; border-radius: 16px; padding: 32px">
 <div role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg></div>
 <blockquote style="margin: 18px 0 0; font-size: 17px; line-height: 1.6">“We got three quotes for a new furnace. Harbor Peak was the only company that actually measured the house instead of guessing. The install crew put down drop cloths and left our basement cleaner than they found it.”</blockquote>
-<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: Manrope, sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">DR</span><span><span style="display: block; font-weight: 600; font-size: 15px">Dan R.</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">Oak Hollow · Furnace replacement</span></span></figcaption>
+<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">DR</span><span><span style="display: block; font-weight: 600; font-size: 15px">Dan R.</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">Oak Hollow · Furnace replacement</span></span></figcaption>
 </figure>
 
 <figure style="margin: 0; background: #FFFFFF; border-radius: 16px; padding: 32px">
 <div role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg></div>
 <blockquote style="margin: 18px 0 0; font-size: 17px; line-height: 1.6">“Signed up for the maintenance plan after our first tune-up. The tech explained everything in plain English and never tried to upsell us. Booking is easy, and they always call when they are on the way.”</blockquote>
-<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: Manrope, sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">PK</span><span><span style="display: block; font-weight: 600; font-size: 15px">Priya K.</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">Westbrook · Maintenance plan</span></span></figcaption>
+<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">PK</span><span><span style="display: block; font-weight: 600; font-size: 15px">Priya K.</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">Westbrook · Maintenance plan</span></span></figcaption>
 </figure>
 
 </div>
@@ -301,11 +311,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 
 
 <section id="areas" style="background: #0B1F3A; color: #FFFFFF; position: relative; overflow: hidden">
-<div aria-hidden="true" style="position: absolute; width: 640px; height: 640px; right: -180px; top: -240px; border-radius: 50%; background: radial-gradient(circle, rgba(47,111,237,0.5), rgba(47,111,237,0) 65%)"></div>
+
 <div style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 72px)">
 <div style="flex: 1 1 380px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7FA6F7">Service areas</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Proudly serving Lakemont County.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Where we work</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #B9C6DA; margin: 18px 0 0">Don’t see your town? Give us a call. We may still be able to help.</p>
 <a class="hp-btn" href="tel:5550102040" style="margin-top: 28px; background: #FFFFFF; color: #0B1F3A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 15px 24px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>Call (555) 010-2040</a>
 </div>
@@ -336,23 +346,23 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(28px, 5.5vw, 80px)">
 <div style="flex: 1 1 320px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">FAQ</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Questions, answered.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Common questions</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 18px 0 0">Still unsure? Call <a href="tel:5550102040">(555) 010-2040</a> and we’ll talk it through.</p>
 </div>
 <div style="flex: 1.3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
-<button class="hp-faq" type="button" aria-expanded="true" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
+<button class="hp-faq" type="button" aria-expanded="true" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
 <span>How quickly can you come out?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: #EEF2F6; display: flex; align-items: center; justify-content: center; transition: transform .25s ease; transform: rotate(45deg);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
 
-<p style="margin: 0; padding: 0 24px 22px; font-size: 15px; line-height: 1.65; color: #4B5B73">Call or book online and we’ll offer the earliest available arrival window. [Add your typical scheduling time.]</p>
+<p style="margin: 0; padding: 0 24px 22px; font-size: 15px; line-height: 1.65; color: #4B5B73">Call or book online and we’ll offer the earliest available arrival window. Most calls get a same-day or next-morning window.</p>
 
 </div>
 
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
-<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
+<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
 <span>Do you give estimates before starting work?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: #EEF2F6; display: flex; align-items: center; justify-content: center; transition: transform .25s ease; "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
@@ -360,7 +370,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 </div>
 
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
-<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
+<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
 <span>Should I repair or replace my system?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: #EEF2F6; display: flex; align-items: center; justify-content: center; transition: transform .25s ease; "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
@@ -368,7 +378,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 </div>
 
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
-<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
+<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
 <span>Do you offer maintenance plans?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: #EEF2F6; display: flex; align-items: center; justify-content: center; transition: transform .25s ease; "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
@@ -376,7 +386,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 </div>
 
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
-<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
+<button class="hp-faq" type="button" aria-expanded="false" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
 <span>What areas do you serve?</span>
 <span style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: #EEF2F6; display: flex; align-items: center; justify-content: center; transition: transform .25s ease; "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
@@ -391,7 +401,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <section id="contact" style="background: #2F6FED; color: #FFFFFF">
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 7.6vw, 110px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 72px)">
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0">Ready for a more comfortable home?</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0">AC out? House cold? Let us know.</h2>
 <p style="font-size: 18px; line-height: 1.6; color: #DCE6FD; margin: 0">Book a visit online or call our team. We’ll confirm your appointment window.</p>
 <a href="tel:5550102040" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; display: flex; align-items: center; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>(555) 010-2040</a>
 <a href="mailto:hello@harborpeak.example" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; display: flex; align-items: center; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>hello@harborpeak.example</a>
@@ -400,7 +410,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; color: #0B1F3A; border-radius: 20px; padding: clamp(24px, 2.8vw, 40px); box-sizing: border-box; box-shadow: 0 30px 60px -30px rgba(7,21,41,0.6)">
 
 <form style="display: flex; flex-direction: column; gap: 18px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 24px; margin: 0">Request service</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 24px; margin: 0">Request service</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Name<input type="text" name="name" required="required" autocomplete="name" placeholder="Your name" style="height: 52px; border: 1px solid #D8E0EA; background: #EEF2F6; border-radius: 10px; padding: 0 16px; font-size: 15px; font-weight: 400"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Phone<input type="tel" name="phone" required="required" autocomplete="tel" placeholder="(555) 000-0000" style="height: 52px; border: 1px solid #D8E0EA; background: #EEF2F6; border-radius: 10px; padding: 0 16px; font-size: 15px; font-weight: 400"></label>
@@ -423,7 +433,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="flex: 1.4 1 260px; min-width: 0">
 <div style="display: flex; align-items: center; gap: 10px">
 <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #2F6FED; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"><path d="m3 19 6.5-11 4 6.5 2.5-3.5 5 8z"></path></svg></span>
-<span style="display: flex; flex-direction: column"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 20px; color: #FFFFFF">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #7FA6F7">HEATING &amp; AIR</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 20px; color: #FFFFFF">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #7FA6F7">HEATING &amp; AIR</span></span>
 </div>
 <p style="font-size: 15px; line-height: 1.6; margin: 16px 0 0; max-width: 320px">Heating, cooling and indoor air quality for homes across Lakemont County.</p>
 </div>
@@ -442,7 +452,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <template id="tpl">
 
 
-<div style="font-family: Inter, system-ui, sans-serif; color: #0B1F3A; background: #FFFFFF; width: 100%; overflow-x: hidden">
+<div style="font-family: 'Source Sans 3', system-ui, sans-serif; color: #0B1F3A; background: #FFFFFF; width: 100%; overflow-x: hidden">
 
 <!-- UTILITY + NAV -->
 <div class="hp-util" style="background: #0B1F3A; color: #B9C6DA; font-size: 13px">
@@ -455,7 +465,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <nav class="hp-nav" aria-label="Main" style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 8.3vw, 120px); height: 80px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="#home" aria-label="Harbor Peak Heating and Air home" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
 <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #2F6FED; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"><path d="m3 19 6.5-11 4 6.5 2.5-3.5 5 8z"></path></svg></span>
-<span style="display: flex; flex-direction: column"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: -0.01em; color: #0B1F3A">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #2F6FED">HEATING &amp; AIR</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: -0.01em; color: #0B1F3A">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #2F6FED">HEATING &amp; AIR</span></span>
 </a>
 <div class="hp-links" style="display: flex; gap: 36px; font-size: 15px; font-weight: 500">
 <a href="#services" style="color: #0B1F3A; text-decoration: none">Services</a>
@@ -480,7 +490,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(36px, 6vw, 88px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 4.4vw, 64px)">
 <div class="hp-up" style="flex: 1 1 420px; min-width: 0">
 <div style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #D8E0EA; border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 500"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Heating · Cooling · Indoor Air Quality</div>
-<h1 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.02; letter-spacing: -0.03em; margin: 26px 0 0">Year-round comfort, installed and serviced right.</h1>
+<h1 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(40px, 4.7vw, 68px); line-height: 1.02; letter-spacing: -0.03em; margin: 26px 0 0">Heating and AC repair for homes in Lakemont County.</h1>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 24px 0 0; max-width: 540px">Repairs, replacements and maintenance for homes across Lakemont County, with a clear, written estimate before any work begins.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
 <a class="hp-btn hp-primary" href="#contact" style="background: #2F6FED; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px">Book Service <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
@@ -491,7 +501,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <img src="../images/hvac-01-hero.jpg" alt="Harbor Peak technician servicing an outdoor air conditioning unit beside a home" style="display: block; width: 100%; height: clamp(300px, 39vw, 560px); object-fit: cover; object-position: 30% center; border-radius: 20px">
 <div class="hp-float" style="position: absolute; left: -36px; bottom: 40px; background: #FFFFFF; border-radius: 14px; padding: 16px 20px; display: flex; align-items: center; gap: 14px; box-shadow: 0 24px 50px -16px rgba(11,31,58,0.3)">
 <span style="width: 44px; height: 44px; border-radius: 10px; background: #EEF2F6; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h6"></path></svg></span>
-<span><span style="display: block; font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px">Written estimate</span><span style="display: block; font-size: 13px; color: #4B5B73">Approved by you before work starts</span></span>
+<span><span style="display: block; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 16px">Written estimate</span><span style="display: block; font-size: 13px; color: #4B5B73">Approved by you before work starts</span></span>
 </div>
 </div>
 </div>
@@ -511,7 +521,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div class="hp-img" style="flex: 1 1 380px; min-width: 0; border-radius: 20px"><img src="../images/hvac-02-about.jpg" alt="Two Harbor Peak technicians reviewing a job on a tablet beside their service van" style="display: block; width: 100%; height: clamp(400px, 43vw, 620px); object-fit: cover; object-position: center 25%"></div>
 <div style="flex: 1 1 420px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">About Harbor Peak</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">A local team that treats your home like it’s our own.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">A small local crew, not a call center.</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 20px 0 0">Harbor Peak Heating &amp; Air keeps Lakemont County homes comfortable through every season. We diagnose carefully, explain what we find in plain language and give you options that fit your home and budget.</p>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 16px 0 0">From a quick repair to a full system replacement, the same standard applies: show up on time, protect your home and leave everything working properly.</p>
 <ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-direction: column; gap: 12px">
@@ -528,7 +538,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="max-width: 640px">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7FA6F7">Services</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Everything your system needs, under one roof.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What we do</h2>
 </div>
 <a class="hp-btn" href="#contact" style="border: 1px solid rgba(255,255,255,0.4); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 14px 22px; border-radius: 10px">Book a service visit</a>
 </div>
@@ -536,7 +546,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <article class="hp-card" style="background: #132B4F; border-radius: 18px; overflow: hidden">
 <div style="overflow: hidden"><img src="../images/hvac-03-cooling.jpg" alt="Technician checking refrigerant gauges on an AC unit" style="display: block; width: 100%; height: 240px; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1)"></div>
 <div style="padding: 28px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 22px; margin: 0">Air Conditioning</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 22px; margin: 0">Air Conditioning</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 12px 0 0">Repair, replacement and seasonal tune-ups for central air and heat pumps.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px; margin-top: 16px">Book this service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -544,7 +554,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <article class="hp-card" style="background: #132B4F; border-radius: 18px; overflow: hidden">
 <div style="overflow: hidden"><img src="../images/hvac-04-heating.jpg" alt="Technician testing a residential furnace" style="display: block; width: 100%; height: 240px; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1)"></div>
 <div style="padding: 28px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 22px; margin: 0">Heating</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 22px; margin: 0">Heating</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 12px 0 0">Furnace and heat pump service that keeps your home warm when it matters.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px; margin-top: 16px">Book this service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -552,7 +562,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <article class="hp-card" style="background: #132B4F; border-radius: 18px; overflow: hidden">
 <div style="overflow: hidden"><img src="../images/hvac-05-air-quality.jpg" alt="Living room with a wall-mounted ductless mini-split" style="display: block; width: 100%; height: 240px; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1)"></div>
 <div style="padding: 28px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 22px; margin: 0">Indoor Air Quality</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 22px; margin: 0">Indoor Air Quality</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 12px 0 0">Filtration, humidity control and ductless systems for cleaner, healthier air.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px; margin-top: 16px">Book this service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -571,14 +581,14 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <section aria-labelledby="why-h" style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 88px)">
 <div style="flex: 1 1 360px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">Why Harbor Peak</div>
-<h2 id="why-h" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">Comfort is personal. So is how we work.</h2>
+<h2 id="why-h" style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 18px 0 0">How we do things</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 20px 0 0">We built Harbor Peak around the things homeowners tell us matter most: respect for their time, honest pricing and work that lasts.</p>
 <a class="hp-btn hp-primary" href="#contact" style="background: #2F6FED; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px; margin-top: 28px">Book Service <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
 <div style="flex: 1.2 1 440px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); column-gap: 40px">
 <sc-for list="{{reasons}}" as="r" hint-placeholder-count="4">
 <div style="border-top: 1px solid #D8E0EA; padding: 28px 0">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 0">{{r.t}}</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 0">{{r.t}}</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">{{r.d}}</p>
 </div>
 </sc-for>
@@ -590,13 +600,13 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 7.6vw, 110px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="text-align: center; max-width: 720px; margin: 0 auto">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">How it works</div>
-<h2 id="proc-h" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Four simple steps to a comfortable home.</h2>
+<h2 id="proc-h" style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What happens after you call</h2>
 </div>
 <ol style="list-style: none; padding: 0; margin: clamp(36px, 3.9vw, 56px) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 32px">
 <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
 <li style="border-top: 2px solid #2F6FED; padding-top: 24px">
-<div style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">{{s.n}}</div>
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">{{s.t}}</h3>
+<div style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 28px; color: #2F6FED">{{s.n}}</div>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 20px; margin: 10px 0 0">{{s.t}}</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">{{s.d}}</p>
 </li>
 </sc-for>
@@ -607,13 +617,13 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <!-- PROJECTS -->
 <section id="projects" style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">Recent work</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Clean installs. Tidy finishes.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Recent installs</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: clamp(32px, 3.3vw, 48px)">
 <div class="hp-img" style="flex: 1 1 420px; min-width: 0; border-radius: 18px"><img src="../images/hvac-06-install.jpg" alt="Newly installed AC condenser on a concrete pad beside a landscaped home" style="display: block; width: 100%; height: clamp(260px, 36vw, 520px); object-fit: cover"></div>
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <div class="hp-img" style="border-radius: 18px"><img src="../images/hvac-07-thermostat.jpg" alt="Homeowner adjusting a smart thermostat" style="display: block; width: 100%; height: clamp(220px, 17vw, 248px); object-fit: cover"></div>
 <div style="flex: 1; min-height: 220px; background: #0B1F3A; color: #FFFFFF; border-radius: 18px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 24px; margin: 0">Thinking about a new system?</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 24px; margin: 0">Thinking about a new system?</h3>
 <p style="font-size: 15px; line-height: 1.6; color: #B9C6DA; margin: 0">Get a written estimate for a replacement sized to your home.</p>
 <a href="#contact" style="display: inline-flex; align-items: center; gap: 8px; color: #7FA6F7; text-decoration: none; font-weight: 600; font-size: 15px">Request an estimate <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></a>
 </div>
@@ -625,14 +635,14 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <section aria-labelledby="rev-h" style="background: #EEF2F6">
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 7.6vw, 110px) clamp(20px, 8.3vw, 120px); box-sizing: border-box">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">Customer reviews</div>
-<h2 id="rev-h" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What homeowners say.</h2>
+<h2 id="rev-h" style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">What customers said</h2>
 <div style="font-size: 13px; color: #4B5B73; margin-top: 12px">Sample reviews written for this concept design.</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 36px">
 <sc-for list="{{reviews}}" as="r" hint-placeholder-count="3">
 <figure style="margin: 0; background: #FFFFFF; border-radius: 16px; padding: 32px">
 <div role="img" aria-label="5 out of 5 stars" style="display: flex; gap: 3px"><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#F5B301" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"></path></svg></div>
 <blockquote style="margin: 18px 0 0; font-size: 17px; line-height: 1.6">“{{r.q}}”</blockquote>
-<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: Manrope, sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">{{r.i}}</span><span><span style="display: block; font-weight: 600; font-size: 15px">{{r.n}}</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">{{r.m}}</span></span></figcaption>
+<figcaption style="border-top: 1px solid #D8E0EA; padding-top: 18px; margin-top: 22px; display: flex; align-items: center; gap: 12px"><span style="width: 42px; height: 42px; border-radius: 50%; background: #DCE6FD; color: #2F6FED; font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">{{r.i}}</span><span><span style="display: block; font-weight: 600; font-size: 15px">{{r.n}}</span><span style="display: block; font-size: 14px; color: #4B5B73; margin-top: 2px">{{r.m}}</span></span></figcaption>
 </figure>
 </sc-for>
 </div>
@@ -641,11 +651,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 
 <!-- SERVICE AREAS -->
 <section id="areas" style="background: #0B1F3A; color: #FFFFFF; position: relative; overflow: hidden">
-<div aria-hidden="true" style="position: absolute; width: 640px; height: 640px; right: -180px; top: -240px; border-radius: 50%; background: radial-gradient(circle, rgba(47,111,237,0.5), rgba(47,111,237,0) 65%)"></div>
+
 <div style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 72px)">
 <div style="flex: 1 1 380px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7FA6F7">Service areas</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Proudly serving Lakemont County.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Where we work</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #B9C6DA; margin: 18px 0 0">Don’t see your town? Give us a call. We may still be able to help.</p>
 <a class="hp-btn" href="tel:5550102040" style="margin-top: 28px; background: #FFFFFF; color: #0B1F3A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 15px 24px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>Call (555) 010-2040</a>
 </div>
@@ -662,13 +672,13 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 8.3vw, 120px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(28px, 5.5vw, 80px)">
 <div style="flex: 1 1 320px; min-width: 0">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2F6FED">FAQ</div>
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Questions, answered.</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 0">Common questions</h2>
 <p style="font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #4B5B73; margin: 18px 0 0">Still unsure? Call <a href="tel:5550102040">(555) 010-2040</a> and we’ll talk it through.</p>
 </div>
 <div style="flex: 1.3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <sc-for list="{{faqs}}" as="f" hint-placeholder-count="5">
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
-<button class="hp-faq" type="button" onClick="{{f.toggle}}" aria-expanded="{{f.expanded}}" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
+<button class="hp-faq" type="button" onClick="{{f.toggle}}" aria-expanded="{{f.expanded}}" style="width: 100%; background: #FFFFFF; border: 0; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; color: #0B1F3A; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: clamp(16px, 1.25vw, 18px); min-height: 44px">
 <span>{{f.q}}</span>
 <span style="{{f.iconStyle}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
 </button>
@@ -685,7 +695,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <section id="contact" style="background: #2F6FED; color: #FFFFFF">
 <div style="max-width: 1440px; margin: 0 auto; padding: clamp(56px, 7.6vw, 110px) clamp(20px, 8.3vw, 120px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 72px)">
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<h2 style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0">Ready for a more comfortable home?</h2>
+<h2 style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0">AC out? House cold? Let us know.</h2>
 <p style="font-size: 18px; line-height: 1.6; color: #DCE6FD; margin: 0">Book a visit online or call our team. We’ll confirm your appointment window.</p>
 <a href="tel:5550102040" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; display: flex; align-items: center; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>(555) 010-2040</a>
 <a href="mailto:hello@harborpeak.example" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; display: flex; align-items: center; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>hello@harborpeak.example</a>
@@ -694,7 +704,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; color: #0B1F3A; border-radius: 20px; padding: clamp(24px, 2.8vw, 40px); box-sizing: border-box; box-shadow: 0 30px 60px -30px rgba(7,21,41,0.6)">
 <sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
 <form onSubmit="{{submit}}" style="display: flex; flex-direction: column; gap: 18px">
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 24px; margin: 0">Request service</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 24px; margin: 0">Request service</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Name<input type="text" name="name" required="required" autocomplete="name" placeholder="Your name" style="height: 52px; border: 1px solid #D8E0EA; background: #EEF2F6; border-radius: 10px; padding: 0 16px; font-size: 15px; font-weight: 400"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600">Phone<input type="tel" name="phone" required="required" autocomplete="tel" placeholder="(555) 000-0000" style="height: 52px; border: 1px solid #D8E0EA; background: #EEF2F6; border-radius: 10px; padding: 0 16px; font-size: 15px; font-weight: 400"></label>
@@ -708,7 +718,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
 <div style="text-align: center; padding: 32px 8px">
 <div style="width: 64px; height: 64px; border-radius: 50%; background: #EEF2F6; margin: 0 auto; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></div>
-<h3 style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 26px; margin: 20px 0 0">Request received.</h3>
+<h3 style="font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 26px; margin: 20px 0 0">Request received.</h3>
 <p style="font-size: 16px; line-height: 1.6; color: #4B5B73; margin: 10px 0 0">We’ll call to confirm your appointment window.</p>
 <button class="hp-btn" type="button" onClick="{{resetForm}}" style="margin-top: 22px; background: transparent; border: 1px solid #D8E0EA; border-radius: 10px; padding: 12px 20px; font-size: 15px; font-weight: 600; color: #0B1F3A; min-height: 44px">Send another request</button>
 </div>
@@ -724,7 +734,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #2F6FED;outline-offset
 <div style="flex: 1.4 1 260px; min-width: 0">
 <div style="display: flex; align-items: center; gap: 10px">
 <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #2F6FED; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"><path d="m3 19 6.5-11 4 6.5 2.5-3.5 5 8z"></path></svg></span>
-<span style="display: flex; flex-direction: column"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 20px; color: #FFFFFF">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #7FA6F7">HEATING &amp; AIR</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-family: 'Public Sans', sans-serif; font-weight: 800; font-size: 20px; color: #FFFFFF">Harbor Peak</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #7FA6F7">HEATING &amp; AIR</span></span>
 </div>
 <p style="font-size: 15px; line-height: 1.6; margin: 16px 0 0; max-width: 320px">Heating, cooling and indoor air quality for homes across Lakemont County.</p>
 </div>
@@ -749,7 +759,7 @@ class Component extends DCLogic {
   renderVals() {
     var self = this;
     var faqData = [
-      ['How quickly can you come out?', 'Call or book online and we’ll offer the earliest available arrival window. [Add your typical scheduling time.]'],
+      ['How quickly can you come out?', 'Call or book online and we’ll offer the earliest available arrival window. Most calls get a same-day or next-morning window.'],
       ['Do you give estimates before starting work?', 'Yes. You receive a written estimate and approve it before any work begins.'],
       ['Should I repair or replace my system?', 'We’ll walk you through both options, including age, condition and running costs, so you can decide.'],
       ['Do you offer maintenance plans?', 'Yes. Seasonal tune-ups help your system run efficiently. Ask us about plan options.'],
