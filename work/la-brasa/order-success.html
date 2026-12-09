@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Confirmed — La Brasa Taquería — VERO Digital concept website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  body { background: var(--agave); }
+  .conf { max-width: 640px; margin: 0 auto; padding: 64px 0 96px; }
+  .conf-head { text-align: center; color: var(--cream); margin-bottom: 32px; }
+  .conf-head .big { font-size: 72px; line-height: 1; }
+  .conf-head p { color: #cfe3d3; font-size: 19px; }
+  .receipt { background: var(--paper); border-radius: 24px; padding: 32px; box-shadow: 0 30px 80px rgba(0,0,0,.25); position: relative; }
+  .receipt::after { content: ''; position: absolute; left: 0; right: 0; bottom: -12px; height: 24px; background: radial-gradient(circle at 12px 0, transparent 11px, var(--paper) 12px) repeat-x; background-size: 24px 24px; transform: rotate(180deg); }
+  .track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 20px 0 28px; }
+  .track div { text-align: center; font-size: 12px; font-weight: 700; color: var(--muted); }
+  .track div::before { content: ''; display: block; height: 6px; border-radius: 99px; background: var(--line); margin-bottom: 8px; }
+  .track .done { color: var(--agave); } .track .done::before { background: var(--agave); }
+  .r-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+  .r-total { display: flex; justify-content: space-between; font: 800 24px var(--display); padding-top: 14px; }
+</style>
+<style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-r{background:#FFFFFF;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" href="../../images/vero-mark.png">
+</head>
+<body><div class="vback-bar"><a class="vback-l" href="../../work.html#case-6"><img src="../../images/vero-mark.png" alt="" style="height:16px;width:auto">&larr; Back to Our Work</a><span class="vback-m">Concept website designed by VERO Digital</span><a class="vback-r" href="../../book.html#book">Get a Site Like This</a></div>
+<div id="site-header"></div>
+<main class="wrap conf">
+  <div class="conf-head"><div class="big">🔥</div><h1 style="font-size:clamp(40px,6vw,64px)" id="title">Order received!</h1><p id="sub">Loading your order…</p></div>
+  <div class="receipt" id="receipt"></div>
+  <div class="btn-row" style="justify-content:center;margin-top:44px">
+    <a class="btn btn-gold" href="visit.html">Get Directions</a>
+    <a class="btn btn-cream" href="menu.html">Order Something Else</a>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/app.js"></script>
+<script>
+  (async () => {
+    const id = LB.qs('order') || LB.store.get('lb_last_order');
+    const r = document.getElementById('receipt');
+    try {
+      const o = await LB.api(`/api/orders/${encodeURIComponent(id)}`);
+      if (o.paid) LB.cart.clear();
+      const stage = { awaiting_payment: 0, new: 1, preparing: 2, ready: 3, picked_up: 4 }[o.status] ?? 1;
+      const gift = o.type === 'giftcard';
+      document.getElementById('title').textContent = o.paid ? (gift ? 'Gift card sent!' : `Gracias, ${o.firstName}!`) : 'Almost there…';
+      document.getElementById('sub').textContent = !o.paid ? 'We\'re waiting for Square to confirm your payment. This page will update.'
+        : gift ? 'The e-gift card is on its way to the recipient.'
+        : o.pickupTime === 'ASAP' ? 'Your food is on the grill. It\'ll be ready in about 15 minutes.' : `We'll have it ready for ${new Date(o.pickupTime).toLocaleString([], { weekday: 'long', hour: 'numeric', minute: '2-digit' })}.`;
+      r.innerHTML = `
+        ${o.demo ? '<div class="demo-note" style="margin-bottom:18px">Demo order — this is a VERO concept site, so no card was charged. On a live site this step is a real Square checkout.</div>' : ''}
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><strong>Order ${LB.esc(o.id.toUpperCase())}</strong><span class="muted">${new Date(o.createdAt).toLocaleString()}</span></div>
+        ${gift ? '' : `<div class="track">${['Paid', 'On the grill', 'Ready', 'Picked up'].map((s, i) => `<div class="${stage > i ? 'done' : ''}">${s}</div>`).join('')}</div>`}
+        ${o.items.map((i) => `<div class="r-row"><span>${i.qty} × ${LB.esc(i.name)}</span><span>${LB.money(i.unitPrice * i.qty)}</span></div>`).join('')}
+        <div class="r-row muted"><span>Tax</span><span>${LB.money(o.tax)}</span></div>
+        <div class="r-total"><span>Total</span><span>${LB.money(o.total)}</span></div>
+        ${gift ? '' : `<p class="muted" style="margin:20px 0 0;font-size:15px">📍 Pickup at ${LB.BRAND.address}. Head to the counter marked <b>Online Orders</b>.</p>`}`;
+      if (!o.paid) setTimeout(() => location.reload(), 4000);
+    } catch (e) {
+      document.getElementById('title').textContent = 'Order not found';
+      document.getElementById('sub').textContent = 'If you just paid, check your email receipt — or call us and we\'ll sort it out.';
+      r.innerHTML = `<p style="margin:0">Questions? Call <a href="${LB.BRAND.phoneHref}">${LB.BRAND.phone}</a>.</p>`;
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "categories": [
+    { "id": "tacos", "name": "Tacos", "blurb": "Served on hand-pressed corn tortillas made every morning. Order two or three — nobody stops at one." },
+    { "id": "burritos", "name": "Burritos", "blurb": "Big flour tortillas, griddled until crisp, packed tight and built to travel." },
+    { "id": "quesadillas", "name": "Quesadillas", "blurb": "Oaxaca cheese, melted until it pulls." },
+    { "id": "sides", "name": "Starters & Sides", "blurb": "For the table, or just for you." },
+    { "id": "drinks", "name": "Aguas Frescas", "blurb": "Made in-house daily from real fruit." },
+    { "id": "desserts", "name": "Postres", "blurb": "Save room. Seriously." }
+  ],
+  "items": [
+    { "id": "taco-al-pastor", "category": "tacos", "name": "Al Pastor", "price": 475, "photo": "1551504734-5ee1c4a1479b", "desc": "Achiote-marinated pork shaved off the trompo, charred pineapple, onion, cilantro, salsa verde.", "tags": ["Signature"], "spicy": 1 },
+    { "id": "taco-carne-asada", "category": "tacos", "name": "Carne Asada", "price": 525, "photo": "1599974579688-8dbdd335c77f", "desc": "Mesquite-grilled skirt steak, white onion, cilantro, roasted salsa roja, lime.", "tags": ["Best Seller"], "spicy": 1 },
+    { "id": "taco-baja-fish", "category": "tacos", "name": "Baja Fish", "price": 550, "photo": "1660180750968-4fbc84789a96", "desc": "Beer-battered cod, chipotle crema, red cabbage slaw, pickled onion.", "tags": [], "spicy": 0 },
+    { "id": "taco-pollo-asado", "category": "tacos", "name": "Pollo Asado", "price": 450, "photo": "1648437595587-e6a8b0cdf1f9", "desc": "Citrus-adobo chicken thigh off the grill, avocado salsa, queso fresco.", "tags": [], "spicy": 0 },
+    { "id": "taco-hongos", "category": "tacos", "name": "Hongos y Rajas", "price": 450, "photo": "1615870216519-2f9fa575fa5c", "desc": "Wood-roasted mushrooms, poblano rajas, epazote, salsa macha.", "tags": ["Vegetarian"], "spicy": 2 },
+
+    { "id": "burrito-birria", "category": "burritos", "name": "Birria Burrito", "price": 1550, "photo": "1731090389603-d63060ee08a6", "desc": "Slow-braised beef birria, Oaxaca cheese, rice, onion & cilantro, with a cup of consommé for dipping.", "tags": ["Signature"], "spicy": 1 },
+    { "id": "burrito-california", "category": "burritos", "name": "California Burrito", "price": 1495, "photo": "1731090389462-351421240be9", "desc": "Carne asada, crispy fries, cheddar, guacamole, pico de gallo, sour cream.", "tags": ["Best Seller"], "spicy": 0 },
+    { "id": "burrito-pollo-verde", "category": "burritos", "name": "Pollo Verde", "price": 1350, "photo": "1626700051175-6818013e1d4f", "desc": "Grilled chicken in tomatillo salsa verde, cilantro-lime rice, black beans, jack cheese.", "tags": [], "spicy": 1 },
+    { "id": "burrito-pastor", "category": "burritos", "name": "Al Pastor Burrito", "price": 1395, "photo": "1562059390-a761a084768e", "desc": "Trompo pork, grilled pineapple, rice, pinto beans, guacamole, chile de árbol salsa.", "tags": [], "spicy": 2 },
+    { "id": "burrito-veggie-fuego", "category": "burritos", "name": "Veggie Fuego", "price": 1250, "photo": "1760888549051-f1109fb8de8c", "desc": "Fire-roasted peppers and squash, black beans, rice, corn salsa, avocado, chipotle crema.", "tags": ["Vegetarian"], "spicy": 1 },
+
+    { "id": "quesadilla-classic", "category": "quesadillas", "name": "Classic Queso", "price": 950, "photo": "1618040996337-56904b7850b9", "desc": "Oaxaca and jack cheese in a griddled flour tortilla, crema and pico on the side.", "tags": ["Vegetarian"], "spicy": 0 },
+    { "id": "quesadilla-tinga", "category": "quesadillas", "name": "Chicken Tinga", "price": 1250, "photo": "1673990349292-ed2dfa7988c9", "desc": "Shredded chicken in smoky chipotle-tomato sauce, melted Oaxaca cheese.", "tags": [], "spicy": 1 },
+    { "id": "quesadilla-quesabirria", "category": "quesadillas", "name": "Quesabirria (3)", "price": 1450, "photo": "1719957770167-bb66133ba808", "desc": "Three crispy birria-dipped tortillas stuffed with beef and cheese, consommé for dunking.", "tags": ["Signature"], "spicy": 1 },
+
+    { "id": "side-nachos", "category": "sides", "name": "Brasa Nachos", "price": 1295, "photo": "1582169296194-e4d644c48063", "desc": "House chips, queso, black beans, pico, pickled jalapeño, crema. Add carne asada +$4.", "tags": ["Shareable"], "spicy": 1 },
+    { "id": "side-chips-guac", "category": "sides", "name": "Chips & Guacamole", "price": 850, "photo": "1700625916627-16ad4fb0553c", "desc": "Smashed-to-order guacamole with warm, salted tortilla chips.", "tags": ["Vegetarian"], "spicy": 0 },
+    { "id": "side-elote", "category": "sides", "name": "Elote", "price": 550, "photo": "1768716574889-e9af8e7f7ae8", "desc": "Grilled street corn, lime mayo, cotija, tajín, cilantro.", "tags": ["Vegetarian"], "spicy": 1 },
+    { "id": "side-rice-beans", "category": "sides", "name": "Rice & Beans", "price": 450, "photo": "1583851935475-97f6924ae98b", "desc": "Red rice and slow-simmered pinto beans with queso fresco.", "tags": ["Vegetarian"], "spicy": 0 },
+
+    { "id": "drink-horchata", "category": "drinks", "name": "Horchata", "price": 450, "photo": "1601390395693-364c0e22031a", "desc": "Rice, canela and vanilla, served over ice.", "tags": [], "spicy": 0 },
+    { "id": "drink-jamaica", "category": "drinks", "name": "Agua de Jamaica", "price": 425, "photo": "1499638673689-79a0b5115d87", "desc": "Tart hibiscus flower tea, lightly sweetened.", "tags": [], "spicy": 0 },
+    { "id": "drink-mango", "category": "drinks", "name": "Mango Agua Fresca", "price": 450, "photo": "1546173159-315724a31696", "desc": "Ripe mango, lime and a pinch of chile salt on the rim.", "tags": [], "spicy": 0 },
+    { "id": "drink-fresas", "category": "drinks", "name": "Fresas con Crema", "price": 495, "photo": "1622268348720-507f204d29b4", "desc": "Strawberries and sweet cream, blended to order.", "tags": [], "spicy": 0 },
+
+    { "id": "dessert-churros", "category": "desserts", "name": "Churros con Cajeta", "price": 650, "photo": "1767489386700-cb3dbcbab13d", "desc": "Fried to order, rolled in cinnamon sugar, goat's-milk caramel for dipping.", "tags": [], "spicy": 0 },
+    { "id": "dessert-flan", "category": "desserts", "name": "Flan de la Casa", "price": 595, "photo": "1653988354010-39637252a2db", "desc": "Silky vanilla custard, burnt-sugar caramel.", "tags": [], "spicy": 0 }
+  ]
+}

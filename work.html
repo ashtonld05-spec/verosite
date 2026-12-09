@@ -942,6 +942,33 @@ section#industries,section#work,section#services,section#why,section#process,sec
 .vbk-form select:focus{border-color:var(--acc-text);box-shadow:0 0 0 4px var(--acc-soft)}
 .vbk-form .vbk-check{flex-direction:row;align-items:center;gap:10px;font-weight:500;cursor:pointer}
 .vbk-form .vbk-check input{width:18px;height:18px;margin:0;padding:0;accent-color:#0A0A0C;flex-shrink:0;cursor:pointer}
+
+/* --- Featured projects: screenshots + mobile fit (Dec 2026) --- */
+.vp-browser > img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+.vp-live{position:relative;aspect-ratio:16/10;overflow:hidden;background:#16120F}
+.vp-live iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--vp-live-s,.5));pointer-events:none}
+.vp-live a{position:absolute;inset:0;z-index:1}
+@media (max-width:640px){
+.vp-jumps{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:2px 20px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:calc(100% + 40px)}
+.vp-jumps::-webkit-scrollbar{display:none}
+.vp-jump{flex:none;font-size:13px;padding:8px 13px}
+.vp-cases{gap:28px}
+.vp-case,.vp-case-rev{gap:18px;background:#15151A;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:10px 10px 20px}
+.vp-case-vis{padding-bottom:0}
+.vp-browser{border-radius:12px;box-shadow:none}
+.vp-browser-bar{height:26px;padding:0 10px;gap:5px}
+.vp-browser-bar span{width:7px;height:7px}
+.vp-browser-bar em{font-size:10px;padding:3px 8px;margin-left:8px}
+.vp-case-txt{padding:0 8px;box-sizing:border-box}
+.vp-case-h{font-size:23px;margin-top:6px}
+.vp-case-idx{font-size:12.5px}
+.vp-case .vp-checks{margin-top:14px}
+.vp-case .vp-checks li{font-size:14.5px}
+.vp-case .vp-btn-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.vp-case .vp-btn{font-size:13px;padding:12px 6px;gap:6px;white-space:nowrap;min-width:0}
+.vp-case .vp-btn svg{display:none}
+}
+@media (max-width:360px){.vp-case .vp-btn-row{grid-template-columns:1fr}}
 </style>
 <style>.vnavlink[href="work.html#work"]{color:#FFFFFF !important;position:relative}.vnavlink[href="work.html#work"]::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;border-radius:2px;background:#FFFFFF}</style>
 <meta name="keywords" content="small business website design, local business website, custom website design, contractor website design, restaurant website, salon website, dental website, real estate website, affordable website design, $500 website">
@@ -990,7 +1017,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div class="vp-wrap">
 <div class="vp-sec-head">
 <div><div class="vp-eyebrow">Featured projects</div><h1 class="vp-h2">Designed around how each business wins customers.</h1></div>
-<div class="vp-jumps"><a class="vp-jump" href="#case-0"><span style="background: #2F6FED"></span>HVAC</a><a class="vp-jump" href="#case-1"><span style="background: #1E3B30"></span>Roofing</a><a class="vp-jump" href="#case-2"><span style="background: #1D7CF2"></span>Plumbing</a><a class="vp-jump" href="#case-3"><span style="background: #3AA0FF"></span>Electrical</a><a class="vp-jump" href="#case-4"><span style="background: #A7B89A"></span>Landscaping</a><a class="vp-jump" href="#case-5"><span style="background: #A9814F"></span>Construction</a></div>
+<div class="vp-jumps"><a class="vp-jump" href="#case-0"><span style="background: #2F6FED"></span>HVAC</a><a class="vp-jump" href="#case-1"><span style="background: #1E3B30"></span>Roofing</a><a class="vp-jump" href="#case-2"><span style="background: #1D7CF2"></span>Plumbing</a><a class="vp-jump" href="#case-3"><span style="background: #3AA0FF"></span>Electrical</a><a class="vp-jump" href="#case-4"><span style="background: #A7B89A"></span>Landscaping</a><a class="vp-jump" href="#case-5"><span style="background: #A9814F"></span>Construction</a><a class="vp-jump" href="#case-6"><span style="background: #E8552D"></span>Restaurant</a></div>
 </div>
 <div class="vp-cases">
 <article class="vp-case" id="case-0">
@@ -1116,6 +1143,27 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <ul class="vp-checks vp-checks-dark"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Full-screen cinematic hero</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Featured project case study</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Consultation request form</span></li></ul>
 <div class="vp-case-meta"><div><div class="vp-mini">Palette</div><div class="vp-swatches"><span title="#111111" style="background: #111111"></span><span title="#A9814F" style="background: #A9814F"></span><span title="#E9E2D6" style="background: #E9E2D6"></span><span title="#F5F1EA" style="background: #F5F1EA"></span></div></div><div><div class="vp-mini">Typography</div><div style="font-size: 14px; color: #E4E4EA; margin-top: 8px">Syne + Inter</div></div></div>
 <div class="vp-btn-row"><a class="vbtn vbtn-primary vp-btn" href="work/meridian.html" style="background: var(--acc); color: var(--on-acc); border: 1px solid var(--acc)">View Full Website<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a class="vbtn vbtn-ghost vp-btn" href="book.html#book" style="background: transparent; color: #FFFFFF; border: 1px solid rgba(196,190,230,0.4)">Get a Site Like This<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<p style="font-size: 12px; color: #71717A; margin: 14px 0 0">Concept project for a fictional business, designed by VERO.</p>
+</div>
+</article>
+<article class="vp-case" id="case-6">
+<div class="vp-case-vis">
+<div class="vp-browser">
+<div class="vp-browser-bar"><span></span><span></span><span></span><em>labrasataqueria.com</em></div>
+<div class="vp-live"><iframe src="work/la-brasa/index.html" title="Live preview of the La Brasa Taquería concept website" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe><a href="work/la-brasa/index.html" aria-label="Open the La Brasa Taquería concept website"></a></div>
+</div>
+<div class="vp-swatch-float"><span title="#16120F" style="background: #16120F"></span><span title="#E8552D" style="background: #E8552D"></span><span title="#F2B23A" style="background: #F2B23A"></span><span title="#F6EFE4" style="background: #F6EFE4"></span></div>
+</div>
+<div class="vp-case-txt">
+<div class="vp-case-idx"><span>07</span> / Restaurant</div>
+<h3 class="vp-case-h">La Brasa Taquería</h3>
+<div class="vp-case-grid">
+<div><div class="vp-mini">The brief</div><p>A wood-fired taco shop that wanted more pickup orders online and fewer phone orders tying up the counter at the lunch rush.</p></div>
+<div><div class="vp-mini">Our approach</div><p>A charcoal, ember and cream palette, real food photography on every page, and an order-ahead flow that pays through Square in a few taps.</p></div>
+</div>
+<ul class="vp-checks vp-checks-dark"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Full menu with photos, filters and item pages</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Order-ahead bag with Square checkout</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Catering quotes, rewards sign-up and gift cards</span></li></ul>
+<div class="vp-case-meta"><div><div class="vp-mini">Palette</div><div class="vp-swatches"><span title="#16120F" style="background: #16120F"></span><span title="#E8552D" style="background: #E8552D"></span><span title="#F2B23A" style="background: #F2B23A"></span><span title="#F6EFE4" style="background: #F6EFE4"></span></div></div><div><div class="vp-mini">Typography</div><div style="font-size: 14px; color: #E4E4EA; margin-top: 8px">Bricolage Grotesque + DM Sans</div></div></div>
+<div class="vp-btn-row"><a class="vbtn vbtn-primary vp-btn" href="work/la-brasa/index.html" style="background: var(--acc); color: var(--on-acc); border: 1px solid var(--acc)">View Full Website<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a class="vbtn vbtn-ghost vp-btn" href="book.html#book" style="background: transparent; color: #FFFFFF; border: 1px solid rgba(196,190,230,0.4)">Get a Site Like This<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
 <p style="font-size: 12px; color: #71717A; margin: 14px 0 0">Concept project for a fictional business, designed by VERO.</p>
 </div>
 </article></div>
@@ -1305,7 +1353,7 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <div class="vp-wrap">
 <div class="vp-sec-head">
 <div><div class="vp-eyebrow">Featured projects</div><h1 class="vp-h2">Designed around how each business wins customers.</h1></div>
-<div class="vp-jumps"><a class="vp-jump" href="#case-0"><span style="background: #2F6FED"></span>HVAC</a><a class="vp-jump" href="#case-1"><span style="background: #1E3B30"></span>Roofing</a><a class="vp-jump" href="#case-2"><span style="background: #1D7CF2"></span>Plumbing</a><a class="vp-jump" href="#case-3"><span style="background: #3AA0FF"></span>Electrical</a><a class="vp-jump" href="#case-4"><span style="background: #A7B89A"></span>Landscaping</a><a class="vp-jump" href="#case-5"><span style="background: #A9814F"></span>Construction</a></div>
+<div class="vp-jumps"><a class="vp-jump" href="#case-0"><span style="background: #2F6FED"></span>HVAC</a><a class="vp-jump" href="#case-1"><span style="background: #1E3B30"></span>Roofing</a><a class="vp-jump" href="#case-2"><span style="background: #1D7CF2"></span>Plumbing</a><a class="vp-jump" href="#case-3"><span style="background: #3AA0FF"></span>Electrical</a><a class="vp-jump" href="#case-4"><span style="background: #A7B89A"></span>Landscaping</a><a class="vp-jump" href="#case-5"><span style="background: #A9814F"></span>Construction</a><a class="vp-jump" href="#case-6"><span style="background: #E8552D"></span>Restaurant</a></div>
 </div>
 <div class="vp-cases">
 <article class="vp-case" id="case-0">
@@ -1431,6 +1479,27 @@ section#industries,section#work,section#services,section#why,section#process,sec
 <ul class="vp-checks vp-checks-dark"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Full-screen cinematic hero</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Featured project case study</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Consultation request form</span></li></ul>
 <div class="vp-case-meta"><div><div class="vp-mini">Palette</div><div class="vp-swatches"><span title="#111111" style="background: #111111"></span><span title="#A9814F" style="background: #A9814F"></span><span title="#E9E2D6" style="background: #E9E2D6"></span><span title="#F5F1EA" style="background: #F5F1EA"></span></div></div><div><div class="vp-mini">Typography</div><div style="font-size: 14px; color: #E4E4EA; margin-top: 8px">Syne + Inter</div></div></div>
 <div class="vp-btn-row"><a class="vbtn vbtn-primary vp-btn" href="work/meridian.html"  style="background: var(--acc); color: var(--on-acc); border: 1px solid var(--acc)">View Full Website<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a class="vbtn vbtn-ghost vp-btn" href="book.html#book"  style="background: transparent; color: #FFFFFF; border: 1px solid rgba(196,190,230,0.4)">Get a Site Like This<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<p style="font-size: 12px; color: #71717A; margin: 14px 0 0">Concept project for a fictional business, designed by VERO.</p>
+</div>
+</article>
+<article class="vp-case" id="case-6">
+<div class="vp-case-vis">
+<div class="vp-browser">
+<div class="vp-browser-bar"><span></span><span></span><span></span><em>labrasataqueria.com</em></div>
+<div class="vp-live"><iframe src="work/la-brasa/index.html" title="Live preview of the La Brasa Taquería concept website" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe><a href="work/la-brasa/index.html" aria-label="Open the La Brasa Taquería concept website"></a></div>
+</div>
+<div class="vp-swatch-float"><span title="#16120F" style="background: #16120F"></span><span title="#E8552D" style="background: #E8552D"></span><span title="#F2B23A" style="background: #F2B23A"></span><span title="#F6EFE4" style="background: #F6EFE4"></span></div>
+</div>
+<div class="vp-case-txt">
+<div class="vp-case-idx"><span>07</span> / Restaurant</div>
+<h3 class="vp-case-h">La Brasa Taquería</h3>
+<div class="vp-case-grid">
+<div><div class="vp-mini">The brief</div><p>A wood-fired taco shop that wanted more pickup orders online and fewer phone orders tying up the counter at the lunch rush.</p></div>
+<div><div class="vp-mini">Our approach</div><p>A charcoal, ember and cream palette, real food photography on every page, and an order-ahead flow that pays through Square in a few taps.</p></div>
+</div>
+<ul class="vp-checks vp-checks-dark"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Full menu with photos, filters and item pages</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Order-ahead bag with Square checkout</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--acc-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Catering quotes, rewards sign-up and gift cards</span></li></ul>
+<div class="vp-case-meta"><div><div class="vp-mini">Palette</div><div class="vp-swatches"><span title="#16120F" style="background: #16120F"></span><span title="#E8552D" style="background: #E8552D"></span><span title="#F2B23A" style="background: #F2B23A"></span><span title="#F6EFE4" style="background: #F6EFE4"></span></div></div><div><div class="vp-mini">Typography</div><div style="font-size: 14px; color: #E4E4EA; margin-top: 8px">Bricolage Grotesque + DM Sans</div></div></div>
+<div class="vp-btn-row"><a class="vbtn vbtn-primary vp-btn" href="work/la-brasa/index.html" style="background: var(--acc); color: var(--on-acc); border: 1px solid var(--acc)">View Full Website<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a class="vbtn vbtn-ghost vp-btn" href="book.html#book" style="background: transparent; color: #FFFFFF; border: 1px solid rgba(196,190,230,0.4)">Get a Site Like This<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
 <p style="font-size: 12px; color: #71717A; margin: 14px 0 0">Concept project for a fictional business, designed by VERO.</p>
 </div>
 </article></div>
@@ -2031,5 +2100,6 @@ class Component extends DCLogic {
 })();
 </script>
 
+<script>(function(){function fit(){document.querySelectorAll('.vp-live').forEach(function(b){var w=b.clientWidth;if(w)b.style.setProperty('--vp-live-s',(w/1280).toFixed(4))})}var t;function q(){clearTimeout(t);t=setTimeout(fit,60)}addEventListener('resize',q);new MutationObserver(q).observe(document.documentElement,{childList:true,subtree:true});q()})();</script>
 </body>
 </html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers — La Brasa Taquería — VERO Digital concept website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .job { display: grid; grid-template-columns: 1fr auto auto; gap: 24px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 700px) { .job { grid-template-columns: 1fr; gap: 10px; } }
+  .job h3 { margin: 0 0 4px; font-size: 24px; }
+  .job .pay { font-weight: 800; color: var(--agave); }
+  .perks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  @media (max-width: 860px) { .perks { grid-template-columns: 1fr 1fr; } }
+  .perks div { background: var(--ink-2); border-radius: 18px; padding: 24px; }
+  .perks b { display: block; font-size: 28px; margin-bottom: 8px; }
+</style>
+<style>.vback-bar{position:relative;z-index:10000;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0A0A0C;color:#fff;padding:10px 20px;font:500 14px/1.3 Inter,system-ui,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}.vback-bar a{color:#fff;text-decoration:none}.vback-l{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}.vback-l:hover{background:rgba(255,255,255,.16)}.vback-m{color:#A1A1AA}.vback-r{background:#FFFFFF;font-weight:600;padding:9px 16px;border-radius:999px}.vback-fab{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;background:#0A0A0C;color:#fff;text-decoration:none;font:600 14px/1 Inter,system-ui,sans-serif;padding:12px 16px 12px 12px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16)}@media (max-width:640px){.vback-m,.vback-r{display:none}.vback-bar{padding:8px 12px}}</style><script>document.addEventListener('DOMContentLoaded',function(){try{var r=document.referrer?new URL(document.referrer):null;if(!r||r.origin!==location.origin||/\/work\//.test(r.pathname))return;var home=!/work\.html$/.test(r.pathname);document.querySelectorAll('.vback-l,.vback-fab').forEach(function(a){a.href=r.href;if(home)a.lastChild.nodeValue=a.lastChild.nodeValue.replace('Back to Our Work','Back to VERO');a.addEventListener('click',function(e){if(history.length>1){e.preventDefault();history.back();}});});}catch(x){}});</script>
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" href="../../images/vero-mark.png">
+</head>
+<body><div class="vback-bar"><a class="vback-l" href="../../work.html#case-6"><img src="../../images/vero-mark.png" alt="" style="height:16px;width:auto">&larr; Back to Our Work</a><span class="vback-m">Concept website designed by VERO Digital</span><a class="vback-r" href="../../book.html#book">Get a Site Like This</a></div>
+<div id="site-header"></div>
+<main>
+  <section class="page-hero on-dark" style="position:relative;overflow:hidden">
+    <div class="wrap split">
+      <div><div class="crumbs"><a href="index.html">Home</a> / Careers</div><h1>Work the fire with us.</h1><p class="lead">We're a crew of 30 who love feeding people. Good pay, real training and a family meal every shift.</p><a class="btn btn-ember" href="#apply">Apply Now</a></div>
+      <div class="photo ratio-4-3"><img src="https://images.unsplash.com/photo-1785374119903-0ebe330f6189?auto=format&fit=crop&w=1100&q=80" alt="The restaurant dining room at night"></div>
+    </div>
+  </section>
+  <section class="section on-dark" style="padding-top:0">
+    <div class="wrap perks">
+      <div><b>💵</b>Weekly pay + shared tips</div><div><b>🌮</b>Free meal every shift</div><div><b>🩺</b>Health benefits after 90 days</div><div><b>📈</b>Promote-from-within training</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>Open positions</h2>
+      <div id="jobs"></div>
+    </div>
+  </section>
+  <section class="section on-cream" id="apply">
+    <div class="wrap" style="max-width:760px">
+      <h2>Apply in two minutes</h2>
+      <p class="lead">No résumé needed. We'll text you within 48 hours.</p>
+      <form class="panel form" id="job-form" novalidate>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-row"><label>Full name<input name="name" required></label><label>Position<select name="position" id="position" required></select></label></div>
+        <div class="form-row"><label>Email<input name="email" type="email" required></label><label>Phone<input name="phone" type="tel" required></label></div>
+        <label>Availability<select name="availability"><option>Full-time</option><option>Part-time</option><option>Weekends only</option><option>Nights only</option></select></label>
+        <label>Tell us about yourself<textarea name="about" placeholder="Past restaurant experience, why La Brasa, favorite taco…"></textarea></label>
+        <div class="form-error" role="alert"></div>
+        <button class="btn btn-ember btn-block" type="submit">Submit Application</button>
+      </form>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/app.js"></script>
+<script>
+  const jobs = [
+    ['Line Cook — Grill', 'Full-time · Days or nights', '$19–23/hr'],
+    ['Taquero (Trompo & Plancha)', 'Full-time', '$21–25/hr'],
+    ['Cashier & Online Orders', 'Part-time · Flexible', '$16/hr + tips'],
+    ['Catering Crew', 'Part-time · Weekends', '$18/hr + tips'],
+    ['Shift Lead', 'Full-time', '$24–27/hr'],
+  ];
+  document.getElementById('jobs').innerHTML = jobs.map(([t, s, p]) => `<div class="job"><div><h3>${t}</h3><span class="muted">${s} · Las Vegas</span></div><span class="pay">${p}</span><a class="btn btn-ink btn-sm" href="#apply" data-job="${t}">Apply</a></div>`).join('');
+  const sel = document.getElementById('position');
+  sel.innerHTML = jobs.map(([t]) => `<option>${t}</option>`).join('');
+  document.querySelectorAll('[data-job]').forEach((a) => a.addEventListener('click', () => { sel.value = a.dataset.job; }));
+  LB.wireForm(document.getElementById('job-form'), 'careers', 'thanks.html?type=careers');
+</script>
+</body>
+</html>
