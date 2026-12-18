@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mucho Taco | Tacos, Birria &amp; Burritos in Fort Myers, FL</title>
+<meta name="description" content="Birria tacos, al pastor and big burritos on Palm Beach Blvd in Fort Myers. Order online for pickup or call (239) 226-0505.">
+<meta name="theme-color" content="#1F3D2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Mucho Taco","servesCuisine":"Mexican","telephone":"+1-239-226-0505","url":"https://mucho-taco.local.site/","address":{"@type":"PostalAddress","streetAddress":"4901 Palm Beach Blvd Unit 190","addressLocality":"Fort Myers","addressRegion":"FL","postalCode":"33905","addressCountry":"US"},"openingHours":["Mo-Sa 10:00-21:30","Su 09:00-21:00"]}</script>
+<style>
+@font-face{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-style:normal;font-display:swap;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2")}
+:root{--red:#D9412B;--red-d:#B5321F;--green:#1F3D2B;--cream:#FFF4E4;--paper:#FFFBF4;--gold:#F2B33D;--ink:#1B1410;--muted:#6B5D52;--line:#EADCC6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{max-width:100%}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--ink);transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff}.btn-red:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn-line{background:transparent}
+.btn-cream{background:var(--cream);border-color:var(--cream);color:var(--ink)}
+/* top strip */
+.strip{background:var(--green);color:#F4EBDD;font-size:14px}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#7BD88F;margin-right:8px;vertical-align:1px}
+.dot.closed{background:#F28B6E}
+.strip a{text-decoration:none;font-weight:700}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,251,244,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em}
+.logo i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-size:20px;transform:rotate(-8deg)}
+.links{display:flex;gap:28px;align-items:center}
+.links a{text-decoration:none;font-weight:500}
+.links a:not(.btn):hover{color:var(--red)}
+nav .btn{padding:11px 20px;font-size:15px}
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.picado{display:block;width:100%;height:46px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:90px}
+.kicker{font-weight:700;color:var(--red);margin:0 0 18px}
+.hero h1{font-size:clamp(48px,7vw,96px);font-weight:800}
+.hero h1 span{color:var(--red)}
+.hero p.lead{font-size:20px;max-width:30ch;margin:24px 0 32px;color:#3A2F27}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;font-size:15px;color:var(--muted)}
+.facts b{display:block;color:var(--ink);font-size:16px}
+/* ticket */
+.ticket{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:26px 26px 18px;box-shadow:10px 10px 0 var(--ink);transform:rotate(1.5deg)}
+.ticket h2{font-size:26px;display:flex;justify-content:space-between;align-items:baseline}
+.ticket h2 small{font-family:"DM Sans";font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+.ticket ul{list-style:none;margin:18px 0 0;padding:0}
+.ticket li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:2px dashed var(--line)}
+.ticket li b{display:block;font-size:17px}
+.ticket li span{font-size:14px;color:var(--muted)}
+.ticket li em{font-style:normal;font-weight:700;white-space:nowrap}
+.ticket .go{display:block;text-align:center;margin-top:10px;padding:14px;border-radius:12px;background:var(--gold);font-weight:700;text-decoration:none}
+.ticket .go:hover{background:#E8A52A}
+.stamp{position:absolute;z-index:2;right:-14px;top:-22px;background:var(--red);color:#fff;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:15px;line-height:1.05;text-align:center;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;transform:rotate(12deg);border:2px solid var(--ink)}
+.ticket-wrap{position:relative}
+/* marquee band */
+.band{background:var(--red);color:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;white-space:nowrap}
+.band div{display:inline-block;padding:16px 0;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:26px;animation:roll 38s linear infinite}
+.band span{margin:0 22px;color:var(--gold)}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.band div{animation:none}}
+/* menu */
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.head h2{font-size:clamp(40px,5vw,64px);font-weight:800}
+.head p{max-width:42ch;margin:0;color:var(--muted)}
+.tabs{display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap}
+.tabs button{font:700 15px "DM Sans";padding:11px 20px;border-radius:999px;border:2px solid var(--ink);background:transparent;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;min-height:230px;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--cream)}
+.card h3{font-size:28px;font-weight:800}
+.card p{margin:0;color:var(--muted);flex:1}
+.card .foot{display:flex;justify-content:space-between;align-items:center;border-top:2px dashed var(--line);padding-top:14px}
+.card .price{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:26px}
+.card .add{font-weight:700;text-decoration:none;color:var(--red)}
+.card .add:hover{text-decoration:underline}
+.card[hidden]{display:none}
+.note{margin-top:26px;color:var(--muted);font-size:15px}
+.note a{font-weight:700;color:var(--red)}
+/* birria feature */
+.feature{background:var(--green);color:var(--cream)}
+.feature .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.feature h2{font-size:clamp(40px,5vw,68px);font-weight:800}
+.feature h2 span{color:var(--gold)}
+.feature p{font-size:19px;color:#DCD2C2;max-width:40ch}
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:18px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px}
+.step b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:34px;line-height:1;color:var(--gold);min-width:34px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{margin:0;font-size:16px}
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{border:2px solid var(--ink);border-radius:20px;padding:32px;background:#fff}
+.panel h2{font-size:44px;font-weight:800;margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;font-size:17px}
+.hours td{padding:11px 0;border-bottom:2px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.today td{font-weight:700;color:var(--red)}
+.hours tr.today td:first-child::after{content:" · today";font-weight:500}
+.addr{font-size:22px;font-weight:700;line-height:1.35;margin:0 0 8px}
+.panel .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.map{margin-top:24px;border-radius:14px;overflow:hidden;border:2px solid var(--ink);aspect-ratio:16/9;background:var(--cream)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+/* cta */
+.cta{background:var(--red);color:#fff;text-align:center;border-top:2px solid var(--ink)}
+.cta h2{font-size:clamp(44px,7vw,92px);font-weight:800}
+.cta p{font-size:20px;margin:18px auto 32px;max-width:36ch}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta .btn-line{border-color:#fff;color:#fff}
+footer{background:var(--ink);color:#BDB1A3;font-size:15px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff}
+footer a{color:#fff}
+/* mobile order bar */
+.mbar{display:none}
+@media (max-width:900px){
+ .links a:not(.btn){display:none}
+ .hero .wrap,.feature .wrap,.visit .wrap{grid-template-columns:1fr}
+ .hero .wrap{padding-top:36px;padding-bottom:64px;gap:44px}
+ .ticket{transform:none;box-shadow:6px 6px 0 var(--ink)}
+ .stamp{right:6px;width:80px;height:80px;font-size:13px}
+ .grid{grid-template-columns:1fr 1fr}
+ section{padding:72px 0}
+}
+@media (max-width:600px){
+ body{font-size:16px;padding-bottom:76px}
+ .wrap{padding:0 18px}
+ .strip .hide-sm{display:none}
+ nav .wrap{min-height:64px}
+ .logo{font-size:22px}.logo i{width:34px;height:34px;font-size:17px}
+ .hero p.lead{font-size:18px}
+ .grid{grid-template-columns:1fr}
+ .card{min-height:0}
+ .panel{padding:24px}.panel h2{font-size:36px}
+ .band div{font-size:20px;padding:12px 0}
+ .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:var(--paper);border-top:2px solid var(--ink)}
+ .mbar a{flex:1;justify-content:center;padding:14px 10px}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+<div><span class="dot" id="dot"></span><span id="status">Open daily · 4901 Palm Beach Blvd</span></div>
+<div><span class="hide-sm">Call ahead: </span><a href="tel:+12392260505">(239) 226-0505</a></div>
+</div></div>
+
+<nav><div class="wrap">
+<a class="logo" href="#top" aria-label="Mucho Taco home"><i aria-hidden="true">M</i>Mucho Taco</a>
+<div class="links">
+<a href="#menu">Menu</a><a href="#birria">Birria</a><a href="#visit">Hours &amp; location</a>
+<a class="btn btn-red" href="https://mucho-taco.local.site/s/order">Order online</a>
+</div>
+</div></nav>
+
+<header class="hero" id="top">
+<svg class="picado" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
+<line x1="0" y1="4" x2="1200" y2="4" stroke="#1B1410" stroke-width="2"/>
+<g id="flags"></g>
+</svg>
+<div class="wrap">
+<div>
+<p class="kicker">Fort Myers · Palm Beach Blvd</p>
+<h1>Birria, al pastor &amp; <span>mucho</span> burrito.</h1>
+<p class="lead">Slow-cooked birria with consommé, pork al pastor with grilled pineapple, and burritos you'll need two hands for.</p>
+<div class="row">
+<a class="btn btn-red" href="https://mucho-taco.local.site/s/order">Order for pickup →</a>
+<a class="btn btn-line" href="#menu">See the menu</a>
+</div>
+<div class="facts">
+<div><b>Open 7 days</b>Mon–Sat 10–9:30 · Sun 9–9</div>
+<div><b>Order ahead</b>Online or by phone</div>
+</div>
+</div>
+<div class="ticket-wrap">
+<div class="stamp">Birria<br>every<br>day</div>
+<div class="ticket">
+<h2>Favorites</h2>
+<ul>
+<li><div><b>Birria Tacos</b><span>Slow-cooked beef, melted cheese, consommé</span></div><em>$14.99</em></li>
+<li><div><b>Al Pastor Tacos</b><span>Marinated pork, grilled pineapple, cilantro</span></div><em>$11.99</em></li>
+<li><div><b>California Burrito</b><span>Steak, fries, guacamole, chipotle sauce</span></div><em>$14.99</em></li>
+</ul>
+<a class="go" href="https://mucho-taco.local.site/s/order">Start an order →</a>
+</div>
+</div>
+</div>
+</header>
+
+<div class="band" aria-hidden="true"><div>
+Birria Tacos<span>✦</span>Al Pastor<span>✦</span>California Burrito<span>✦</span>Carne Asada<span>✦</span>Birria Quesadilla<span>✦</span>Consommé for dipping<span>✦</span>
+Birria Tacos<span>✦</span>Al Pastor<span>✦</span>California Burrito<span>✦</span>Carne Asada<span>✦</span>Birria Quesadilla<span>✦</span>Consommé for dipping<span>✦</span>
+</div></div>
+
+<section id="menu"><div class="wrap">
+<div class="head">
+<h2>The menu</h2>
+<p>Pick what you want here, then finish your order on our secure checkout. Customize anything when you add it.</p>
+</div>
+<div class="tabs" role="tablist" aria-label="Menu sections">
+<button role="tab" aria-selected="true" data-f="all">Everything</button>
+<button role="tab" aria-selected="false" data-f="tacos">Tacos</button>
+<button role="tab" aria-selected="false" data-f="burritos">Burritos</button>
+<button role="tab" aria-selected="false" data-f="quesadillas">Quesadillas</button>
+</div>
+<div class="grid">
+<article class="card" data-c="tacos"><span class="tag">Tacos</span><h3>Birria Tacos</h3><p>Slow-cooked beef, melted cheese, onions, and consommé.</p><div class="foot"><span class="price">$14.99</span><a class="add" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGFRVSzJOR1JYM1VHTjRNM0hXSlROSFFPVhgB">Add to order →</a></div></article>
+<article class="card" data-c="tacos"><span class="tag">Tacos</span><h3>Al Pastor Tacos</h3><p>Marinated pork, grilled pineapple, onions, and cilantro.</p><div class="foot"><span class="price">$11.99</span><a class="add" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGDJRUEtIT1czNFlJV0lWUk1LR0ZZWlFHRRgB">Add to order →</a></div></article>
+<article class="card" data-c="quesadillas"><span class="tag">Quesadillas</span><h3>Birria Quesadilla</h3><p>Slow-cooked beef, cheese, onions, and cilantro.</p><div class="foot"><span class="price">$13.99</span><a class="add" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGEdJVlFRUkMyMlVXVE5FSFBBRUxVRUVFUxgB">Add to order →</a></div></article>
+<article class="card" data-c="burritos"><span class="tag">Burritos</span><h3>California Burrito</h3><p>Steak, fries, cheese, guacamole, and creamy chipotle sauce.</p><div class="foot"><span class="price">$14.99</span><a class="add" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGEVJN1lDWlA2Q042UTJCQllRTVVSUzZRUhgB">Add to order →</a></div></article>
+<article class="card" data-c="burritos"><span class="tag">Burritos</span><h3>Carne Asada Burrito</h3><p>Steak, rice, beans, cheese, pico de gallo, and sour cream.</p><div class="foot"><span class="price">$14.99</span><a class="add" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGE1LQ1JEUUZMM0lEQzZVNTQ0VTZRNVI2VhgB">Add to order →</a></div></article>
+<article class="card" data-c="burritos"><span class="tag">Burritos</span><h3>Birria Burrito</h3><p>Shredded birria, rice, beans, cheese, and onions.</p><div class="foot"><span class="price">$14.99</span><a class="add" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGEpERU83VUc2Q1BRNFFRVFlOUllEWkJXRxgB">Add to order →</a></div></article>
+</div>
+<p class="note">Prices and availability can change. The <a href="https://mucho-taco.local.site/s/order">online order page</a> always has the current menu.</p>
+</div></section>
+
+<section class="feature" id="birria"><div class="wrap">
+<div>
+<h2>How to eat <span>birria</span> the right way.</h2>
+<p>Our birria is beef slow-cooked until it pulls apart, folded into tortillas with melted cheese and served with a cup of the rich broth it cooked in.</p>
+<a class="btn btn-cream" href="https://mucho-taco.local.site/s/order?item=CALI_CAESGFRVSzJOR1JYM1VHTjRNM0hXSlROSFFPVhgB">Order birria tacos →</a>
+</div>
+<div class="steps">
+<div class="step"><b>1</b><div><h3>Dip</h3><p>Dunk the taco straight into the consommé. Don't be shy.</p></div></div>
+<div class="step"><b>2</b><div><h3>Bite</h3><p>Crispy edges, melted cheese, tender beef.</p></div></div>
+<div class="step"><b>3</b><div><h3>Sip</h3><p>Finish the consommé like soup when the tacos are gone.</p></div></div>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<div class="panel">
+<h2>Hours</h2>
+<table class="hours" id="hours">
+<tr data-d="1"><td>Monday</td><td>10:00 am – 9:30 pm</td></tr>
+<tr data-d="2"><td>Tuesday</td><td>10:00 am – 9:30 pm</td></tr>
+<tr data-d="3"><td>Wednesday</td><td>10:00 am – 9:30 pm</td></tr>
+<tr data-d="4"><td>Thursday</td><td>10:00 am – 9:30 pm</td></tr>
+<tr data-d="5"><td>Friday</td><td>10:00 am – 9:30 pm</td></tr>
+<tr data-d="6"><td>Saturday</td><td>10:00 am – 9:30 pm</td></tr>
+<tr data-d="0"><td>Sunday</td><td>9:00 am – 9:00 pm</td></tr>
+</table>
+</div>
+<div class="panel">
+<h2>Find us</h2>
+<p class="addr">4901 Palm Beach Blvd, Unit 190<br>Fort Myers, FL 33905</p>
+<div class="row">
+<a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=4901+Palm+Beach+Blvd+Unit+190+Fort+Myers+FL+33905">Get directions</a>
+<a class="btn btn-line" href="tel:+12392260505">Call (239) 226-0505</a>
+</div>
+<div class="map"><iframe title="Map to Mucho Taco" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=4901+Palm+Beach+Blvd+Unit+190,+Fort+Myers,+FL+33905&amp;output=embed"></iframe></div>
+</div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<h2>Hungry yet?</h2>
+<p>Order online, pick it up hot. Or give us a call and we'll have it ready.</p>
+<div class="row">
+<a class="btn btn-cream" href="https://mucho-taco.local.site/s/order">Order online →</a>
+<a class="btn btn-line" href="tel:+12392260505">(239) 226-0505</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div><b>Mucho Taco</b> · 4901 Palm Beach Blvd, Unit 190, Fort Myers, FL 33905</div>
+<div>Website by <a href="https://veroagency.co/">VERO</a></div>
+</div></footer>
+
+<div class="mbar">
+<a class="btn btn-red" href="https://mucho-taco.local.site/s/order">Order online</a>
+<a class="btn btn-line" href="tel:+12392260505">Call</a>
+</div>
+
+<script>
+(function(){
+ // papel picado flags
+ var g=document.getElementById('flags'),cols=['#D9412B','#F2B33D','#1F3D2B','#E77FA4','#3A8DDE'],h='';
+ for(var i=0;i<40;i++){var x=i*30+3;h+='<path d="M'+x+' 4h24v26l-6-6-6 6-6-6-6 6z" fill="'+cols[i%5]+'"/>';}
+ g.innerHTML=h;
+ // menu filter
+ var tabs=document.querySelectorAll('.tabs button'),cards=document.querySelectorAll('.card');
+ tabs.forEach(function(t){t.addEventListener('click',function(){
+  tabs.forEach(function(b){b.setAttribute('aria-selected',b===t?'true':'false')});
+  var f=t.getAttribute('data-f');cards.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-c')===f)});
+ })});
+ // open now (Fort Myers time)
+ try{
+  var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
+  var d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  var open=d===0?540:600,close=d===0?1260:1290;
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.className='today';
+  var s=document.getElementById('status'),dot=document.getElementById('dot');
+  if(m>=open&&m<close){s.textContent='Open now · until '+(d===0?'9:00 pm':'9:30 pm');}
+  else{dot.className='dot closed';var nd=m>=close?(d+1)%7:d;s.textContent='Closed now · opens '+(m>=close?'tomorrow ':'')+(nd===0?'9:00 am':'10:00 am');}
+ }catch(e){}
+})();
+</script>
+</body>
+</html>
