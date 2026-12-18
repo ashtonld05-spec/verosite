@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Mucho Taco, Fort Myers</title>
+<meta name="description" content="Tacos, burritos and quesadillas from Mucho Taco on Palm Beach Blvd. Order ahead for pickup.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=2">
+<style>
+.mhead{background:var(--chile);color:#fff}
+.mhead .wrap{padding:44px 0 0}
+.mhead h1{font-size:clamp(48px,7vw,88px);color:#FFF3DE}
+.mhead p{margin:8px 0 26px;color:#F6D9CF;font-size:17px;max-width:52ch}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:10px 10px 0 0;background:rgba(0,0,0,.18);color:#FFE9DF}
+.tabs a.on{background:var(--masa);color:var(--ink)}
+.mbody .wrap{display:grid;grid-template-columns:1fr 300px;gap:48px;padding:40px 0 80px;align-items:start}
+.cat-sec{scroll-margin-top:150px;margin-bottom:44px}
+.cat-sec h2{font-size:38px;display:flex;align-items:baseline;gap:14px}
+.cat-sec h2 small{font:600 15px var(--sans);color:var(--muted)}
+.cat-sec .note{color:var(--ink-2);margin:6px 0 10px}
+.dish{display:grid;grid-template-columns:88px 1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.dish img{width:88px;height:88px;border-radius:8px;object-fit:cover;background:var(--masa-2)}
+.dish .nm{display:flex;align-items:baseline;gap:10px}
+.dish b{font-size:19px;font-weight:800}
+.dish .lead{flex:1;border-bottom:2px dotted #C9B796;transform:translateY(-4px);min-width:20px}
+.dish .price{font-size:18px}
+.dish p{margin:4px 0 0;color:var(--ink-2);font-size:15px}
+.dish .opt{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--agave)}
+.dish .add{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:24px;line-height:1;font-weight:700}
+.dish:hover b{color:var(--chile)}
+.dish:hover .add{background:var(--ink);color:var(--masa)}
+.side{position:sticky;top:96px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.side h3{font:800 22px/1 var(--slab);margin-bottom:12px}
+.side ul{list-style:none;margin:0 0 14px;padding:0;font-size:15px}
+.side li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.side .tot{display:flex;justify-content:space-between;font-weight:800;margin:10px 0 16px}
+.side .empty{color:var(--muted);font-size:15px;margin:0 0 6px}
+.side .btn{width:100%}
+.side .alt{display:block;text-align:center;margin-top:12px;font-size:14px;color:var(--ink-2)}
+@media (max-width:900px){.mbody .wrap{grid-template-columns:1fr}.side{display:none}.dish{grid-template-columns:72px 1fr}.dish img{width:72px;height:72px}.dish .add{display:none}.dish .nm{flex-wrap:wrap}.dish .lead{display:none}}
+.mbar{display:none}
+@media (max-width:900px){.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:76px;z-index:25;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;border-radius:14px;padding:12px 16px;text-decoration:none;font-weight:700}.mbar[hidden]{display:none}}
+</style>
+</head>
+<body data-page="menu">
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip" id="strip"></div>
+<header class="hdr" id="hdr"></header>
+
+<main id="main">
+<section class="mhead"><div class="wrap">
+  <h1 class="slab">The menu</h1>
+  <p>Everything here can be ordered ahead for pickup. Tap a dish to choose what you want left off.</p>
+  <nav class="tabs" id="tabs" aria-label="Menu sections"></nav>
+</div></section>
+<section class="mbody"><div class="wrap">
+  <div id="list"></div>
+  <aside class="side" aria-label="Your order"><h3>Your order</h3><div id="sideBody"></div></aside>
+</div></section>
+<a class="mbar" id="mbar" href="order.html" hidden><span id="mbarN"></span><span id="mbarT"></span></a>
+</main>
+<footer class="ftr" id="ftr"></footer>
+<script src="assets/app.js?v=2"></script>
+<script>
+MT.ready(function (d) {
+  document.getElementById('tabs').innerHTML = d.categories.map(function (c, i) { return '<a href="#' + c.id + '"' + (i === 0 ? ' class="on"' : '') + '>' + c.name + '</a>'; }).join('');
+  document.getElementById('list').innerHTML = d.categories.map(function (c) {
+    var items = d.items.filter(function (i) { return i.cat === c.id; });
+    return '<section class="cat-sec" id="' + c.id + '"><h2 class="slab">' + c.name + ' <small>' + items.length + ' dishes</small></h2><p class="note">' + c.note + '</p>' +
+      items.map(function (i) {
+        return '<a class="dish" href="item.html?id=' + i.id + '"><img loading="lazy" src="' + MT.img(i.photo, 200) + '" alt=""><div><div class="nm"><b>' + i.name + '</b><span class="lead"></span><span class="price">' + MT.money(i.price) + '</span></div><p>' + MT.esc(i.desc) + '</p><span class="opt">Customize · ' + i.leaveOff.length + ' options</span></div><span class="add" aria-hidden="true">+</span></a>';
+      }).join('') + '</section>';
+  }).join('');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('#tabs a'));
+  var secs = d.categories.map(function (c) { return document.getElementById(c.id); });
+  function onScroll() {
+    var cur = 0; secs.forEach(function (s, i) { if (s.getBoundingClientRect().top < 220) cur = i; });
+    tabs.forEach(function (t, i) { t.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  if (location.hash) { var t = document.querySelector(location.hash); if (t) setTimeout(function () { t.scrollIntoView(); }, 50); }
+  function side() {
+    var bag = MT.bag(), sb = document.getElementById('sideBody');
+    if (!bag.length) { sb.innerHTML = '<p class="empty">Nothing added yet. Pick a dish to get started.</p><a class="alt" href="tel:' + d.business.phone + '">Rather order by phone? ' + d.business.phoneLabel + '</a>'; }
+    else sb.innerHTML = '<ul>' + bag.map(function (l) { var it = MT.item(l.id); return it ? '<li><span>' + l.qty + '× ' + it.name + '</span><span class="price">' + MT.money(MT.lineTotal(l)) + '</span></li>' : ''; }).join('') + '</ul><div class="tot"><span>Subtotal</span><span class="price">' + MT.money(MT.bagTotal()) + '</span></div><a class="btn btn-red" href="order.html">Review &amp; check out</a>';
+    var mb = document.getElementById('mbar'), n = MT.bagCount();
+    mb.hidden = !n; document.getElementById('mbarN').textContent = n + (n === 1 ? ' item' : ' items') + ' · View order'; document.getElementById('mbarT').textContent = MT.money(MT.bagTotal());
+  }
+  side();
+});
+</script>
+</body></html>

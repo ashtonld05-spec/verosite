@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order placed | Mucho Taco</title>
+<meta name="description" content="Your Mucho Taco pickup order is in.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=2">
+<style>
+.ty{min-height:60vh;display:grid;place-items:center;text-align:center;padding:64px 0}
+.ty .stamp{display:inline-block;border:4px solid var(--chile);color:var(--chile);font:800 28px/1 var(--slab);padding:12px 20px;transform:rotate(-4deg);margin-bottom:24px;border-radius:6px}
+.ty h1{font-size:clamp(36px,5vw,56px);margin-bottom:12px}
+.ty p{color:var(--ink-2);font-size:18px;max-width:46ch;margin:0 auto 26px}
+.ty .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body data-page="order">
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip" id="strip"></div>
+<header class="hdr" id="hdr"></header>
+
+<main id="main" class="wrap ty"><div>
+  <div class="stamp">Order in</div>
+  <h1 class="slab" id="h">Thanks! We've got your order.</h1>
+  <p>Your receipt is on its way from Square. Head to 4901 Palm Beach Blvd, Unit 190 and give us the name on the order.</p>
+  <div class="acts"><a class="btn btn-red" id="dir" target="_blank" rel="noopener" href="visit.html">Get directions</a><a class="btn btn-line" id="call" href="visit.html">Questions? Call us</a><a class="btn btn-line" href="menu.html">Back to the menu</a></div>
+</div></main>
+<footer class="ftr" id="ftr"></footer>
+<script src="assets/app.js?v=2"></script>
+<script>
+MT.ready(function (d) {
+  var b = d.business;
+  try { var l = JSON.parse(sessionStorage.getItem('mt_last') || 'null'); if (l && l.n) document.getElementById('h').textContent = 'Thanks, ' + l.n.split(' ')[0] + '! We have your order.'; } catch (e) {}
+  MT.saveBag([]);
+  document.getElementById('dir').href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(b.address + ', ' + b.city);
+  document.getElementById('call').href = 'tel:' + b.phone;
+});
+</script>
+</body></html>

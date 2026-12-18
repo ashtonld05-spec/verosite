@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customize your order | Mucho Taco, Fort Myers</title>
+<meta name="description" content="Choose what to leave off and add it to your pickup order.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=2">
+<style>
+.crumb{font-size:14px;color:var(--ink-2);padding:20px 0 0}
+.crumb a{color:var(--ink-2)}
+.ip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:22px 0 64px;align-items:start}
+.ip-photo{position:sticky;top:96px}
+.ip-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:var(--masa-2)}
+.ip-photo .cap{font-size:12px;color:var(--muted);margin-top:8px}
+.ip h1{font-size:clamp(38px,4.8vw,58px)}
+.ip .pr{font-size:24px;margin:10px 0 12px;color:var(--chile)}
+.ip .ds{font-size:18px;color:var(--ink-2);margin:0 0 28px;max-width:44ch}
+fieldset{border:0;padding:0;margin:0 0 26px}
+legend{font-weight:800;font-size:18px;padding:0;margin-bottom:4px;display:flex;gap:10px;align-items:baseline}
+legend span{font-weight:600;font-size:14px;color:var(--muted)}
+.hint{font-size:14px;color:var(--muted);margin:0 0 12px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt label{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 16px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer;font-weight:600}
+.opt label::before{content:"";width:22px;height:22px;border:2px solid #B9A88C;border-radius:6px;flex:none;background:#fff}
+.opt input:checked+label{border-color:var(--ink);background:#fff}
+.opt input:checked+label::before{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat;border-color:var(--ink)}
+.opt input:disabled+label{opacity:.45;cursor:not-allowed}
+.opt input:focus-visible+label{outline:3px solid var(--marigold);outline-offset:2px}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.qty button{width:48px;height:48px;border:0;background:transparent;font-size:22px;font-weight:700}
+.qty button:hover{background:var(--masa-2)}
+.qty output{min-width:36px;text-align:center;font-weight:800;font-size:18px}
+textarea{width:100%;min-height:88px;border:2px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;background:var(--paper);resize:vertical}
+textarea:focus{outline:none;border-color:var(--ink)}
+.cnt{font-size:13px;color:var(--muted);text-align:right;margin-top:4px}
+.addbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.addbar .btn{flex:1;min-width:240px;min-height:58px;font-size:17px}
+.done{display:none;border:2px solid var(--agave);background:#EAF2EC;border-radius:12px;padding:18px 20px;margin-top:20px}
+.done.show{display:block}
+.done b{display:block;font-size:18px;margin-bottom:10px}
+.done .acts{display:flex;gap:10px;flex-wrap:wrap}
+.done .btn{min-height:46px}
+.more{background:var(--paper);border-top:1px solid var(--line)}
+.more .wrap{padding:48px 0 64px}
+.more h2{font-size:30px;margin-bottom:18px}
+.more-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mc{display:block;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--masa)}
+.mc b{display:block;font-weight:800}
+.mc span{color:var(--chile);font-weight:700;font-size:15px}
+.mc:hover{border-color:var(--ink)}
+.notfound{padding:80px 0;text-align:center}
+@media (max-width:860px){.ip .wrap{grid-template-columns:1fr;gap:24px}.ip-photo{position:static}.ip-photo img{aspect-ratio:4/3}.opts{grid-template-columns:1fr}.more-grid{grid-template-columns:1fr 1fr}
+  .addbar{position:sticky;bottom:72px;background:var(--masa);padding:10px 0;margin:0 -2px}}
+</style>
+</head>
+<body data-page="menu">
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip" id="strip"></div>
+<header class="hdr" id="hdr"></header>
+
+<main id="main">
+<div class="wrap crumb" id="crumb"><a href="menu.html">Menu</a></div>
+<section class="ip"><div class="wrap" id="ip"></div></section>
+<section class="more" id="more" hidden><div class="wrap"><h2 class="slab" id="moreH"></h2><div class="more-grid" id="moreG"></div></div></section>
+</main>
+<footer class="ftr" id="ftr"></footer>
+<script src="assets/app.js?v=2"></script>
+<script>
+MT.ready(function (d) {
+  var q = new URLSearchParams(location.search), it = MT.item(q.get('id') || ''), editIdx = q.has('edit') ? parseInt(q.get('edit'), 10) : -1;
+  var ip = document.getElementById('ip');
+  if (!it) { ip.innerHTML = '<div class="notfound" style="grid-column:1/-1"><h1 class="slab" style="font-size:44px">We could not find that dish.</h1><p>It may have come off the menu.</p><a class="btn btn-red" href="menu.html">Back to the menu</a></div>'; return; }
+  var bag = MT.bag(), editing = editIdx >= 0 && bag[editIdx] && bag[editIdx].id === it.id ? bag[editIdx] : null;
+  var cat = d.categories.filter(function (c) { return c.id === it.cat; })[0];
+  document.title = it.name + ' | Mucho Taco, Fort Myers';
+  document.getElementById('crumb').innerHTML = '<a href="menu.html">Menu</a> / <a href="menu.html#' + cat.id + '">' + cat.name + '</a> / ' + it.name;
+  var picked = editing ? editing.off.slice() : [], qty = editing ? editing.qty : 1;
+  ip.innerHTML = '<div class="ip-photo"><img src="' + MT.img(it.photo, 1000) + '" alt="' + MT.esc(it.name) + '"><div class="cap">Photo for illustration</div></div>' +
+    '<form id="f" novalidate><h1 class="slab">' + it.name + '</h1><div class="pr price">' + MT.money(it.price) + '</div><p class="ds">' + MT.esc(it.desc) + '</p>' +
+    '<fieldset><legend>Leave anything off? <span>Optional</span></legend><p class="hint" id="hint"></p><div class="opts">' +
+    it.leaveOff.map(function (o, k) { return '<div class="opt"><input type="checkbox" id="o' + k + '" value="' + MT.esc(o) + '"' + (picked.indexOf(o) > -1 ? ' checked' : '') + '><label for="o' + k + '">' + MT.esc(o) + '</label></div>'; }).join('') +
+    '</div></fieldset>' +
+    '<fieldset><legend>Anything else for the kitchen? <span>Optional</span></legend><textarea id="note" maxlength="140" placeholder="e.g. extra napkins, sauce on the side">' + MT.esc(editing && editing.note || '') + '</textarea><div class="cnt" id="cnt"></div></fieldset>' +
+    '<fieldset><legend>How many?</legend><div class="qty"><button type="button" id="minus" aria-label="One less">−</button><output id="q" aria-live="polite">' + qty + '</output><button type="button" id="plus" aria-label="One more">+</button></div></fieldset>' +
+    '<div class="addbar"><button class="btn btn-red" type="submit" id="add"></button>' + (editing ? '<a class="btn btn-line" href="order.html">Cancel</a>' : '') + '</div>' +
+    '<div class="done" id="done" role="status"><b id="doneT"></b><div class="acts"><a class="btn btn-ink" href="order.html">View order &amp; check out</a><a class="btn btn-line" href="menu.html#' + cat.id + '">Add more ' + cat.name.toLowerCase() + '</a></div></div></form>';
+  var boxes = Array.prototype.slice.call(ip.querySelectorAll('.opt input'));
+  function sync() {
+    picked = boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+    var full = picked.length >= it.max;
+    boxes.forEach(function (b) { b.disabled = full && !b.checked; });
+    document.getElementById('hint').textContent = it.max >= it.leaveOff.length ? 'Pick as many as you like.' : 'Pick up to ' + it.max + '. ' + (full ? 'That is the limit for this dish.' : '');
+    document.getElementById('q').textContent = qty;
+    document.getElementById('minus').disabled = qty <= 1;
+    document.getElementById('add').textContent = (editing ? 'Save changes · ' : 'Add ' + qty + ' to order · ') + MT.money(it.price * qty);
+    document.getElementById('cnt').textContent = document.getElementById('note').value.length + '/140';
+  }
+  boxes.forEach(function (b) { b.addEventListener('change', sync); });
+  document.getElementById('note').addEventListener('input', sync);
+  document.getElementById('minus').onclick = function () { if (qty > 1) { qty--; sync(); } };
+  document.getElementById('plus').onclick = function () { if (qty < 20) { qty++; sync(); } };
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var line = { id: it.id, qty: qty, off: picked, note: document.getElementById('note').value.trim().slice(0, 140) };
+    var b = MT.bag();
+    if (editing) { b[editIdx] = line; MT.saveBag(b); location.href = 'order.html'; return; }
+    var same = b.filter(function (l) { return l.id === line.id && l.note === line.note && l.off.slice().sort().join() === line.off.slice().sort().join(); })[0];
+    if (same) same.qty = Math.min(20, same.qty + qty); else b.push(line);
+    MT.saveBag(b);
+    document.getElementById('doneT').textContent = qty + ' × ' + it.name + ' added' + (picked.length ? ' (' + picked.join(', ').toLowerCase() + ')' : '') + '.';
+    document.getElementById('done').classList.add('show');
+    boxes.forEach(function (x) { x.checked = false; }); document.getElementById('note').value = ''; qty = 1; sync();
+    document.getElementById('done').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+  sync();
+  var sib = d.items.filter(function (x) { return x.cat === it.cat && x.id !== it.id; });
+  document.getElementById('moreH').textContent = 'More ' + cat.name.toLowerCase();
+  document.getElementById('moreG').innerHTML = sib.map(function (x) { return '<a class="mc" href="item.html?id=' + x.id + '"><b>' + x.name + '</b><span class="price">' + MT.money(x.price) + '</span></a>'; }).join('');
+  document.getElementById('more').hidden = false;
+});
+</script>
+</body></html>

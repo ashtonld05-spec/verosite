@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hours & Location | Mucho Taco, Fort Myers</title>
+<meta name="description" content="Mucho Taco is at 4901 Palm Beach Blvd, Unit 190, Fort Myers, FL. Hours, directions and phone.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=2">
+<style>
+.vh{background:var(--agave);color:#E5EEE8}
+.vh .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;padding:56px 0 64px;align-items:end}
+.vh .eyebrow{color:var(--marigold)}
+.vh h1{font-size:clamp(40px,5.6vw,72px);color:#fff}
+.vh .st{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:rgba(0,0,0,.2);padding:8px 14px;border-radius:999px;font-weight:700}
+.vh .acts{display:grid;gap:12px}
+.vh .btn{width:100%}
+.vh .btn-line{color:#fff}
+.vb .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:56px 0 80px;align-items:start}
+.vb h2{font-size:32px;margin-bottom:16px}
+.week{width:100%;border-collapse:collapse;font-size:17px;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.week td{padding:14px 18px;border-bottom:1px solid var(--line)}
+.week tr:last-child td{border-bottom:0}
+.week td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.week tr.today{background:var(--marigold)}
+.week tr.today td{font-weight:800}
+.map{display:block;position:relative;border-radius:12px;overflow:hidden;border:2px solid var(--ink);text-decoration:none;color:var(--ink);background:
+  linear-gradient(90deg,transparent 47%,#E9D9BC 47%,#E9D9BC 53%,transparent 53%),
+  linear-gradient(0deg,transparent 58%,#fff 58%,#fff 66%,transparent 66%),
+  repeating-linear-gradient(0deg,transparent 0 38px,#EFE2C8 38px 40px),
+  repeating-linear-gradient(90deg,transparent 0 58px,#EFE2C8 58px 60px),#F7EEDC;aspect-ratio:4/3}
+.map .road{position:absolute;left:12px;top:calc(62% - 22px);font-size:12px;font-weight:800;letter-spacing:.02em;color:#6B5B45}
+.map .pin{position:absolute;left:50%;top:62%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.map .pin b{background:var(--chile);color:#fff;padding:8px 12px;border-radius:8px;font-size:14px;white-space:nowrap}
+.map .pin i{width:14px;height:14px;background:var(--chile);transform:rotate(45deg);margin-top:-8px}
+.map .open{position:absolute;right:12px;bottom:12px;background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:10px 14px;border-radius:999px}
+.facts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.facts li{display:grid;grid-template-columns:120px 1fr;gap:12px;font-size:16px}
+.facts b{font-weight:800}
+.facts a{font-weight:700;color:var(--chile)}
+@media (max-width:860px){.vh .wrap,.vb .wrap{grid-template-columns:1fr;gap:28px}.facts li{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body data-page="visit">
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip" id="strip"></div>
+<header class="hdr" id="hdr"></header>
+
+<main id="main">
+<section class="vh"><div class="wrap">
+  <div>
+    <div class="eyebrow">Hours &amp; location</div>
+    <h1 class="slab" id="addr"></h1>
+    <div class="st" id="st"></div>
+  </div>
+  <div class="acts">
+    <a class="btn btn-red" id="gmaps" target="_blank" rel="noopener" href="#">Directions in Google Maps</a>
+    <a class="btn btn-line" id="amaps" target="_blank" rel="noopener" href="#">Directions in Apple Maps</a>
+    <a class="btn btn-line" id="call" href="#">Call</a>
+  </div>
+</div></section>
+<section class="vb"><div class="wrap">
+  <div>
+    <h2 class="slab">Hours</h2>
+    <table class="week" id="week" aria-label="Opening hours by day"></table>
+  </div>
+  <div>
+    <h2 class="slab">Finding us</h2>
+    <a class="map" id="mapBox" target="_blank" rel="noopener" href="#" aria-label="Open the location in Google Maps">
+      <span class="road">PALM BEACH BLVD</span>
+      <span class="pin"><b>Mucho Taco · Unit 190</b><i></i></span>
+      <span class="open">Open in Maps ↗</span>
+    </a>
+    <ul class="facts" id="facts"></ul>
+  </div>
+</div></section>
+</main>
+<footer class="ftr" id="ftr"></footer>
+<script src="assets/app.js?v=2"></script>
+<script>
+MT.ready(function (d) {
+  var b = d.business, st = MT.status(), dest = encodeURIComponent(b.address + ', ' + b.city);
+  document.getElementById('addr').innerHTML = '4901 Palm Beach Blvd,<br>Unit 190';
+  document.getElementById('st').innerHTML = '<span class="dot' + (st.open ? ' on' : '') + '"></span>' + st.text;
+  var g = 'https://www.google.com/maps/dir/?api=1&destination=' + dest;
+  document.getElementById('gmaps').href = g;
+  document.getElementById('mapBox').href = 'https://www.google.com/maps/search/?api=1&query=' + dest;
+  document.getElementById('amaps').href = 'https://maps.apple.com/?daddr=' + dest;
+  var c = document.getElementById('call'); c.href = 'tel:' + b.phone; c.textContent = 'Call ' + b.phoneLabel;
+  document.getElementById('week').innerHTML = [1, 2, 3, 4, 5, 6, 0].map(function (k) {
+    var h = b.hours[k];
+    return '<tr' + (k === st.today ? ' class="today"' : '') + '><td>' + MT.DAYS[k] + (k === st.today ? ' · today' : '') + '</td><td>' + MT.fmtTime(h[1]) + ' – ' + MT.fmtTime(h[2]) + '</td></tr>';
+  }).join('');
+  document.getElementById('facts').innerHTML =
+    '<li><b>Address</b><span>' + b.address + ', ' + b.city + '</span></li>' +
+    '<li><b>Phone</b><span><a href="tel:' + b.phone + '">' + b.phoneLabel + '</a></span></li>' +
+    '<li><b>Ordering</b><span>Order ahead for pickup <a href="menu.html">from the menu</a>, or call it in.</span></li>';
+});
+</script>
+</body></html>

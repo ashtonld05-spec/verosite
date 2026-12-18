@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your order | Mucho Taco, Fort Myers</title>
+<meta name="description" content="Review your pickup order from Mucho Taco and pay securely.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=2">
+<style>
+.oh .wrap{padding:40px 0 10px}
+.oh h1{font-size:clamp(40px,5.4vw,64px)}
+.oh p{color:var(--ink-2);margin:8px 0 0}
+.ob .wrap{display:grid;grid-template-columns:1fr 380px;gap:40px;padding:26px 0 80px;align-items:start}
+.lines{background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.ln{display:grid;grid-template-columns:1fr auto;gap:8px 16px;padding:20px 22px;border-bottom:1px solid var(--line)}
+.ln:last-child{border-bottom:0}
+.ln b{font-size:18px;font-weight:800}
+.ln .mods{font-size:14px;color:var(--ink-2);margin-top:4px}
+.ln .mods em{font-style:normal;color:var(--chile);font-weight:600}
+.ln .ctl{grid-column:1/-1;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--ink);border-radius:999px}
+.qty button{width:38px;height:38px;border:0;background:none;font-size:18px;font-weight:700}
+.qty span{min-width:26px;text-align:center;font-weight:800}
+.ln .ctl a,.ln .ctl button.lnk{background:none;border:0;padding:6px 2px;font-weight:700;font-size:14px;color:var(--ink-2);text-decoration:underline}
+.ln .price{font-size:18px}
+.empty{padding:48px 24px;text-align:center}
+.empty h2{font-size:30px;margin-bottom:8px}
+.empty p{color:var(--ink-2);margin:0 0 20px}
+.card{background:var(--ink);color:#F3E9D8;border-radius:12px;padding:24px;position:sticky;top:96px}
+.card h2{font:800 24px/1 var(--slab);color:#fff;margin-bottom:14px}
+.pick{font-size:15px;border-bottom:1px dashed #4D4237;padding-bottom:14px;margin-bottom:14px}
+.pick b{color:#fff}
+.card label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+.card input{width:100%;height:48px;border-radius:8px;border:1.5px solid #5A4E42;background:#2A231C;color:#fff;padding:0 12px;font:inherit}
+.card input:focus{outline:none;border-color:var(--marigold)}
+.card .err{color:#FFB4A6;font-size:13px;margin-top:4px;min-height:1em}
+.sum{display:flex;justify-content:space-between;margin-top:16px;font-size:15px}
+.sum.big{font-size:20px;font-weight:800;color:#fff;margin-top:6px}
+.small{font-size:13px;color:#B9AB98;margin:6px 0 16px}
+.card .btn{width:100%}
+.card .btn-red{min-height:56px;font-size:17px}
+.alt{margin-top:14px;font-size:14px;text-align:center}
+.alt a{color:var(--marigold)}
+.fb{display:none;margin-top:18px;background:#2A231C;border-radius:10px;padding:16px;font-size:14px}
+.fb.show{display:block}
+.fb b{color:#fff;display:block;margin-bottom:6px}
+.fb ol{margin:8px 0 12px;padding-left:18px}
+.fb li{margin:4px 0}
+.fb a{color:var(--marigold)}
+.fb .btn{margin-top:8px;min-height:46px}
+@media (max-width:900px){.ob .wrap{grid-template-columns:1fr}.card{position:static}}
+</style>
+</head>
+<body data-page="order">
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip" id="strip"></div>
+<header class="hdr" id="hdr"></header>
+
+<main id="main">
+<section class="oh"><div class="wrap"><h1 class="slab">Your order</h1><p>Pickup at 4901 Palm Beach Blvd, Unit 190.</p></div></section>
+<section class="ob"><div class="wrap">
+  <div class="lines" id="lines"></div>
+  <form class="card" id="co" novalidate>
+    <h2>Pickup details</h2>
+    <div class="pick" id="pick"></div>
+    <label for="nm">Name for the order</label><input id="nm" autocomplete="name" maxlength="60" required><div class="err" id="nmE"></div>
+    <label for="ph">Mobile number</label><input id="ph" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required><div class="err" id="phE"></div>
+    <div class="sum"><span>Subtotal</span><span class="price" id="sub">$0.00</span></div>
+    <div class="sum big"><span>Total</span><span class="price" id="tot">$0.00</span></div>
+    <p class="small">Any sales tax is shown on the payment page.</p>
+    <button class="btn btn-red" type="submit" id="pay">Continue to secure payment</button>
+    <div class="alt">Rather pay at the counter? <a id="callAlt" href="#">Call in your order</a></div>
+    <div class="fb" id="fb"></div>
+  </form>
+</div></section>
+</main>
+<footer class="ftr" id="ftr"></footer>
+<script src="assets/app.js?v=2"></script>
+<script>
+MT.ready(function (d) {
+  var b = d.business, st = MT.status();
+  document.getElementById('callAlt').href = 'tel:' + b.phone;
+  document.getElementById('pick').innerHTML = '<b>' + b.address + '</b><br>' + b.city + '<br>' + st.text;
+  try { var saved = JSON.parse(localStorage.getItem('mt_who') || '{}'); document.getElementById('nm').value = saved.n || ''; document.getElementById('ph').value = saved.p || ''; } catch (e) {}
+  function draw() {
+    var bag = MT.bag(), L = document.getElementById('lines');
+    if (!bag.length) {
+      L.innerHTML = '<div class="empty"><h2 class="slab">Nothing here yet</h2><p>Pick a few things from the menu and they will show up here.</p><a class="btn btn-red" href="menu.html">Go to the menu</a></div>';
+      document.getElementById('pay').disabled = true;
+    } else {
+      L.innerHTML = bag.map(function (l, k) {
+        var it = MT.item(l.id); if (!it) return '';
+        var mods = (l.off.length ? '<em>' + l.off.map(MT.esc).join(', ') + '</em>' : 'As it comes') + (l.note ? ' · "' + MT.esc(l.note) + '"' : '');
+        return '<div class="ln"><div><b>' + it.name + '</b><div class="mods">' + mods + '</div></div><span class="price">' + MT.money(MT.lineTotal(l)) + '</span>' +
+          '<div class="ctl"><span class="qty"><button type="button" data-k="' + k + '" data-d="-1" aria-label="One less ' + it.name + '">−</button><span>' + l.qty + '</span><button type="button" data-k="' + k + '" data-d="1" aria-label="One more ' + it.name + '">+</button></span>' +
+          '<a href="item.html?id=' + it.id + '&edit=' + k + '">Change</a><button type="button" class="lnk" data-rm="' + k + '">Remove</button></div></div>';
+      }).join('');
+      document.getElementById('pay').disabled = false;
+    }
+    var t = MT.money(MT.bagTotal());
+    document.getElementById('sub').textContent = t; document.getElementById('tot').textContent = t;
+  }
+  document.getElementById('lines').addEventListener('click', function (e) {
+    var t = e.target.closest('button'); if (!t) return;
+    var bag = MT.bag();
+    if (t.dataset.rm != null) bag.splice(+t.dataset.rm, 1);
+    else if (t.dataset.k != null) { var l = bag[+t.dataset.k]; l.qty = Math.max(0, Math.min(20, l.qty + +t.dataset.d)); if (!l.qty) bag.splice(+t.dataset.k, 1); }
+    MT.saveBag(bag); draw();
+  });
+  function fallback(msg) {
+    var bag = MT.bag(), fb = document.getElementById('fb');
+    fb.innerHTML = '<b>' + msg + '</b>Two ways to finish:<ol><li><a href="tel:' + b.phone + '">Call ' + b.phoneLabel + '</a> and read out your order. It is listed on this page.</li>' +
+      '<li>Or add the same items on our Square ordering page and pay there:</li></ol>' +
+      bag.map(function (l) { var it = MT.item(l.id); return '<div>· ' + l.qty + '× <a target="_blank" rel="noopener" href="' + b.squareOrder + (it.square ? '?item=' + it.square : '') + '">' + it.name + '</a>' + (l.off.length ? ' (' + l.off.join(', ').toLowerCase() + ')' : '') + '</div>'; }).join('') +
+      '<a class="btn btn-line" style="color:#fff" target="_blank" rel="noopener" href="' + b.squareOrder + '">Open Square ordering</a>';
+    fb.classList.add('show');
+  }
+  document.getElementById('co').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nm = document.getElementById('nm').value.trim(), ph = document.getElementById('ph').value.trim(), digits = ph.replace(/\D/g, ''), ok = true;
+    document.getElementById('nmE').textContent = nm.length < 2 ? 'Add a name so we know whose order it is.' : '';
+    document.getElementById('phE').textContent = (digits.length < 10 || digits.length > 11) ? 'Add a 10-digit phone number in case we need to reach you.' : '';
+    if (nm.length < 2 || digits.length < 10 || digits.length > 11) return;
+    try { localStorage.setItem('mt_who', JSON.stringify({ n: nm, p: ph })); } catch (x) {}
+    var btn = document.getElementById('pay'); btn.disabled = true; btn.textContent = 'Opening secure payment…';
+    fetch('api/checkout.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: nm, phone: digits, lines: MT.bag() }) })
+      .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
+      .then(function (r) {
+        if (r.j && r.j.url) { try { sessionStorage.setItem('mt_last', JSON.stringify({ n: nm, t: MT.bagTotal(), c: MT.bagCount() })); } catch (x) {} location.href = r.j.url; return; }
+        btn.disabled = false; btn.textContent = 'Continue to secure payment';
+        fallback(r.s === 503 ? 'Online payment is not switched on yet.' : 'We could not open the payment page.');
+      })
+      .catch(function () { btn.disabled = false; btn.textContent = 'Continue to secure payment'; fallback('We could not reach the payment page.'); });
+  });
+  draw();
+});
+</script>
+</body></html>

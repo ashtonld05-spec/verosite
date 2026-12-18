@@ -1,0 +1,311 @@
+{
+ "business": {
+  "name": "Mucho Taco",
+  "phone": "+12392260505",
+  "phoneLabel": "(239) 226-0505",
+  "address": "4901 Palm Beach Blvd, Unit 190",
+  "city": "Fort Myers, FL 33905",
+  "lat": 26.6803652,
+  "lng": -81.8072087,
+  "hours": [
+   [
+    "Sun",
+    "09:00",
+    "21:00"
+   ],
+   [
+    "Mon",
+    "10:00",
+    "21:30"
+   ],
+   [
+    "Tue",
+    "10:00",
+    "21:30"
+   ],
+   [
+    "Wed",
+    "10:00",
+    "21:30"
+   ],
+   [
+    "Thu",
+    "10:00",
+    "21:30"
+   ],
+   [
+    "Fri",
+    "10:00",
+    "21:30"
+   ],
+   [
+    "Sat",
+    "10:00",
+    "21:30"
+   ]
+  ],
+  "squareOrder": "https://mucho-taco.local.site/s/order"
+ },
+ "categories": [
+  {
+   "id": "tacos",
+   "name": "Tacos",
+   "note": "Al pastor, birria, carne asada, pollo and fish."
+  },
+  {
+   "id": "burritos",
+   "name": "Burritos",
+   "note": "Veggie, chicken, carne asada, California and birria."
+  },
+  {
+   "id": "quesadillas",
+   "name": "Quesadillas",
+   "note": "Cheese, chicken, steak, birria and veggie."
+  }
+ ],
+ "items": [
+  {
+   "id": "al-pastor-tacos",
+   "cat": "tacos",
+   "name": "Al Pastor Tacos",
+   "price": 1199,
+   "desc": "Marinated pork, grilled pineapple, onions, and cilantro.",
+   "leaveOff": [
+    "No onions",
+    "No cilantro",
+    "No pineapple"
+   ],
+   "max": 1,
+   "square": "CALI_CAESGDJRUEtIT1czNFlJV0lWUk1LR0ZZWlFHRRgB",
+   "photo": "photo-1687881063470-a78e6ea2590e",
+   "verified": true
+  },
+  {
+   "id": "birria-tacos",
+   "cat": "tacos",
+   "name": "Birria Tacos",
+   "price": 1499,
+   "desc": "Slow-cooked beef, melted cheese, onions, and consomm\u00e9.",
+   "leaveOff": [
+    "No onions",
+    "No cilantro",
+    "No cheese"
+   ],
+   "max": 1,
+   "square": "CALI_CAESGFRVSzJOR1JYM1VHTjRNM0hXSlROSFFPVhgB",
+   "photo": "photo-1585803518902-58a3ef005b51",
+   "verified": true
+  },
+  {
+   "id": "carne-asada-tacos",
+   "cat": "tacos",
+   "name": "Carne Asada Tacos",
+   "price": 1299,
+   "desc": "Grilled steak, cilantro, onions, and salsa.",
+   "leaveOff": [
+    "No cilantro",
+    "No onions",
+    "No salsa"
+   ],
+   "max": 3,
+   "square": null,
+   "photo": "photo-1768967145720-1eae9fe6ecb7",
+   "verified": false
+  },
+  {
+   "id": "pollo-tacos",
+   "cat": "tacos",
+   "name": "Pollo Tacos",
+   "price": 1099,
+   "desc": "Grilled chicken, fresh salsa, and cilantro.",
+   "leaveOff": [
+    "No salsa",
+    "No cilantro"
+   ],
+   "max": 2,
+   "square": null,
+   "photo": "photo-1768967145720-1eae9fe6ecb7",
+   "verified": false
+  },
+  {
+   "id": "fish-tacos",
+   "cat": "tacos",
+   "name": "Fish Tacos",
+   "price": 1299,
+   "desc": "Crispy fish, shredded cabbage, lime crema, and pico de gallo.",
+   "leaveOff": [
+    "No cabbage",
+    "No lime crema",
+    "No pico de gallo"
+   ],
+   "max": 3,
+   "square": null,
+   "photo": "photo-1687881063470-a78e6ea2590e",
+   "verified": false
+  },
+  {
+   "id": "veggie-burrito",
+   "cat": "burritos",
+   "name": "Veggie Burrito",
+   "price": 1099,
+   "desc": "Rice, beans, grilled peppers, onions, cheese, and avocado.",
+   "leaveOff": [
+    "No rice",
+    "No beans",
+    "No peppers",
+    "No onions",
+    "No cheese",
+    "No avocado"
+   ],
+   "max": 6,
+   "square": null,
+   "photo": "photo-1731090389603-d63060ee08a6",
+   "verified": false
+  },
+  {
+   "id": "chicken-burrito",
+   "cat": "burritos",
+   "name": "Chicken Burrito",
+   "price": 1299,
+   "desc": "Grilled chicken, rice, beans, cheese, and salsa verde.",
+   "leaveOff": [
+    "No rice",
+    "No beans",
+    "No cheese",
+    "No salsa verde"
+   ],
+   "max": 4,
+   "square": null,
+   "photo": "photo-1731090389603-d63060ee08a6",
+   "verified": false
+  },
+  {
+   "id": "carne-asada-burrito",
+   "cat": "burritos",
+   "name": "Carne Asada Burrito",
+   "price": 1499,
+   "desc": "Steak, rice, beans, cheese, pico de gallo, and sour cream.",
+   "leaveOff": [
+    "No rice",
+    "No beans",
+    "No cheese",
+    "No sour cream"
+   ],
+   "max": 1,
+   "square": "CALI_CAESGE1LQ1JEUUZMM0lEQzZVNTQ0VTZRNVI2VhgB",
+   "photo": "photo-1731090389603-d63060ee08a6",
+   "verified": true
+  },
+  {
+   "id": "california-burrito",
+   "cat": "burritos",
+   "name": "California Burrito",
+   "price": 1499,
+   "desc": "Steak, fries, cheese, guacamole, and creamy chipotle sauce.",
+   "leaveOff": [
+    "No fries",
+    "No cheese",
+    "No sour cream",
+    "No guacamole"
+   ],
+   "max": 4,
+   "square": "CALI_CAESGEVJN1lDWlA2Q042UTJCQllRTVVSUzZRUhgB",
+   "photo": "photo-1731090389603-d63060ee08a6",
+   "verified": true
+  },
+  {
+   "id": "birria-burrito",
+   "cat": "burritos",
+   "name": "Birria Burrito",
+   "price": 1499,
+   "desc": "Shredded birria, rice, beans, cheese, and onions.",
+   "leaveOff": [
+    "No rice",
+    "No beans",
+    "No cheese",
+    "No onions"
+   ],
+   "max": 4,
+   "square": "CALI_CAESGEpERU83VUc2Q1BRNFFRVFlOUllEWkJXRxgB",
+   "photo": "photo-1731090389603-d63060ee08a6",
+   "verified": false
+  },
+  {
+   "id": "cheese-quesadilla",
+   "cat": "quesadillas",
+   "name": "Classic Cheese Quesadilla",
+   "price": 899,
+   "desc": "Grilled tortilla stuffed with melted cheese and served with salsa.",
+   "leaveOff": [
+    "No salsa"
+   ],
+   "max": 1,
+   "square": null,
+   "photo": "photo-1719957770167-bb66133ba808",
+   "verified": false
+  },
+  {
+   "id": "chicken-quesadilla",
+   "cat": "quesadillas",
+   "name": "Chicken Quesadilla",
+   "price": 1199,
+   "desc": "Grilled chicken, melted cheese, and pico de gallo.",
+   "leaveOff": [
+    "No pico de gallo"
+   ],
+   "max": 1,
+   "square": null,
+   "photo": "photo-1673990349292-ed2dfa7988c9",
+   "verified": false
+  },
+  {
+   "id": "steak-quesadilla",
+   "cat": "quesadillas",
+   "name": "Steak Quesadilla",
+   "price": 1299,
+   "desc": "Carne asada, melted cheese, grilled onions, and salsa.",
+   "leaveOff": [
+    "No onions",
+    "No salsa"
+   ],
+   "max": 2,
+   "square": null,
+   "photo": "photo-1673990349292-ed2dfa7988c9",
+   "verified": false
+  },
+  {
+   "id": "birria-quesadilla",
+   "cat": "quesadillas",
+   "name": "Birria Quesadilla",
+   "price": 1399,
+   "desc": "Slow-cooked beef, cheese, onions, and cilantro.",
+   "leaveOff": [
+    "No salsa",
+    "No onions",
+    "No peppers",
+    "No mushroom"
+   ],
+   "max": 1,
+   "square": "CALI_CAESGEdJVlFRUkMyMlVXVE5FSFBBRUxVRUVFUxgB",
+   "photo": "photo-1606350383072-4b031d6bd834",
+   "verified": true
+  },
+  {
+   "id": "veggie-quesadilla",
+   "cat": "quesadillas",
+   "name": "Veggie Quesadilla",
+   "price": 1099,
+   "desc": "Bell peppers, mushrooms, onions, and melted cheese.",
+   "leaveOff": [
+    "No peppers",
+    "No mushrooms",
+    "No onions"
+   ],
+   "max": 3,
+   "square": null,
+   "photo": "photo-1719957770167-bb66133ba808",
+   "verified": false
+  }
+ ],
+ "photoBase": "https://images.unsplash.com/"
+}
