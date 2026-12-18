@@ -78,7 +78,8 @@
    "max": 1,
    "square": "CALI_CAESGDJRUEtIT1czNFlJV0lWUk1LR0ZZWlFHRRgB",
    "photo": "photo-1687881063470-a78e6ea2590e",
-   "verified": true
+   "verified": true,
+   "popular": 3
   },
   {
    "id": "birria-tacos",
@@ -94,7 +95,8 @@
    "max": 1,
    "square": "CALI_CAESGFRVSzJOR1JYM1VHTjRNM0hXSlROSFFPVhgB",
    "photo": "photo-1585803518902-58a3ef005b51",
-   "verified": true
+   "verified": true,
+   "popular": 1
   },
   {
    "id": "carne-asada-tacos",
@@ -110,7 +112,8 @@
    "max": 3,
    "square": null,
    "photo": "photo-1768967145720-1eae9fe6ecb7",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "pollo-tacos",
@@ -125,7 +128,8 @@
    "max": 2,
    "square": null,
    "photo": "photo-1768967145720-1eae9fe6ecb7",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "fish-tacos",
@@ -141,7 +145,8 @@
    "max": 3,
    "square": null,
    "photo": "photo-1687881063470-a78e6ea2590e",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "veggie-burrito",
@@ -160,7 +165,8 @@
    "max": 6,
    "square": null,
    "photo": "photo-1731090389603-d63060ee08a6",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "chicken-burrito",
@@ -177,7 +183,8 @@
    "max": 4,
    "square": null,
    "photo": "photo-1731090389603-d63060ee08a6",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "carne-asada-burrito",
@@ -194,7 +201,8 @@
    "max": 1,
    "square": "CALI_CAESGE1LQ1JEUUZMM0lEQzZVNTQ0VTZRNVI2VhgB",
    "photo": "photo-1731090389603-d63060ee08a6",
-   "verified": true
+   "verified": true,
+   "popular": 2
   },
   {
    "id": "california-burrito",
@@ -211,7 +219,8 @@
    "max": 4,
    "square": "CALI_CAESGEVJN1lDWlA2Q042UTJCQllRTVVSUzZRUhgB",
    "photo": "photo-1731090389603-d63060ee08a6",
-   "verified": true
+   "verified": true,
+   "popular": 4
   },
   {
    "id": "birria-burrito",
@@ -228,7 +237,8 @@
    "max": 4,
    "square": "CALI_CAESGEpERU83VUc2Q1BRNFFRVFlOUllEWkJXRxgB",
    "photo": "photo-1731090389603-d63060ee08a6",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "cheese-quesadilla",
@@ -242,7 +252,8 @@
    "max": 1,
    "square": null,
    "photo": "photo-1719957770167-bb66133ba808",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "chicken-quesadilla",
@@ -256,7 +267,8 @@
    "max": 1,
    "square": null,
    "photo": "photo-1673990349292-ed2dfa7988c9",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "steak-quesadilla",
@@ -271,7 +283,8 @@
    "max": 2,
    "square": null,
    "photo": "photo-1673990349292-ed2dfa7988c9",
-   "verified": false
+   "verified": false,
+   "popular": 0
   },
   {
    "id": "birria-quesadilla",
@@ -288,7 +301,8 @@
    "max": 1,
    "square": "CALI_CAESGEdJVlFRUkMyMlVXVE5FSFBBRUxVRUVFUxgB",
    "photo": "photo-1606350383072-4b031d6bd834",
-   "verified": true
+   "verified": true,
+   "popular": 0
   },
   {
    "id": "veggie-quesadilla",
@@ -304,8 +318,45 @@
    "max": 3,
    "square": null,
    "photo": "photo-1719957770167-bb66133ba808",
-   "verified": false
+   "verified": false,
+   "popular": 0
   }
  ],
- "photoBase": "https://images.unsplash.com/"
+ "photoBase": "https://images.unsplash.com/",
+ "reviews": {
+  "source": "Tripadvisor",
+  "rating": 4.1,
+  "count": 28,
+  "url": "https://www.tripadvisor.com/Restaurant_Review-g34230-d6225278-Reviews-Mucho_Taco-Fort_Myers_Florida.html",
+  "yelp": "https://www.yelp.com/biz/mucho-taco-fort-myers",
+  "items": [
+   {
+    "q": "A must try!! Employees very kind and friendly!!",
+    "stars": 5,
+    "date": "February 2025",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g34230-d6225278-r992216247-Mucho_Taco-Fort_Myers_Florida.html"
+   },
+   {
+    "q": "Their tacos are mouth watering!!!",
+    "stars": 5,
+    "date": "September 2024",
+    "ctx": "An office that orders every month",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g34230-d6225278-r968430096-Mucho_Taco-Fort_Myers_Florida.html"
+   },
+   {
+    "q": "This is my go-to lunch destination",
+    "stars": 5,
+    "date": "April 2024",
+    "ctx": "Drives down from Tampa",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g34230-d6225278-r946407064-Mucho_Taco-Fort_Myers_Florida.html"
+   },
+   {
+    "q": "the best we have had in Florida",
+    "stars": 5,
+    "date": "August 2018",
+    "ctx": "On the tacos, from a San Diego transplant",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g34230-d6225278-r604072361-Mucho_Taco-Fort_Myers_Florida.html"
+   }
+  ]
+ }
 }

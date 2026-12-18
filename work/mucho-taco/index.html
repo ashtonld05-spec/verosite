@@ -54,7 +54,58 @@
 .row:hover .go{background:var(--marigold);color:var(--ink);border-color:var(--marigold)}
 @media (max-width:600px){.row{grid-template-columns:1fr auto}.row .go{display:none}.row b{font-size:19px}}
 
-.how .wrap{padding:8px 0 72px}
+.trust{background:var(--ink);color:#F3E9D8}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust a,.trust div.t{display:flex;align-items:center;gap:12px;padding:18px 20px;text-decoration:none;color:inherit;border-left:1px solid #3A3129}
+.trust .wrap>*:first-child{border-left:0;padding-left:0}
+.trust b{display:block;color:#fff;font-size:16px}
+.trust span{font-size:13px;color:#B9AB98}
+.trust .big{font:800 30px/1 var(--slab);color:var(--marigold)}
+.trust a:hover b{text-decoration:underline}
+@media (max-width:860px){.trust .wrap{grid-template-columns:1fr 1fr}.trust a,.trust div.t{border-left:0;border-top:1px solid #3A3129;padding:14px 0}.trust .wrap>*:nth-child(-n+2){border-top:0}}
+
+.pop{padding:72px 0 64px}
+.pop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pc{display:flex;flex-direction:column;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .15s}
+.pc:hover{border-color:var(--ink)}
+.pc .ph{position:relative}
+.pc img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--masa-2)}
+.pc .rank{position:absolute;left:12px;top:12px;background:var(--marigold);color:var(--ink);font:800 13px/1 var(--sans);padding:7px 10px;border-radius:999px}
+.pc .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font:800 21px/1.1 var(--slab)}
+.pc p{margin:0;font-size:14px;color:var(--ink-2);flex:1}
+.pc .ft{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.pc .ft .price{font-size:18px}
+.pc .ft span:last-child{font-weight:700;font-size:14px;background:var(--chile);color:#fff;padding:9px 14px;border-radius:999px}
+@media (max-width:960px){.pop-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.pop-grid{grid-template-columns:1fr}.pc{flex-direction:row}.pc .ph{width:120px;flex:none}.pc img{height:100%;aspect-ratio:auto}.pc p{display:none}.pc h3{font-size:18px}}
+
+.rev{background:var(--agave-dk);color:#D9E4DD;padding:72px 0}
+.rev .sec-h h2{color:#fff}
+.rev .sec-h a{color:var(--marigold)}
+.score{display:flex;align-items:center;gap:16px;margin:-8px 0 30px}
+.score .n{font:800 56px/1 var(--slab);color:#fff}
+.stars{color:var(--marigold);letter-spacing:2px;font-size:18px}
+.score small{display:block;color:#9FB5A8;font-size:14px}
+.rev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rv{background:#1C4337;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;border:1px solid #2A5547}
+.rv:hover{border-color:#5E8C7C}
+.rv q{font:800 22px/1.15 var(--slab);color:#fff;quotes:"“" "”"}
+.rv .who{margin-top:auto;font-size:13px;color:#9FB5A8}
+.rv .who b{color:#D9E4DD;font-weight:600}
+.rev .note{margin-top:22px;font-size:13px;color:#9FB5A8}
+.rev .note a{color:#D9E4DD}
+@media (max-width:960px){.rev-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.rev-grid{grid-template-columns:1fr}}
+
+.group{padding:0 0 72px}
+.group .box{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;border:2px solid var(--ink);border-radius:14px;padding:32px clamp(20px,4vw,44px);background:var(--paper);box-shadow:8px 8px 0 var(--marigold)}
+.group h2{font-size:clamp(26px,3vw,36px);margin-bottom:8px}
+.group p{margin:0;color:var(--ink-2)}
+.group .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+@media (max-width:760px){.group .box{grid-template-columns:1fr}.group .acts{justify-content:flex-start}}
+
+.how .wrap{padding:72px 0}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s;margin:0;padding:0;list-style:none}
 .steps li{border-top:3px solid var(--ink);padding-top:16px}
 .steps li::before{counter-increment:s;content:counter(s);font:800 40px/1 var(--slab);color:var(--chile);display:block;margin-bottom:10px}
@@ -98,16 +149,24 @@
   </div>
 </div></section>
 
+<section class="trust" aria-label="At a glance"><div class="wrap" id="trust"></div></section>
+
+<section class="pop"><div class="wrap">
+  <div class="sec-h"><div><div class="eyebrow">Most popular</div><h2 class="slab">What everybody orders</h2></div><a href="menu.html">See the whole menu →</a></div>
+  <div class="pop-grid" id="pop"></div>
+</div></section>
+
 <section class="cats"><div class="wrap">
   <div class="sec-h"><h2 class="slab">What are you in the mood for?</h2><a href="menu.html">Full menu →</a></div>
   <div class="cat-grid" id="cats"></div>
 </div></section>
 
-<section class="board"><div class="wrap"><div class="board-inner">
-  <h2 class="slab">A few from the menu</h2>
-  <p class="sub">Tap one to pick what you want left off.</p>
-  <div id="picks"></div>
-</div></div></section>
+<section class="rev"><div class="wrap">
+  <div class="sec-h"><h2 class="slab">What people say</h2><a id="revAll" target="_blank" rel="noopener" href="#">Read all reviews on Tripadvisor ↗</a></div>
+  <div class="score" id="score"></div>
+  <div class="rev-grid" id="revs"></div>
+  <p class="note">Short quotes from real customer reviews, linked to the full review. More on <a id="yelp" target="_blank" rel="noopener" href="#">Yelp</a>.</p>
+</div></section>
 
 <section class="how"><div class="wrap">
   <div class="sec-h"><h2 class="slab">How pickup works</h2><a href="order.html">See your order →</a></div>
@@ -117,6 +176,11 @@
     <li><h3>Grab it at Unit 190</h3><p>4901 Palm Beach Blvd. Tell us the name on the order.</p></li>
   </ol>
 </div></section>
+
+<section class="group"><div class="wrap"><div class="box">
+  <div><h2 class="slab">Ordering for the whole crew?</h2><p>Call ahead with a big order so the kitchen can have it bagged and ready when you pull up. Or build it online and pay before you get here.</p></div>
+  <div class="acts"><a class="btn btn-red" id="grpCall" href="#">Call ahead</a><a class="btn btn-line" href="menu.html">Build it online</a></div>
+</div></div></section>
 
 <section class="where"><div class="wrap">
   <div>
@@ -140,10 +204,22 @@ MT.ready(function (d) {
     var n = d.items.filter(function (i) { return i.cat === c.id; }).length;
     return '<a class="cat" href="menu.html#' + c.id + '"><img loading="lazy" src="' + MT.img(photo[c.id], 700) + '" alt=""><div><h3>' + c.name + '</h3><p>' + c.note + '</p><span>See all ' + n + ' →</span></div></a>';
   }).join('');
-  document.getElementById('picks').innerHTML = ['birria-tacos', 'california-burrito', 'al-pastor-tacos', 'birria-quesadilla'].map(function (id) {
-    var i = MT.item(id);
-    return '<a class="row" href="item.html?id=' + i.id + '"><div><b>' + i.name + '</b><p>' + MT.esc(i.desc) + '</p></div><span class="price">' + MT.money(i.price) + '</span><span class="go">Customize</span></a>';
+  var pop = d.items.filter(function (i) { return i.popular; }).sort(function (a, z) { return a.popular - z.popular; });
+  document.getElementById('pop').innerHTML = pop.map(function (i) {
+    return '<a class="pc" href="item.html?id=' + i.id + '"><div class="ph"><img loading="lazy" src="' + MT.img(i.photo, 700) + '" alt="' + MT.esc(i.name) + '"><span class="rank">#' + i.popular + '</span></div><div class="bd"><h3>' + i.name + '</h3><p>' + MT.esc(i.desc) + '</p><div class="ft"><span class="price">' + MT.money(i.price) + '</span><span>Customize</span></div></div></a>';
   }).join('');
+  var R = d.reviews, stars = function (n) { return '★★★★★'.slice(0, n) + '<span style="opacity:.3">' + '★★★★★'.slice(n) + '</span>'; };
+  document.getElementById('score').innerHTML = '<span class="n">' + R.rating.toFixed(1) + '</span><div><span class="stars" aria-label="' + R.rating + ' out of 5">★★★★<span style="opacity:.35">★</span></span><small>' + R.count + ' reviews on ' + R.source + '</small></div>';
+  document.getElementById('revs').innerHTML = R.items.map(function (r) {
+    return '<a class="rv" target="_blank" rel="noopener" href="' + r.url + '"><span class="stars" aria-label="' + r.stars + ' stars">' + stars(r.stars) + '</span><q>' + MT.esc(r.q) + '</q><span class="who"><b>' + R.source + ' review</b> · ' + r.date + (r.ctx ? '<br>' + MT.esc(r.ctx) : '') + '</span></a>';
+  }).join('');
+  document.getElementById('revAll').href = R.url; document.getElementById('yelp').href = R.yelp;
+  document.getElementById('grpCall').href = 'tel:' + b.phone; document.getElementById('grpCall').textContent = 'Call ahead · ' + b.phoneLabel;
+  document.getElementById('trust').innerHTML =
+    '<a href="' + R.url + '" target="_blank" rel="noopener"><span class="big">' + R.rating.toFixed(1) + '</span><span><b>Rated ' + R.rating.toFixed(1) + ' / 5</b><span>' + R.count + ' Tripadvisor reviews</span></span></a>' +
+    '<a href="visit.html"><span class="big">7</span><span><b>Open 7 days</b><span>' + st.text + '</span></span></a>' +
+    '<a href="menu.html"><span class="big">15</span><span><b>Dishes to order ahead</b><span>Every one can be customized</span></span></a>' +
+    '<div class="t"><span class="big">$</span><span><b>Take out or eat in</b><span>A few seats inside, cards accepted</span></span></div>';
   document.getElementById('heroMeta').innerHTML = '<span><b>' + st.text.split(' · ')[0] + '</b> · ' + st.text.split(' · ')[1] + '</span><span>Pickup · <a href="tel:' + b.phone + '">' + b.phoneLabel + '</a></span>';
   document.getElementById('addr').innerHTML = b.address + '<br>' + b.city;
   document.getElementById('dirBtn').href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(b.address + ', ' + b.city);
